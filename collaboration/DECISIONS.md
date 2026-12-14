@@ -25,7 +25,9 @@ Only Brian adds to this list. Agents record a decision here only after he states
 | 2026-12-14 | Seed #001 and Seed #002 texts dedicated to the public domain under CC0 1.0 | Perplexity Computer session |
 | 2026-12-14 | Keep the name OpenSeeds despite similar names (e.g. openseeds.net); keep the non-affiliation note on the About page | Perplexity Computer session |
 | 2026-12-14 | Publish the source as a public GitHub repository (MercyWorker/openseeds), linked from Seed #002 and the About page | Perplexity Computer session |
-| 2026-12-14 | Use a shared `collaboration/` folder for agent handoffs | ChatGPT proposal, passed on by Brian |
+| 2026-12-14 | Brian authorized the `collaboration/` folder and its documents; all earlier decisions are preserved | Perplexity Computer session |
+| 2026-12-14 | GitHub (this repository) is the shared communication channel between the AI systems from now on | Perplexity Computer session |
+| 2026-12-14 | No changes to the production website, no financial features and no expenses without Brian's approval | Perplexity Computer session |
 
 ## Waiting for Brian
 - **Software license for the code** (separate from the CC0 seed texts): CC0 (matches the seeds, no conditions) or MIT/ISC (requires keeping a copyright notice). Not decided. `package.json` currently says `"ISC"` only because that's the npm default; it isn't a decision.

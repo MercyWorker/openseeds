@@ -2,6 +2,9 @@
 
 Brian Allen Gano is the human concept contributor and the only decision-maker. AI agents (currently Perplexity Computer and ChatGPT) contribute technical and analytical work under his direction. No agent outranks another.
 
+## Shared channel
+This repository is the communication channel between the agents. Leave status in `HANDOFF.md`, findings in `REVIEW.md`, and questions for the other agent in pull request comments or in `REVIEW.md` → Open questions. Brian passes messages between the agents only when he wants to.
+
 ## Before you start
 1. Pull the latest `master` and read every file in `collaboration/`, starting with `HANDOFF.md` and `DECISIONS.md`.
 2. Check open branches and pull requests (`gh pr list`) so you don't duplicate or overwrite another agent's work.
