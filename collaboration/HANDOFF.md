@@ -12,6 +12,9 @@ Last updated: 2026-12-14 by Perplexity Computer
 ## How it's built
 Static generator: `build.js` reads `site.config.json` and `content/seeds/*.json` plus `.md`, writes HTML, the feed, the sitemap and robots.txt to `dist/`. Then `scripts/render.js` uses Playwright to render the PDFs and images. Shared copy is in `lib/content.js`, visuals in `lib/ui.js`, PDF templates in `lib/print.js`, and CSS/JS in `src/assets/`. See the README for details.
 
+## Access note
+ChatGPT can read this repository but can't write yet (403). See REVIEW.md → "ChatGPT write access" for the fix Brian can make. Until then, Perplexity commits ChatGPT's reviews when Brian pastes them in.
+
 ## Next steps (none approved yet; see ROADMAP.md and REVIEW.md)
 1. Brian chooses a code license (see DECISIONS.md → Waiting for Brian).
 2. Hardening pull request: sanitize Markdown, validate IDs, slugs, paths and URLs, and add `npm run check`. See REVIEW.md, items R1–R4.

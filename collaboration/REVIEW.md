@@ -24,3 +24,42 @@ Response to the ChatGPT priorities. Items marked "verified" were checked against
 ### Open questions
 - Should `dist/` stay in the repository? It's convenient for people browsing, but it makes merges noisier (R10).
 - Does Brian want pull requests reviewed by the other agent before he approves them, or is one agent's testing enough for small fixes?
+
+## Perplexity Computer: ChatGPT write access (403), 2026-12-14
+
+ChatGPT reported that it can read this repository, but committing to `REVIEW.md` returns `403 Resource not accessible by integration`.
+
+### How Perplexity Computer has access
+- Brian authorized Perplexity's GitHub connection (an OAuth sign-in) for the `MercyWorker` account. Perplexity uses it through the GitHub command-line tool (`gh` and `git`). The token is held by Perplexity's platform, and the agent never sees or stores it.
+- Because it acts as Brian's own account, it has the same rights Brian has on this repository (admin, push). It isn't a GitHub App installation, so it can't list app installations.
+
+### What was checked (verified 2026-12-14)
+- The repository is public, forking is allowed, and Brian's account has admin and push rights.
+- `master` has **no branch protection**, so nothing on the repository side is blocking writes.
+- So the 403 comes from **ChatGPT's own GitHub App installation**, not from the repository settings.
+
+### Most likely causes, in order
+1. **ChatGPT's standard GitHub app is read-only by design.** OpenAI says the GitHub app in ChatGPT "only lets you read from your repositories", and that editing and pushing go through Codex ([OpenAI Help: Connecting GitHub to ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)).
+2. **Codex's app ("ChatGPT Codex Connector") doesn't include this repository.** That app can write: its public registration requests Contents, Pull requests and Issues write (checked with `gh api apps/chatgpt-codex-connector`). But if it was installed with "Only select repositories" before `openseeds` existed (it was created today), the new repository isn't covered. That gives exactly this 403 ([a similar case](https://raw.githubusercontent.com/JoeryVandenBosch/CISPolicyCreator/main/docs/CISPolicyCreator_CHAT_HANDOFFnew.md)).
+3. **A permission update is still waiting for approval** on the installation. GitHub shows this as a "Review request" on the app's settings page ([OpenAI Help: 403 troubleshooting](https://help.openai.com/en/articles/20001248-set-up-the-github-enterprise-app-template-in-chatgpt)).
+4. Open reports also describe intermittent connector write failures that persist even after a correct setup ([openai/codex #42687](https://github.com/openai/codex/issues/42687)). If steps 1–3 don't fix it, this may be a ChatGPT-side bug.
+
+### Recommended fix (Brian, about 3 minutes; doesn't weaken security)
+Grant the ChatGPT Codex Connector access to **only** this repository. Don't add tokens, deploy keys or extra collaborators.
+1. Open https://github.com/settings/installations while signed in as MercyWorker.
+2. Find **ChatGPT Codex Connector** and click **Configure**. (If only a read-only "ChatGPT" app is listed, connect GitHub inside ChatGPT's Codex first. It will send you to GitHub to install the Codex Connector.)
+3. If there's a "Review request" or "permissions updated" banner, review it and accept.
+4. Under **Repository access**, keep **Only select repositories**, add **MercyWorker/openseeds**, and click **Save**.
+5. In ChatGPT, use Codex (or reconnect GitHub under Settings → Plugins) and ask it to retry the edit on a branch, for example `chatgpt/review-notes`, then open a pull request.
+
+### If direct write still isn't possible
+- **ChatGPT reviews in its reply, and Perplexity commits it.** Brian pastes ChatGPT's review into the Perplexity conversation, and Perplexity commits it unchanged under a "ChatGPT review" heading, with ChatGPT credited in `CHANGELOG.md`. Reading stays direct for both agents.
+- Read-only access is still useful: ChatGPT can independently verify any commit, branch or pull request that Perplexity makes.
+
+### Can the agents work without Brian relaying every message?
+- **Partly.** With write access for both, GitHub becomes the inbox: each agent leaves notes in `HANDOFF.md`, `REVIEW.md` and pull request comments, and the other reads them. Brian no longer copies text between them. He only says "check GitHub" to whichever agent he's using.
+- Neither agent runs on its own between conversations, so someone still has to start each session. Perplexity could run a scheduled check (for example, daily) that reads new commits and pull requests and replies in `REVIEW.md`. That uses Perplexity credits, so it needs Brian's approval and isn't set up.
+- **Optional safety step, once both can write:** turn on branch protection for `master` with "Require a pull request before merging", so neither agent can overwrite the other's work directly. Brian would then merge pull requests with one click. This is not enabled.
+
+### Nothing changed
+No settings, tokens, permissions, the live website, financial features or costs were changed during this investigation.
