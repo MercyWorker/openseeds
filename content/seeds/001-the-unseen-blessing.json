@@ -1,0 +1,35 @@
+{
+  "id": "001",
+  "slug": "001-the-unseen-blessing",
+  "title": "The Unseen Blessing",
+  "subtitle": "AI-assisted. Human-delivered. Love-centered.",
+  "shortDescription": "A proposed open-source platform that helps churches, ministries, nonprofits and community groups care for people more thoughtfully and consistently, with consent-based AI assisting human volunteers.",
+  "proposalFile": "001-the-unseen-blessing.md",
+  "contributor": "Brian Allen Gano",
+  "contributorRole": "Original inspiration",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "categories": ["Human Connection", "Ministry", "Responsible AI"],
+  "keywords": ["AI for human connection", "open-source ministry technology", "responsible artificial intelligence", "pastoral care", "volunteer coordination", "prayer coordination", "consent-based design"],
+  "beneficiaries": ["Churches and ministries", "Nonprofit and community groups", "Isolated individuals", "Volunteers and caregivers", "People outside organized religion who welcome encouragement"],
+  "proposedImpact": "Proposed, not measured: help small teams of caring people notice and respond to others more consistently, without replacing human relationships, pastoral care or professional support.",
+  "status": "open-concept",
+  "independentFounder": null,
+  "projectWebsite": null,
+  "repository": null,
+  "license": {
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "scope": "The written concept on this page, dedicated by its original contributor. Any software built from it is licensed separately by whoever builds it."
+  },
+  "gratitude": {
+    "xrpAddress": null,
+    "destinationTag": null,
+    "beneficiary": null,
+    "beneficiaryType": null,
+    "verified": false,
+    "verificationEvidenceUrl": null
+  },
+  "related": ["002"],
+  "workflow": "ministry"
+}

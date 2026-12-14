@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>OpenSeeds — newly published seeds</title>
+  <subtitle>Ideas freely planted. Possibilities collectively grown. Resources generously shared.</subtitle>
+  <id>tag:openseeds.concept,2026:feed</id>
+  <link rel="alternate" href="index.html"/>
+  
+  <updated>2026-12-14T12:00:00Z</updated>
+  <author><name>Brian Allen Gano</name></author>
+  <entry>
+    <title>Seed #002: OpenSeeds Itself</title>
+    <id>tag:openseeds.concept,2026-12-14:seed-002</id>
+    <link rel="alternate" href="seeds/002-openseeds.html"/>
+    <published>2026-12-14T12:00:00Z</published>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <author><name>Brian Allen Gano</name></author>
+    <category term="Philanthropy"/><category term="Open Innovation"/><category term="Human Development"/>
+    <summary>The OpenSeeds ecosystem published as an idea anyone may independently establish, improve and operate: a commons connecting freely shared ideas with the people and resources able to grow them.</summary>
+    <rights>CC0 1.0 Universal</rights>
+  </entry>
+  <entry>
+    <title>Seed #001: The Unseen Blessing</title>
+    <id>tag:openseeds.concept,2026-12-14:seed-001</id>
+    <link rel="alternate" href="seeds/001-the-unseen-blessing.html"/>
+    <published>2026-12-14T12:00:00Z</published>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <author><name>Brian Allen Gano</name></author>
+    <category term="Human Connection"/><category term="Ministry"/><category term="Responsible AI"/>
+    <summary>A proposed open-source platform that helps churches, ministries, nonprofits and community groups care for people more thoughtfully and consistently, with consent-based AI assisting human volunteers.</summary>
+    <rights>CC0 1.0 Universal</rights>
+  </entry>
+</feed>

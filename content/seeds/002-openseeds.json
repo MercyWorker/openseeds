@@ -1,0 +1,35 @@
+{
+  "id": "002",
+  "slug": "002-openseeds",
+  "title": "OpenSeeds Itself",
+  "subtitle": "An ecosystem released as a seed.",
+  "shortDescription": "The OpenSeeds ecosystem published as an idea anyone may independently establish, improve and operate: a commons connecting freely shared ideas with the people and resources able to grow them.",
+  "proposalFile": "002-openseeds.md",
+  "contributor": "Brian Allen Gano",
+  "contributorRole": "Original inspiration",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "categories": ["Philanthropy", "Open Innovation", "Human Development"],
+  "keywords": ["open innovation ecosystem", "philanthropic innovation", "open-source ideas for humanity", "collaborative innovation", "philanthropic technology projects", "social impact innovation"],
+  "beneficiaries": ["People with ideas but not the means to build them", "Developers and founders looking for meaningful work", "Philanthropists and foundations seeking promising opportunities", "Communities that benefit from what grows"],
+  "proposedImpact": "Proposed, not measured: lower the distance between a meaningful idea and the people able to build and support it.",
+  "status": "open-concept",
+  "independentFounder": null,
+  "projectWebsite": null,
+  "repository": null,
+  "license": {
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "scope": "The written concept on this page, dedicated by its original contributor. Any software, artwork or organization built from it is governed separately by whoever creates it."
+  },
+  "gratitude": {
+    "xrpAddress": null,
+    "destinationTag": null,
+    "beneficiary": null,
+    "beneficiaryType": null,
+    "verified": false,
+    "verificationEvidenceUrl": null
+  },
+  "related": ["001"],
+  "workflow": null
+}

@@ -1,0 +1,22 @@
+{
+  "name": "openseeds",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js && node scripts/render.js",
+    "pages": "node build.js",
+    "serve": "npx --yes http-server dist -p 8080 -c-1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "OpenSeeds static concept website",
+  "dependencies": {
+    "lucide-static": "^1.91.0",
+    "marked": "^18.4.1",
+    "playwright": "^1.66.0",
+    "qrcode": "^1.5.4",
+    "qrcode-generator": "^2.0.4"
+  },
+  "private": true
+}

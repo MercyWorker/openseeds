@@ -1,0 +1,17 @@
+{
+  "siteName": "OpenSeeds",
+  "siteUrl": "",
+  "_siteUrlNote": "Leave empty until the site has a real public address. Then set it (for example https://www.example.org, no trailing slash) and run `npm run build` again. Canonical URLs, the sitemap, Open Graph URLs, PDFs and QR codes will all use it.",
+  "tagline": "Ideas freely planted. Possibilities collectively grown. Resources generously shared.",
+  "foundingStatement": "You don't have to own the garden to plant a seed.",
+  "originalContributor": "Brian Allen Gano",
+  "language": "en",
+  "lastUpdated": "2026-12-14",
+  "statuses": {
+    "open-concept": { "label": "Open Concept", "description": "Published as an idea. No known independent team is developing it." },
+    "seeking-exploration": { "label": "Seeking Independent Exploration", "description": "Published with an open invitation for an independent team to explore it." },
+    "independently-adopted": { "label": "Independently Adopted", "description": "A named, independent founder or team has publicly said they are taking it on." },
+    "in-development": { "label": "In Development", "description": "A public implementation exists and is being actively built." },
+    "operational": { "label": "Operational", "description": "An independent implementation is publicly running and serving people." }
+  }
+}
