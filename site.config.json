@@ -1,6 +1,6 @@
 {
   "siteName": "OpenSeeds",
-  "siteUrl": "",
+  "siteUrl": "https://openseeds.vercel.app",
   "_siteUrlNote": "Leave empty until the site has a real public address. Then set it (for example https://www.example.org, no trailing slash) and run `npm run build` again. Canonical URLs, the sitemap, Open Graph URLs, PDFs and QR codes will all use it.",
   "tagline": "Ideas freely planted. Possibilities collectively grown. Resources generously shared.",
   "foundingStatement": "You don't have to own the garden to plant a seed.",

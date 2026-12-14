@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://openseeds.vercel.app/">
   <title>OpenSeeds — newly published seeds</title>
   <subtitle>Ideas freely planted. Possibilities collectively grown. Resources generously shared.</subtitle>
-  <id>tag:openseeds.concept,2026:feed</id>
-  <link rel="alternate" href="index.html"/>
-  
+  <id>https://openseeds.vercel.app/</id>
+  <link rel="alternate" href="https://openseeds.vercel.app/"/>
+  <link rel="self" href="https://openseeds.vercel.app/feed.xml"/>
   <updated>2026-12-14T12:00:00Z</updated>
   <author><name>Brian Allen Gano</name></author>
   <entry>
     <title>Seed #002: OpenSeeds Itself</title>
     <id>tag:openseeds.concept,2026-12-14:seed-002</id>
-    <link rel="alternate" href="seeds/002-openseeds.html"/>
+    <link rel="alternate" href="https://openseeds.vercel.app/seeds/002-openseeds.html"/>
     <published>2026-12-14T12:00:00Z</published>
     <updated>2026-12-14T12:00:00Z</updated>
     <author><name>Brian Allen Gano</name></author>
@@ -21,7 +21,7 @@
   <entry>
     <title>Seed #001: The Unseen Blessing</title>
     <id>tag:openseeds.concept,2026-12-14:seed-001</id>
-    <link rel="alternate" href="seeds/001-the-unseen-blessing.html"/>
+    <link rel="alternate" href="https://openseeds.vercel.app/seeds/001-the-unseen-blessing.html"/>
     <published>2026-12-14T12:00:00Z</published>
     <updated>2026-12-14T12:00:00Z</updated>
     <author><name>Brian Allen Gano</name></author>
