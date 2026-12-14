@@ -16,7 +16,7 @@
   "status": "open-concept",
   "independentFounder": null,
   "projectWebsite": null,
-  "repository": null,
+  "repository": "https://github.com/MercyWorker/openseeds",
   "license": {
     "name": "CC0 1.0 Universal",
     "url": "https://creativecommons.org/publicdomain/zero/1.0/",

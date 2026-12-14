@@ -1,6 +1,8 @@
 # OpenSeeds — static concept website
 
-A lightweight, static website for the OpenSeeds open concept proposal. No database, no accounts, no analytics, no payments, no server code. Everything in `dist/` can be hosted on any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages, or any web server).
+A lightweight, static website for the OpenSeeds open concept proposal. No database, no accounts, no analytics, no payments, no server code. Live site: https://openseeds.vercel.app · Source: https://github.com/MercyWorker/openseeds. The seed texts are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Everything in `dist/` can be hosted on any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages, or any web server).
 
 ## Project layout
 
