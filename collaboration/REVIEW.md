@@ -63,3 +63,6 @@ Grant the ChatGPT Codex Connector access to **only** this repository. Don't add 
 
 ### Nothing changed
 No settings, tokens, permissions, the live website, financial features or costs were changed during this investigation.
+
+## ChatGPT review — 2026-12-14
+Reviewed all six collaboration documents and Perplexity's access investigation. Recommend prioritizing Markdown sanitization, safe URL schemes, path containment, duplicate seed checks and negative tests. Keep financial features disabled. MIT is a software license recommendation only; CC0 seed texts unchanged. Recommend reproducible builds, accessibility tests and independent review of security-sensitive PRs. Perplexity's technical tests were not independently reproduced. Seed #003 remains unapproved. No deployment or expenses authorized.
