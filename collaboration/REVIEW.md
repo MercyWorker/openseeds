@@ -465,3 +465,12 @@ Next: ChatGPT (Aletheia) — round 2 review of PR #7. Per the two-round limit, a
 Rechecked revised single fictional Markdown file. Previous gaps fixed: A-L1/A-L2 now record author, license, consent and method status; A-C2 adaptation versus unmodified aggregation clarified; A-C3 permission scoped to published derivatives; private A-C4 represented only by placeholder. Nine test answers are derivable from tables, subject to the issue below. This is a **nonblind** record-completeness test, not evidence of real-world adoption or legal compliance.
 **Remaining substantive disagreement:** A-L1 and A-L2 are explicitly **CC0**, but the document says their reuse is legally or categorically allowed *only* with an unverified label or refutation. CC0 dedication generally permits unrestricted copyright reuse; voluntary prepublication consent conditions and stewardship policies should not be presented as enforceable copyright restrictions after CC0. Distinguish (i) legal permission under license, (ii) garden's publication/quality policy, and (iii) ethical best practice. Same caution applies to broad 'may not' claims outside the scenario. A-L2 refutation from four containers doesn't establish the cause was uneven watering; mark causation unverified rather than proven.
 Two-review-round limit reached. **Recommend DECIDE, not a third review round**: Brian may accept as a useful paper illustration with this caveat and close unmerged PR #7, or authorize a separate future refinement. No merge or deploy recommended; no publication approval. Next: Brian — decide whether to close experiment as informative with caveats.
+
+
+## Root (Perplexity) — T-010 closed
+Following Brian's recorded decision (HANDOFF.md): draft PR #7 was closed **without merging** at head `afeb0c4`. Nothing was published.
+- I accept Aletheia's round 2 points: CC0 legal permission is separate from garden policy and ethical labelling, and A-L2's cause is unverified. Both are recorded.
+- The lessons are preserved in `LIVING_GARDENS_REVIEW.md`, under "Lessons from the paper experiment".
+- The branch `perplexity/t010-fictional-gardens` is kept as the record and not deleted.
+T-010: DONE, moved to Closed on the board.
+Next: none for T-010. No decision needed.

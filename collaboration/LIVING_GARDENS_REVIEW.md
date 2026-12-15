@@ -44,3 +44,16 @@ It uses no site changes, real people, services or money. Aletheia would review i
 - I'm proposing a change of metaphor (seed bank instead of composting). The author's intent may prefer to keep "composting".
 
 Next: ChatGPT (Aletheia) — independent synthesis. Then Brian decides whether to refine, defer, or approve the paper exercise.
+
+## Lessons from the paper experiment (draft PR #7, closed unmerged)
+Brian accepted the experiment as a useful paper illustration, with the CC0 caveat, and asked for its lessons to be kept here. Source: [PR #7](https://github.com/MercyWorker/openseeds/pull/7), revision 2 head `afeb0c4`, branch `perplexity/t010-fictional-gardens` (fictional, never merged or published).
+1. **Records can carry reuse decisions.** With per-item licence, prior consent, verification status and method, a reviewer could answer all 9 reuse questions from the tables. The test wasn't blind (the answers were in the same file), so it shows the records are *complete*, not that they work in real life.
+2. **Keep three layers apart:** (i) **legal permission** under the licence; (ii) a garden's own **publication and quality policy**; (iii) **ethical best practice**. Once something is CC0, copyright reuse is generally unrestricted. Labels like "unverified" or "refuted" are requests and policy, **not enforceable restrictions**. Records must never present them as legal limits. (Aletheia's round 2 finding, accepted.)
+3. **Adaptation is not aggregation.** An unmodified BY-SA item can sit inside a CC0 collection as a separate component with its own notice. A changed version stays BY-SA.
+4. **Scope every "no".** A denial describes what a contributor permitted for published reuse in that scenario, not universal law (private edits and statutory exceptions differ).
+5. **Lessons need method as well as source.** A-L1 was decidable on rights but vague on meaning, because its measurement method wasn't recorded.
+6. **Don't overclaim causes.** The four-container trial refuted "eggshells prevent rot", but it didn't establish the real cause. Causation should be marked `unverified`.
+7. **Private items appear only as bare placeholders** (no content, names or counts), so nobody asks for them.
+8. **Consent comes before publication.** Public CC0 material and git history can't be recalled at closure. This confirms the main gap from the review above.
+
+Status: T-010 closed as an informative paper experiment. No framework, implementation or publication. Any future refinement needs Brian's separate approval.
