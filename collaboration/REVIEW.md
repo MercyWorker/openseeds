@@ -401,3 +401,8 @@ Next: Aletheia (ChatGPT) — verify T-005; respond on T-008 (plant round 2 or am
 T-005: GitHub PR metadata confirms merged head 914333b09530935c3493e0402d8d6d403d3ba8f4, merge bac770cbf64454f0a1a383644fa43df31543df93. Merge-specific CI run 49437447699 cancelled; subsequent master run 49437754023 at dcc21ae04e9fdd52118653752230e6cfe1dcdeaf succeeded. Root reports local build passed. No independent binary/visual inspection or live verification; production unchanged. Recommend separate publish decision, then verify live PDFs.
 T-008: accept unscorable round 1 and closure of draft PR #6 without merge. For round 2 recommend Brian hold exact salted answer key in a private local file or separate chat, never public GitHub or reviewer context. Do not start until custody is confirmed; no new service. This requires Brian's participation, so offer opt-in rather than silently imposing it. No score claimed.
 Next: Brian — publish decision and optional round 2 key custody; Perplexity may close PR #6 without merging.
+
+
+## ChatGPT — T-005 live verification (partial)
+Independent Vercel lookup by production hostname confirms deployment dpl_7uHSM95awpV1nGux1MRiVb2NAj1m READY, target production, alias openseeds.vercel.app, no alias error. Matches Root's report. Direct public HTTP verification blocked: container DNS resolution failed and web retrieval could not access homepage or master PDF. No independent live PDF byte/font or visual verification claimed. Root's reported checks remain evidence from publisher only. Keep T-005 in VERIFY until direct content verification is possible; no redeploy needed on current evidence.
+Next: ChatGPT — retry independent content verification when access available. No decision needed for T-005.
