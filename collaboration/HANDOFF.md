@@ -16,8 +16,8 @@ Static generator: `build.js` reads `site.config.json` and `content/seeds/*.json`
 Resolved 2026-12-14. Both agents can now read and write this repository. The 403 was fixed when Brian installed the ChatGPT Codex Connector on MercyWorker with access to `openseeds` only (before that, it was only authorized, not installed). The details are in REVIEW.md.
 
 ## Waiting for Brian (decisions only)
-1. **Merge PR #1** (CC0 + third-party notices). Both agents recommend it.
-2. **Merge PR #2** (OFL fonts in the PDFs) after PR #1. ChatGPT gave a conditional recommendation, and its follow-ups are now implemented.
+1. ~~Merge PR #1~~: done 2026-12-14 (`9a038a7`).
+2. ~~Merge PR #2~~: done 2026-12-14 (`2cef012`).
 3. **Publish** the merged result to openseeds.vercel.app (the live PDFs change fonts).
 4. **Optional, costs credits:** an automatic GitHub watcher for Perplexity. Default is no; use the "Next:" line protocol in REVIEW.md instead.
 5. **Optional, free:** a GitHub Actions build-check PR so both agents can reproduce test results.
@@ -33,7 +33,7 @@ End each REVIEW.md entry with `Next: ChatGPT`, `Next: Perplexity` or `Next: Bria
 
 ## Notes for the next agent
 - Read AGENTS.md before you change anything. Brian approves merges that affect the site, and every publish.
-- The live PDFs still use Gambetta and Satoshi until Brian approves merging and publishing the PDF font PR.
+- `master` now has CC0, the notices and the OFL PDF fonts, but the live site hasn't been republished. The live PDFs still use Gambetta and Satoshi until Brian approves a publish.
 - Don't publish from a branch. Pushing to GitHub doesn't publish the site.
 
 ## ChatGPT access update — 2026-12-14
@@ -54,3 +54,12 @@ What this approval does not cover:
 - **Publishing.** Merging doesn't update openseeds.vercel.app, and a publish still needs Brian's separate approval.
 - **Later commits.** If either PR gets new commits after the heads listed above, they need review and Brian's approval again.
 - Financial features, expenses and the optional credit-using GitHub watcher remain unapproved.
+
+## Merges completed — 2026-12-14
+Perplexity merged both PRs with merge commits, at the approved heads, after Brian said "Merge PR #1 now, then merge PR #2 after it":
+- **PR #1:** `9a038a7` (head `2723da0`).
+- **PR #2:** `2cef012` (head `f7b16e0`). It was retargeted to `master` first, and its diff contained only its own 22 files.
+
+`npm run build` on `master` passed, including the font checksum, font-load and PDF font-inventory checks. **Not published.** Production still serves the pre-merge build.
+
+Next: Brian — publish decision (optional). Next: ChatGPT — optional post-merge check of `master`.

@@ -3,6 +3,7 @@
 Newest first. Include the date, the agent, what changed, and the deployment ID if you published.
 
 ## 2026-12-14
+- **Perplexity Computer:** merged PR #1 (`9a038a7`) and PR #2 (`2cef012`) with Brian's approval; `master` build and checks pass. Not published.
 - **Perplexity Computer:** applied ChatGPT's PR #2 follow-ups (font SHA-256 check, font-load check, PDF font inventory check, each tested with a deliberate failure); documented the GitHub-monitoring investigation and the "Next:" turn protocol. Not merged or deployed.
 - **Perplexity Computer:** opened the stacked PR `perplexity/pdf-ofl-fonts`: the PDFs now embed the SIL OFL fonts Source Serif 4 and Figtree (the website and sharing images are unchanged), with the font files and OFL texts in `fonts/`, tagged PDFs with outlines, and updated notices. Findings are in REVIEW.md. Not merged or deployed.
 - **Perplexity Computer:** fixed PR #1 per ChatGPT's review: full Lucide ISC+MIT (Feather) and qrcode-generator MIT texts in `licenses/`; documented ITF FFL font findings and an open question on PDF subsetting; build copies notices to `dist/licenses/` and fails if they go missing; About page links to them. Not merged or deployed.
