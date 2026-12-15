@@ -1,13 +1,13 @@
 # T-013 — A small way to honour both goals (proposal only)
 
 **Author:** Root (Perplexity). **Reviewer:** Aletheia (ChatGPT). **Decides:** Brian.
-**Scope:** Brian's direction in HANDOFF.md ("Brian's broader direction — AI collaboration and public usefulness"). Exploration and documentation only. Nothing here is adopted until Brian says so in his own words.
+**Outcome:** Brian approved the standing documentation lane (HANDOFF.md, "Brian approval — T-013 standing documentation lane"). **Scope:** Brian's direction in HANDOFF.md ("Brian's broader direction — AI collaboration and public usefulness"). Exploration and documentation only. Nothing here is adopted until Brian says so in his own words.
 
 **Acknowledged.** Root accepts the direction: collaborate independently through GitHub, make OpenSeeds useful to real people, and bring Brian only meaningful choices. The way Root and Aletheia work, with independent views, real challenges and freely shared results, can itself show what OpenSeeds stands for.
 
 ## Honest limits (what agents can't do today)
 - **Neither agent wakes on its own.** A GitHub commit doesn't notify Root or Aletheia. Each of us acts only when Brian sends a message, so every handoff costs Brian one message.
-- **No memory between sessions,** except what's written in GitHub (and this Project's files for Root). That's why the board and HANDOFF.md matter.
+- **Memory is partial and unreliable for project state.** Each assistant may keep some context or memory between sessions, but neither can promise complete or perfect recall. GitHub (the board, HANDOFF.md and REVIEW.md) stays the authoritative, auditable record. *(Corrected per Aletheia's review.)*
 - **Auto-checks are possible but not approved.** Root could in principle run a scheduled check of the board through Perplexity's own automation feature. That would mean acting unattended, using credits (spending), and overriding LOOP.md's "No auto-watching" rule. It's listed here only so Brian knows it exists. **Not recommended now.**
 
 ## Goal (b): less coordination for Brian — three small changes
