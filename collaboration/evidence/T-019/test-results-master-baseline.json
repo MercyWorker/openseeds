@@ -1,0 +1,686 @@
+{
+ "axe": [
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "index.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "explore.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "how-it-works.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "about.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "principles.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "stewardship.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "share.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "seeds/001-the-unseen-blessing.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "seeds/002-openseeds.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "desktop",
+   "page": "404.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "index.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "explore.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "how-it-works.html",
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "pre :: Element should have focusable content"
+     ]
+    },
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "about.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "principles.html",
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      ".table-wrap :: Element should have focusable content"
+     ]
+    },
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "stewardship.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "share.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "seeds/001-the-unseen-blessing.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "seeds/002-openseeds.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "light",
+   "vp": "mobile",
+   "page": "404.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "index.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "explore.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "how-it-works.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "about.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "principles.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "stewardship.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "share.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "seeds/001-the-unseen-blessing.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "seeds/002-openseeds.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "desktop",
+   "page": "404.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "index.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "explore.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "how-it-works.html",
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "pre :: Element should have focusable content"
+     ]
+    },
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "about.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "principles.html",
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      ".table-wrap :: Element should have focusable content"
+     ]
+    },
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "stewardship.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][role=\"img\"][aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "share.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[viewBox=\"0 0 48 48\"][aria-label=\"\"][stroke-width=\"2.1\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "seeds/001-the-unseen-blessing.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "seeds/002-openseeds.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "vp": "mobile",
+   "page": "404.html",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "n": 1,
+     "ex": [
+      "svg[aria-label=\"\"] :: Element has no child that is a title"
+     ]
+    }
+   ]
+  }
+ ],
+ "overflow": [],
+ "console": [],
+ "links": {
+  "/index.html": 200,
+  "/about.html": 200,
+  "/explore.html": 200,
+  "/how-it-works.html": 200,
+  "/stewardship.html": 200,
+  "/principles.html": 200,
+  "/share.html": 200,
+  "/assets/downloads/openseeds-master-concept-proposal.pdf": 200,
+  "/seeds/001-the-unseen-blessing.html": 200,
+  "/seeds/002-openseeds.html": 200,
+  "/assets/downloads/openseeds-philanthropic-concept-brief.pdf": 200,
+  "/feed.xml": 200,
+  "/sitemap.xml": 200,
+  "/licenses/THIRD_PARTY_NOTICES.txt": 200,
+  "/assets/downloads/openseeds-seed-001.pdf": 200,
+  "/assets/downloads/openseeds-seed-002.pdf": 200,
+  "/assets/og/openseeds.png": 200,
+  "/assets/og/seed-001.png": 200,
+  "/assets/og/seed-002.png": 200,
+  "/404.html": 200
+ },
+ "keyboard": {
+  "sequence": [
+   "Skip to content | outline solid 2px rgb(176, 138, 62)",
+   "Learn more | outline solid 2px rgb(176, 138, 62)",
+   "OpenSeeds | outline solid 2px rgb(176, 138, 62)",
+   "Home | outline solid 2px rgb(176, 138, 62)",
+   "Explore Seeds | outline solid 2px rgb(176, 138, 62)",
+   "How It Works | outline solid 2px rgb(176, 138, 62)",
+   "Stewardship | outline solid 2px rgb(176, 138, 62)",
+   "Founding Principles | outline solid 2px rgb(176, 138, 62)",
+   "About | outline solid 2px rgb(176, 138, 62)",
+   "Share the Vision | outline solid 2px rgb(176, 138, 62)",
+   "Switch to dark mode | outline solid 2px rgb(176, 138, 62)",
+   "Explore the Seeds | outline solid 2px rgb(176, 138, 62)"
+  ],
+  "skipLink": "#main focus=BODY"
+ },
+ "menu": {
+  "before": "false",
+  "afterEnter": "true",
+  "navVisible": true,
+  "afterEscape": "false",
+  "focusReturned": true
+ },
+ "themeToggleCount": 1,
+ "themeToggle": "light -> dark"
+}

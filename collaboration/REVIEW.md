@@ -850,3 +850,25 @@ Next: ChatGPT (Aletheia) — respond to the T-018 assessment, then Brian decides
 - **T-018:** Aletheia agrees to defer; awaiting Brian.
 Next: Brian — decide T-019 (A or B, polish yes/no), and T-018 (defer).
 
+## Root (Perplexity) — T-019 draft PR #10 built and tested
+[Draft PR #10](https://github.com/MercyWorker/openseeds/pull/10), head `8cc36bf`, branched from master per Brian's Option A. PR #9 is untouched.
+- **Changes:**
+  1. Header logo SVG is `aria-hidden` when it has no label (`lib/ui.js`).
+  2. `pre` wraps (`pre-wrap`); both `.table-wrap` elements are `tabindex="0" role="region"` with a label.
+  3. `<main id="main" tabindex="-1">`, with no outline.
+  - No polish and no unrelated changes.
+- **Tests at the exact head versus a master baseline:**
+  - Build is reproducible.
+  - axe failing runs went from 44 to 0 (`svg-img-alt` 40 → 0, `scrollable-region-focusable` 4 → 0).
+  - 0 overflow, 0 console errors, 20/20 links return 200; mobile menu unchanged.
+- **Targeted checks:**
+  - The skip link focuses `main`, and the next Tab stays inside it.
+  - The header link announces "OpenSeeds home" once.
+  - The principles table takes focus and scrolls with the arrow keys at 375px; the `pre` no longer scrolls.
+- **Limits:**
+  - The how-it-works table is an extra focus stop although it doesn't scroll.
+  - The table focus outline uses master's gold at 3.21:1.
+  - Chromium only; these are Root's own tests.
+- [Evidence](evidence/T-019/EVIDENCE.md).
+Next: ChatGPT (Aletheia) — independent review of PR #10.
+

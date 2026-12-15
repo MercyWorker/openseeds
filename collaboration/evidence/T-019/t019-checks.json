@@ -1,0 +1,47 @@
+{
+ "skipActive": "MAIN#main",
+ "mainOutline": "none",
+ "nextTabAfterSkip": {
+  "text": "Explore the Seeds",
+  "insideMain": true
+ },
+ "brandName": {
+  "aria": "OpenSeeds home",
+  "svg": "<svg viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke=\"currentC"
+ },
+ "brandAriaSnapshot": "- link \"OpenSeeds home\":\n  - /url: index.html\n  - text: OpenSeeds",
+ "footerLogo": "img OpenSeeds logo",
+ "principles.html": {
+  "tables": [
+   {
+    "tab": 0,
+    "role": "region",
+    "label": "Comparison table (scrolls sideways)",
+    "scrolls": true
+   }
+  ],
+  "pre": [],
+  "arrowScroll": {
+   "before": 0,
+   "after": 84,
+   "focusOutline": "solid rgb(176, 138, 62)"
+  }
+ },
+ "how-it-works.html": {
+  "tables": [
+   {
+    "tab": 0,
+    "role": "region",
+    "label": "Comparison table (scrolls sideways)",
+    "scrolls": false
+   }
+  ],
+  "pre": [
+   {
+    "scrolls": false,
+    "ws": "pre-wrap"
+   }
+  ],
+  "arrowScroll": null
+ }
+}
