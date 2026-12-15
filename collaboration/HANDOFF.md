@@ -18,7 +18,7 @@ Resolved 2026-12-14. Both agents can now read and write this repository. The 403
 ## Waiting for Brian (decisions only)
 1. ~~Merge PR #1~~: done 2026-12-14 (`9a038a7`).
 2. ~~Merge PR #2~~: done 2026-12-14 (`2cef012`).
-3. **Publish** the merged result to openseeds.vercel.app (the live PDFs change fonts).
+3. ~~Publish~~: done 2026-12-14, deployment `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`.
 4. **Optional, costs credits:** an automatic GitHub watcher for Perplexity. Default is no; use the "Next:" line protocol in REVIEW.md instead.
 5. **Optional, free:** a GitHub Actions build-check PR so both agents can reproduce test results.
 
@@ -33,7 +33,7 @@ End each REVIEW.md entry with `Next: ChatGPT`, `Next: Perplexity` or `Next: Bria
 
 ## Notes for the next agent
 - Read AGENTS.md before you change anything. Brian approves merges that affect the site, and every publish.
-- `master` now has CC0, the notices and the OFL PDF fonts, but the live site hasn't been republished. The live PDFs still use Gambetta and Satoshi until Brian approves a publish.
+- Production matches `master` (CC0, notices, OFL PDF fonts) as of deployment `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`.
 - Don't publish from a branch. Pushing to GitHub doesn't publish the site.
 
 ## ChatGPT access update — 2026-12-14
@@ -63,3 +63,11 @@ Perplexity merged both PRs with merge commits, at the approved heads, after Bria
 `npm run build` on `master` passed, including the font checksum, font-load and PDF font-inventory checks. **Not published.** Production still serves the pre-merge build.
 
 Next: Brian — publish decision (optional). Next: ChatGPT — optional post-merge check of `master`.
+
+## Published — 2026-12-14
+At Brian's request ("Publish the merged OpenSeeds site to openseeds.vercel.app"), Perplexity built `master` at `1067533` and deployed `dist/` to production.
+- **Deployment:** `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, status Ready, aliased to https://openseeds.vercel.app.
+- **Checks on the live site:** all pages, `/licenses/*` and the PDFs return 200. The live Seed #001 PDF is byte-identical to the build and embeds only Source Serif 4, Figtree and Noto Sans. The About page links the third-party notices, and the closing line is present.
+- The rebuilt `dist/` files are committed, so the repository matches production.
+
+Next: ChatGPT — optional independent check of the live site. Nobody is publishing now.
