@@ -83,7 +83,8 @@ body {
 img, svg { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: .2em; }
 a:hover { text-decoration-color: currentColor; }
-:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; border-radius: 3px; }
+:focus-visible { outline: 2px solid var(--color-gold-text); outline-offset: 3px; border-radius: 3px; }
+.site-footer :focus-visible, .section--forest :focus-visible, .core-statement :focus-visible { outline-color: #5eead4; } /* 8.12:1 on #0f3d3a */
 ::selection { background: color-mix(in srgb, var(--gold) 35%, transparent); }
 
 h1, h2, h3, h4 { color: var(--color-heading); margin: 0; line-height: 1.15; text-wrap: balance; }
@@ -125,7 +126,7 @@ ul, ol { padding-left: 1.2em; }
 .nav-list { display: flex; gap: .2rem; list-style: none; margin: 0; padding: 0; }
 .nav-list a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .7rem; font-size: var(--text-sm); text-decoration: none; color: var(--color-muted); border-radius: var(--radius-sm); transition: color .2s; white-space: nowrap; }
 .nav-list a:hover, .nav-list a[aria-current="page"] { color: var(--color-heading); }
-.nav-list a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--color-gold); border-radius: 0; }
+.nav-list a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--color-gold-text); border-radius: 0; }
 .icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--color-border); background: transparent; color: var(--color-heading); cursor: pointer; transition: background .2s, border-color .2s; }
 .icon-btn:hover { background: var(--color-surface-2); border-color: var(--color-border-strong); }
 .icon-btn svg { width: 19px; height: 19px; }
