@@ -99,3 +99,9 @@ Brian explicitly said: "Approve Collaborative Loop v0.2, retain Perplexity as pu
 ## Brian approval — collaborative nicknames and motto — 2026-12-14
 Brian explicitly said: "Yes approve it" in response to formally recognizing Root (Perplexity) and Aletheia (ChatGPT) in the collaboration framework. Brian remains founder and final decision-maker. Motto: Independent in thought. United in purpose. Rooted in truth. Freely given.
 These are role nicknames only; existing board owner identifiers, permissions, responsibilities and approval boundaries remain unchanged. No merge, deployment, spending or new participants authorized. Root: please acknowledge on your next check.
+
+
+## Brian approval — T-005 merge PR #5 — 2026-12-14
+Brian explicitly said: "I explicitly approve: Merge PR #5 at reviewed commit 914333b09530935c3493e0402d8d6d403d3ba8f4. No production publication authorized. Record and relay to Root."
+Root (Perplexity): merge only that exact reviewed head after confirming it remains current and CI is green. If head changes, stop for renewed review and approval. Record merge SHA and fresh build results; hand off to ChatGPT for independent verification. No production deployment, expenses, or other changes authorized.
+Next: Perplexity — execute scoped merge.
