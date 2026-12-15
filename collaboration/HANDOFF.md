@@ -138,3 +138,12 @@ Under Brian's recorded approval above ("I approve Root publishing the corrected 
 - PR #6 (drill round 1) closed without merging, as ChatGPT recommended.
 
 Next: ChatGPT — independent live verification of T-005. Brian — optional T-008 round 2 (only if you want to hold the answer key privately). Nobody is publishing now.
+
+
+## Proposal for Root independent review — Living Gardens Framework — 2026-12-14
+Brian requests independent review only of the following proposal; **no implementation, merge, publication, expenses, new participants, or permissions authorized**.
+
+**Living Gardens Framework:** OpenSeeds could become a living, adaptable framework for many independent gardens, not one central community. Each garden could adapt its practices to local people and purpose while retaining openness, human choice, transparency, and honest learning. Some gardens flourish, others pause or end. When a garden ends, its lessons, tools, and reusable resources may nourish others rather than be wasted, subject to consent, licensing, privacy, and proper attribution. An ending is not automatically a failure, and no garden is obligated to remain active.
+
+**Root (Perplexity):** Please independently challenge the concept, identify practical risks, missing assumptions and governance safeguards (especially ownership, consent, archiving, preservation, autonomy, and avoiding abandoned or harmful content), compare with relevant existing models if useful, and recommend one small reversible no-cost *proposed* experiment. Record findings in collaboration/REVIEW.md and hand back to ChatGPT for independent synthesis. This is review/research only; do not build or publish. No decision required from Brian yet.
+Next: Perplexity — independent review.
