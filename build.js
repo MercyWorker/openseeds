@@ -690,6 +690,18 @@ fs.mkdirSync(path.join(OUT, 'licenses'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'THIRD_PARTY_NOTICES.md'), path.join(OUT, 'licenses', 'THIRD_PARTY_NOTICES.txt'));
 fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'licenses', 'OPENSEEDS-CC0-1.0.txt'));
 for (const f of fs.readdirSync(path.join(ROOT, 'licenses'))) fs.copyFileSync(path.join(ROOT, 'licenses', f), path.join(OUT, 'licenses', f));
+// PDF fonts (SIL OFL 1.1): the font files and their license texts must stay together (OFL-FAQ 1.7/1.8).
+// Every file must exist and match fonts/SHA256SUMS byte for byte (fonts/README.md says where they came from).
+{
+  const sums = fs.readFileSync(path.join(ROOT, 'fonts', 'SHA256SUMS'), 'utf8').trim().split('\n').map(l => l.match(/^([0-9a-f]{64})\s+\*?(.+)$/));
+  if (sums.length !== 6 || sums.some(x => !x)) throw new Error('fonts/SHA256SUMS: expected 6 lines of "<sha256>  <file>"');
+  for (const [, hash, f] of sums) {
+    const file = path.join(ROOT, 'fonts', f);
+    if (!fs.existsSync(file)) throw new Error(`fonts/: missing ${f} (see fonts/README.md)`);
+    if (require('crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex') !== hash) throw new Error(`fonts/${f} does not match fonts/SHA256SUMS`);
+  }
+}
+for (const f of ['SourceSerif4-OFL.txt', 'Figtree-OFL.txt']) fs.copyFileSync(path.join(ROOT, 'fonts', f), path.join(OUT, 'licenses', f));
 // Fail the build if a pinned package's bundled license no longer matches the committed copy.
 const lucideVer = require(path.join(ROOT, 'node_modules/lucide-static/package.json')).version;
 const lucideCopy = path.join(ROOT, 'licenses', `lucide-static-${lucideVer}-LICENSE.txt`);

@@ -86,11 +86,19 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### Gambetta and Satoshi typefaces (Indian Type Foundry, via Fontshare): ITF Free Font License 2.0
+### Gambetta and Satoshi typefaces (Indian Type Foundry, via Fontshare): ITF Free Font License 2.0, website only
 - Fontshare's API lists both as `license_type: itf_ffl` (checked 2026-12-14 at https://api.fontshare.com/v2/fonts). License: https://www.fontshare.com/licenses/itf-ffl (version 2.0, 17 Aug 2026).
-- **Web pages:** the fonts are loaded from Fontshare's own servers through its CSS API. The font files are not stored in this repository or on the site. Section 01 of the license permits use on websites, and using the API is allowed but optional.
-- **PDF downloads:** Chromium embeds subsets of the fonts in the PDFs. Section 03 allows embedding in PDFs "provided that the embedded Font Software cannot be extracted or used independently from the document", and allows such documents to be distributed to any number of people. Open question, not resolved: Section 02 lists "subsetting" among prohibited modifications, while subset embedding is how PDF renderers normally embed fonts. Section 03 appears to permit ordinary PDF embedding, but that's an interpretation, not legal advice. Options for Brian are in `collaboration/REVIEW.md`.
+- **Web pages and sharing images:** the fonts are loaded from Fontshare's own servers through its CSS API. The font files are not stored in this repository or on the site. Section 01 of the license permits use on websites and in digital images (the sharing PNGs contain pictures of text, not fonts).
+- **PDF downloads:** the PDFs no longer use these fonts (see below). That settles the subsetting question that was left open for the PDFs.
 - No credit is required by the license. It's given here for transparency.
+
+### Source Serif 4 and Figtree typefaces: SIL Open Font License 1.1, PDF downloads only
+- **Source Serif 4** (PDF headings and letter text): Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif). Version 4.004.
+- **Figtree** (PDF body text): Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree). Version 2.002.
+- Both are licensed under the SIL Open Font License, Version 1.1, with no Reserved Font Names. Full license texts: `fonts/SourceSerif4-OFL.txt` and `fonts/Figtree-OFL.txt` (also published at `licenses/` on the site). License: https://openfontlicense.org
+- The unmodified font files are in `fonts/` with their license texts, as the OFL requires when redistributing them. They came from the google/fonts repository (commit `99c71a05dd6b9e1224bd42d3ecef52ad91f72f65`); checksums are in `fonts/README.md`.
+- The PDFs embed subsets of these fonts. OFL-FAQ 1.12 says embedding OFL fonts in a document is allowed "either in full or a subset", and 1.10 says the license text doesn't need to accompany such documents.
+- The PDF page footers use the reader system's sans-serif font. In our build that's Noto Sans, which is also OFL 1.1.
 
 ## Used only to build (not included in the published site)
 
