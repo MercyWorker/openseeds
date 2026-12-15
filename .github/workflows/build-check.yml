@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -41,11 +41,12 @@ jobs:
       - name: Build site, PDFs and images
         run: npm run build
 
-      - name: Check PDFs (fonts, tags, text extraction)
+      - name: Check PDFs (file list, fonts, embedding, tags, text extraction)
         run: scripts/check-pdfs.sh
 
       # Vercel publishes the committed dist/ folder, so it must match the source.
-      # PDFs and PNGs are skipped: they contain timestamps or depend on the machine's font rendering.
+      # This compares text files only (HTML, CSS, JS, XML, TXT, SVG). The binary PDFs and PNGs are skipped
+      # because they contain timestamps or depend on the machine's rendering; the PDF step above checks them instead.
       - name: Check committed dist/ is up to date
         run: |
           if ! git diff --exit-code --stat -- dist ':(exclude)dist/**/*.pdf' ':(exclude)dist/**/*.png'; then

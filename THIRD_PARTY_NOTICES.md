@@ -93,12 +93,12 @@ SOFTWARE.
 - No credit is required by the license. It's given here for transparency.
 
 ### Source Serif 4 and Figtree typefaces: SIL Open Font License 1.1, PDF downloads only
-- **Source Serif 4** (PDF headings and letter text): Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif). Version 4.004.
-- **Figtree** (PDF body text): Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree). Version 2.002.
-- Both are licensed under the SIL Open Font License, Version 1.1, with no Reserved Font Names. Full license texts: `fonts/SourceSerif4-OFL.txt` and `fonts/Figtree-OFL.txt` (also published at `licenses/` on the site). License: https://openfontlicense.org
-- The unmodified font files are in `fonts/` with their license texts, as the OFL requires when redistributing them. They came from the google/fonts repository (commit `99c71a05dd6b9e1224bd42d3ecef52ad91f72f65`); checksums are in `fonts/README.md`.
+- **Source Serif 4** (PDF headings and letter text), version 4.005, from Adobe's official release `4.005R` (https://github.com/adobe-fonts/source-serif/releases/tag/4.005R), files `SourceSerif4-Regular.ttf` and `SourceSerif4-It.ttf`. Copyright 2014 - 2023 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. Source is a trademark of Adobe in the United States and/or other countries. The full license is in `fonts/SourceSerif4-OFL.txt`.
+- **Figtree** (PDF body text and footers), version 2.001, from the official repository https://github.com/erikdkennedy/figtree (commit `032dfa7fe219ef3a02890d6d3add84eacc9aebfe`), files Regular, Italic, SemiBold and Bold. Copyright 2022 The Figtree Project Authors. No Reserved Font Names. The full license is in `fonts/Figtree-OFL.txt`.
+- Both are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org). The license texts are also published under `licenses/` on the site.
+- The unmodified font files are in `fonts/` with their license texts, as the OFL requires when redistributing them. Checksums are in `fonts/SHA256SUMS`.
+- **Reserved Font Name:** OpenSeeds uses Adobe's files unmodified, so the 'Source' reservation doesn't restrict us. It only applies to modified versions. Anyone who modifies these files must rename them.
 - The PDFs embed subsets of these fonts. OFL-FAQ 1.12 says embedding OFL fonts in a document is allowed "either in full or a subset", and 1.10 says the license text doesn't need to accompany such documents.
-- The PDF page footers are also set in Figtree, so no other font is embedded.
 
 ## Used only to build (not included in the published site)
 
