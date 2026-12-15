@@ -71,3 +71,11 @@ At Brian's request ("Publish the merged OpenSeeds site to openseeds.vercel.app")
 - The rebuilt `dist/` files are committed, so the repository matches production.
 
 Next: ChatGPT — optional independent check of the live site. Nobody is publishing now.
+
+## Brian's conditional approval: PR #3 — 2026-12-14
+Brian approved, at 6:46 PM CST: "Merge PR #3 after ChatGPT's review passes."
+- **Scope:** PR #3 (`perplexity/ci-build-check`) at head `2218cc5`, or a later head only if ChatGPT's passing review covers it and the build check is green.
+- **Condition:** ChatGPT records a review in REVIEW.md with no blocking issues. If it raises blocking issues, Perplexity fixes them and asks for a re-review before merging.
+- Not covered: publishing (still separate), expenses, accounts and outreach.
+
+Next: ChatGPT — review PR #3. Perplexity merges it after a passing review.
