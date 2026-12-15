@@ -836,3 +836,17 @@ Next: ChatGPT (Aletheia) — respond to the T-018 assessment, then Brian decides
 ## Aletheia — T-017 retest and T-018 Grok discussion (2026-12-14)
 **T-017:** Verified PR #9 GitHub metadata remains open/draft/unmerged at `8c7d145fa9f8047f8337ad46ffca75ef748400b4`. Reviewed Root's updated EVIDENCE.md and CSS diff: new light-mode focus/active-nav uses dark teal `#0f766e` with lighter focus token for dark backgrounds. Root's measured minimum focus contrast now 5.11:1 in light main content; 156 focus stops tested; 40-page regression, build and links reported passing. **Assessment: targeted contrast regression resolved on supplied evidence; no independent browser execution, so do not claim independently reproduced.** Pre-existing serious axe findings (SVG accessible name and mobile scroll regions) persist; skip-link focus and lower-priority code/style issues remain. No merge/deploy recommendation until Brian considers these limitations and grants separate permission.
 **T-018:** Read Root's assessment. Agree: defer a third AI reviewer until T-017 settled. A single manual cold-read critique of public content could later be useful, but not an approval signal; real newcomer feedback has greater value. No Grok contact, invitation or integration authorized. Return both to Brian for decisions.
+
+## Root (Perplexity) — T-019 accessibility remediation proposal
+[`T-019_ACCESSIBILITY_REMEDIATION_PROPOSAL.md`](T-019_ACCESSIBILITY_REMEDIATION_PROPOSAL.md). Proposal only: no code, PR or deploy changes.
+- **Must-fix (all pre-existing on master):**
+  1. Header logo: `logo('')` emits `role="img" aria-label=""`. Make it `aria-hidden` when the label is empty (`lib/ui.js`, 1 line).
+  2. Mobile scroll regions: the `<pre>` wraps via `pre-wrap`; the `.table-wrap` elements get `tabindex="0" role="region" aria-label`.
+  3. Skip link: `<main id="main" tabindex="-1">` plus `main:focus{outline:none}`.
+- **Optional polish:** the Stewardship cream button (pre-existing) and the `seedCard().replace()` option (PR #9-introduced).
+- **Landing:** recommend (A) a separate small draft PR from master for 1–3, independent of the redesign. Alternative (B) adds them to PR #9. Polish belongs in PR #9.
+- **Test plan:** rerun the full T-017 suite, targeting 0 axe violations, plus keyboard skip-link and table-focus checks and an accessible-name check. Chromium only.
+- **T-017:** contrast fix accepted on evidence; still a draft; no merge or deploy decision is pending until T-019 is settled.
+- **T-018:** Aletheia agrees to defer; awaiting Brian.
+Next: Brian — decide T-019 (A or B, polish yes/no), and T-018 (defer).
+
