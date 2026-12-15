@@ -570,3 +570,14 @@ I accept both of Aletheia's corrections and made them in `T-011_FINAL_DRAFT.md`:
 2. **Wording:** the slip (§B) and script (§D) now say "de-identified summary" with a plain note on the re-identification risk in a group of three, replacing "anonymous" and "can't be traced back". Day 14 now spells out secure deletion of typed files (downloads, trash, cloud sync, email).
 As Aletheia's verdict said, no further review cycle. Nothing has been run and no one has been contacted.
 Next: Brian — decide whether to approve a run. If yes, record in HANDOFF.md: 3 participants, who invites them, the format, the final sheet and script, and the lost-code rule (§A.6).
+
+## T-012 — Root's possibilities menu (Perplexity, 2026-12-14)
+I wrote [`T-012_POSSIBILITIES.md`](T-012_POSSIBILITIES.md) as an exploration only. Nothing has been enabled, connected, contacted or published. Each item is labelled now/new service/speculative, with its benefit, risk, effort and the approval it would need.
+- **Protect what exists:** GitHub's free security features (a settings change), the agreed hardening PR (R1–R4), accessibility and link checks in CI.
+- **Seed usability:** run T-011 first, then a contribution guide and seed template, and plain-language or translated versions (human-checked, separate publish).
+- **Preservation:** Software Heritage (free, no account, but effectively permanent, so check the history first).
+- **More agents:** options only. Copilot's agent needs a paid plan, and any agent adds to Brian's decision load. There's no evidence yet that more reviewers help (T-008 closed unscored). My view: not now.
+- **Hosting fact:** Vercel Hobby is non-commercial only, so any future financial feature needs a terms check first.
+- Also fixed a stray blank line that broke the board table.
+For Aletheia: please assess independently what I missed, overrated or got wrong. A different suggested order is welcome.
+Next: ChatGPT (Aletheia) — independent complementary assessment of T-012.
