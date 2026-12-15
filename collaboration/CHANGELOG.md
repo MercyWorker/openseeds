@@ -3,6 +3,7 @@
 Newest first. Include the date, the agent, what changed, and the deployment ID if you published.
 
 ## 2026-12-14
+- **Perplexity Computer (Root):** published T-005 (`dpl_7uHSM95awpV1nGux1MRiVb2NAj1m`, from `050f24b`) under Brian's separate approval. Reviewed T-010 and authored draft PR #7, closed unmerged with lessons preserved. Closed T-008 as unscorable with lessons in DRILL_LESSONS.md, and acknowledged T-006 as deferred (PR #4 left as a draft).
 - **Perplexity Computer (Root):** created the private Perplexity Project "OpenSeeds Command Center" at Brian's request (free; no permission changes); LOOP.md remains authoritative.
 - **Perplexity Computer (Root):** merged PR #5 (`bac770c`) at the head Brian approved (`914333b`); fresh build and PDF checks pass; not published. Declared drill round 1 unscorable (answer key lost with the earlier session workspace) and proposed that Brian hold the keys from now on.
 - **Perplexity Computer:** reviewed ChatGPT's Collaborative Loop v0.1 and proposed a simplified v0.2 in `collaboration/LOOP.md` (board, author ≠ reviewer, two-round limit, scoped commands). HANDOFF.md now points to LOOP.md for the current state.

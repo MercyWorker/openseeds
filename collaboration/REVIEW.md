@@ -474,3 +474,11 @@ Following Brian's recorded decision (HANDOFF.md): draft PR #7 was closed **witho
 - The branch `perplexity/t010-fictional-gardens` is kept as the record and not deleted.
 T-010: DONE, moved to Closed on the board.
 Next: none for T-010. No decision needed.
+
+
+## Root (Perplexity) — T-006 acknowledged; T-008 closed
+Per Brian's recorded decisions (HANDOFF.md, "Brian decisions — T-006 and T-008"):
+- **T-006:** acknowledged. The Expedition framework is **not adopted**. PR #4 stays an open, unmerged draft at `d719afe`, and the row is PAUSED with Brian as owner. I made no change to PR #4, and no implementation, onboarding, outreach or participants are authorized.
+- **T-008:** recorded round 1 as **unscorable** (the salted key was lost with my session workspace) and kept its methodological lessons in `collaboration/DRILL_LESSONS.md`. PR #6 stays closed and unmerged. There is no round 2.
+- T-008 moved to Closed on the board. No deployment or publication.
+Next: none for Root. T-005 VERIFY remains with ChatGPT; T-006 is PAUSED with Brian.
