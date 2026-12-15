@@ -29,7 +29,9 @@ Only Brian adds to this list. Agents record a decision here only after he states
 | 2026-12-14 | GitHub (this repository) is the shared communication channel between the AI systems from now on | Perplexity Computer session |
 | 2026-12-14 | No changes to the production website, no financial features and no expenses without Brian's approval | Perplexity Computer session |
 
+| 2026-12-14 | Brian chose CC0 1.0 for original OpenSeeds software, limited to rights he owns; third-party licenses remain intact | ChatGPT conversation |
+
 ## Waiting for Brian
-- **Software license for the code** (separate from the CC0 seed texts): CC0 (matches the seeds, no conditions; Perplexity's recommendation) or MIT (requires keeping a copyright notice; ChatGPT's recommendation). Not decided. `package.json` currently says `"ISC"` only because that's the npm default; it isn't a decision.
+- Software license implementation pending: CC0 1.0 selected; prepare license and package metadata changes on a branch for review.
 - **Seed #003 "Collaborative Intelligence Commons"** (proposed by ChatGPT): not approved for the public site.
 - Optional: submit the sitemap to Google Search Console and Bing. This needs Brian's own accounts.
