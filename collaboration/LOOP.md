@@ -12,7 +12,7 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 |---|---|---|---|---|
 | T-006 | Expedition framework (PR #4, draft; adoption deferred) | PAUSED | Brian | [PR #4](https://github.com/MercyWorker/openseeds/pull/4); revision 2 `d719afe` |
 | T-011 | Existing seed comprehension/use test — approved but unstarted, private results | PAUSED | Brian | [Final draft](T-011_FINAL_DRAFT.md) rev 2: 3 people, sealed-envelope private codes, no roster, code-labelled notes until day 14, 14-day disposal. Not authorized to run. [Proposal](T-011_SEED_TEST_PROPOSAL.md) |
-| T-012 | OpenSeeds possibilities and potential agent collaboration — exploration only | DECIDE | Brian | [Root's menu](T-012_POSSIBILITIES.md); Aletheia's complementary assessment next. Proposals only: no onboarding, implementation, outreach, spending or publication |
+| T-012 | Newcomer introduction exploration — documentation only | PROPOSE | Perplexity | [Root's menu](T-012_POSSIBILITIES.md); Aletheia's complementary assessment next. Proposals only: no onboarding, implementation, outreach, spending or publication |
 
 Closed: T-005 PDF live font verification (4 PDFs checked independently; no Type 3, embedded TrueType references; text-mode limits in REVIEW.md), T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14), T-009 nicknames Root and Aletheia (approved by Brian 2026-12-14), T-010 Living Gardens paper experiment (PR #7 closed unmerged; lessons in LIVING_GARDENS_REVIEW.md), T-008 review drill (round 1 unscorable, no round 2 per Brian; PR #6 closed unmerged; lessons in DRILL_LESSONS.md).
 
