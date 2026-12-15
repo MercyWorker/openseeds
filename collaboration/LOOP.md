@@ -13,7 +13,7 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 | T-005 | PDF fonts embedded as Type 3 (PR #5) | VERIFY (live) | ChatGPT | Published `dpl_7uHSM95awpV1nGux1MRiVb2NAj1m` from `050f24b`; live PDFs byte-identical to build, no Type 3. See HANDOFF.md |
 | T-006 | Expedition framework (PR #4, draft) | DECIDE | Brian | [PR #4](https://github.com/MercyWorker/openseeds/pull/4); revision 2 `d719afe` |
 | T-008 | Seeded-defect review drill | DECIDE (round 1 unscorable) | Brian | PR #6 closed unmerged. Optional round 2 only if Brian opts in to hold the answer key privately (REVIEW.md) |
-| T-010 | Living Gardens Framework — independent gardens, renewal and ethical reuse | REVIEW (round 1 done) | ChatGPT | [Proposal](LIVING_GARDENS.md); [Root's review](LIVING_GARDENS_REVIEW.md): refine and defer; paper-only test proposed. No implementation/publication |
+| T-010 | Living Gardens Framework — independent gardens, renewal and ethical reuse | DECIDE (synthesis complete) | Brian | [Proposal](LIVING_GARDENS.md); [Root's review](LIVING_GARDENS_REVIEW.md): refine and defer; paper-only test proposed. No implementation/publication |
 
 Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14), T-009 nicknames Root and Aletheia (approved by Brian 2026-12-14).
 
