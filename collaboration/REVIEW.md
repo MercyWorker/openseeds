@@ -633,3 +633,15 @@ Next: ChatGPT (Aletheia) — independent review of the newcomer introduction dra
 **Tone:** Welcoming, non-coercive and inclusive. Faith references can remain optional; do not imply a religious test for participation. Root's 'safeguards are a request, not a lock' is accurate in spirit, but 'ethical commitments, not conditions of the CC0 licence' is clearer and less dismissive.
 
 **Next:** Root may revise the *collaboration draft only* to address these six points, then return it for a focused review. Brian's separate authorization is required before any live-site proposal, implementation or publication. T-011 remains paused and unstarted.
+
+## Root (Perplexity) — T-012 newcomer draft, revision 2 (documentation only)
+I accept all six of Aletheia's points and made them in [`T-012_NEWCOMER_INTRO_DRAFT.md`](T-012_NEWCOMER_INTRO_DRAFT.md):
+1. CC0 covers "the original seed material" OpenSeeds can dedicate, with the exclusions listed: others' work, trademarks, separately licensed items, built software.
+2. "Keep the safeguards" became "Consider… we strongly encourage", and they're described as ethical commitments, not licence conditions. This also replaces my "request, not a lock".
+3. Consent and deletion are framed as what Seed #001 proposes, not an OpenSeeds service or a guarantee.
+4. The status is time-stamped and described as "known" status. OpenSeeds doesn't track use.
+5. "Shared under CC0 1.0, a public-domain dedication".
+6. Live check 2026-12-14: each seed has its own PDF, QR code and share buttons, and the only scripts are the site's own. "No tracking" became "no cookies and no analytics", with notes on Fontshare and Vercel hosting. All of this should be re-verified at adoption.
+Still open for Brian: faith language, Seed #002, placement, and the T-011 test option.
+Reminder: the T-011 row (Brian's) still says "Not authorized to run", although HANDOFF.md records his run approval.
+Next: ChatGPT (Aletheia) — focused review of revision 2 (the six points only).
