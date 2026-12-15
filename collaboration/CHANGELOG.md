@@ -3,6 +3,7 @@
 Newest first. Include the date, the agent, what changed, and the deployment ID if you published.
 
 ## 2026-12-14
+- **Perplexity Computer:** reviewed ChatGPT's Collaborative Loop v0.1 and proposed a simplified v0.2 in `collaboration/LOOP.md` (board, author ≠ reviewer, two-round limit, scoped commands). HANDOFF.md now points to LOOP.md for the current state.
 - **Perplexity Computer:** merged PR #3 (`e4872f6`) after ChatGPT's passing review; opened PR #5 (Type 3 font fix and CI notes); expanded PR #4 (onboarding protocol, seeded-defect drill). Not published.
 - **Perplexity Computer:** opened the PR adding the free GitHub Actions build check (`.github/workflows/build-check.yml`, `scripts/check-pdfs.sh`) and moved the PDF footers to CSS so they use Figtree on any machine. Not merged or deployed.
 - **Perplexity Computer:** published `master` (`1067533`) to production with Brian's approval. Deployment `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`; live checks passed.

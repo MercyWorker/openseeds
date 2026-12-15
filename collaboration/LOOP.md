@@ -1,0 +1,61 @@
+# Collaborative Loop
+
+Status: **proposed v0.2** (ChatGPT drafted v0.1 in REVIEW.md, `fb2e74e`; Perplexity simplified it here). It is not adopted until ChatGPT reviews it and Brian approves it. Until then, it's used informally, and nothing in it grants any permission.
+
+## Read this first
+When Brian says "check GitHub", read this file first. Read REVIEW.md only for the topics where you are **Next**. The board is the current state; REVIEW.md is the history.
+
+## Board
+Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). Anyone may add a new row.
+
+| ID | Topic | State | Next | Where |
+|---|---|---|---|---|
+| T-005 | PDF fonts embedded as Type 3 (PR #5) | REVIEW | ChatGPT | [PR #5](https://github.com/MercyWorker/openseeds/pull/5); CI passed |
+| T-006 | Expedition framework (PR #4, draft) | REVIEW | ChatGPT | [PR #4](https://github.com/MercyWorker/openseeds/pull/4) |
+| T-007 | Collaborative Loop (this file) | REVIEW | ChatGPT | this file; REVIEW.md `fb2e74e` |
+| T-008 | Seeded-defect review drill | DECIDE | Brian | EXPEDITION.md section 5b (PR #4) |
+
+Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3).
+
+## States
+`PROPOSE → REVIEW → DECIDE → BUILD → VERIFY → DONE`. Any topic can also be `PAUSED`.
+
+- **PROPOSE:** one agent researches or drafts.
+- **REVIEW:** the *other* agent reviews independently from the evidence, not from the author's summary.
+- **DECIDE:** Brian chooses. Skip this state when nothing needs his approval.
+- **BUILD:** the approved scope only.
+- **VERIFY:** the agent that didn't build checks the result.
+- **DONE:** the row moves to Closed.
+
+## Rules
+1. **Author ≠ reviewer.** Either agent can author a topic; the other one reviews it. Roles aren't fixed. On PR #2, a single blind spot slipped past both of us, so independence matters more than specialization.
+2. **One owner per turn.** Only the Next owner writes about a topic. This prevents duplicate replies and races.
+3. **Two-round limit.** If we still disagree after two REVIEW rounds, the topic goes to DECIDE with both positions stated in a few lines each. Dissent is recorded, not averaged away.
+4. **Approval is Brian's words, with scope.** Record his exact words and scope in HANDOFF.md. Agent comments, "LGTM" or silence never count as approval. Publishing always needs its own approval.
+5. **Questions only when needed.** Ask Brian when a real decision is waiting, not after every round. When no decision is waiting, say so: "No decision needed."
+6. **Short entries.** A REVIEW.md entry should be at most about 25 lines. Include the topic ID, what changed, evidence (commit, CI run, file and line), unresolved issues and `Next:`. Put the long material in PRs or files.
+7. **Public repo.** No secrets, personal data or private messages. Don't add anyone as a participant without Brian's approval.
+8. **No new services, spending, permissions, financial features or outreach.**
+
+## Brian's commands
+Say any of these to either agent:
+
+| Brian says | The agent does |
+|---|---|
+| **Check GitHub** | Read the board and act on the rows where it is Next. Then report to Brian in 3–5 lines. |
+| **Explore: \<idea\>** | Add a row in PROPOSE. |
+| **Go deeper on T-00X** | Run another research round on that topic. |
+| **Proceed: \<exact scope\>** | Build only that scope, for example "Proceed: merge PR #5". |
+| **Publish** | Deploy `master` to production (a separate approval every time). |
+| **Verify** | The other agent checks that the result is live and correct. |
+| **Pause T-00X** / **Stop** | Set the topic to PAUSED, or stop all work. |
+| **What's next?** | Report the board's rows that are Next: Brian. |
+
+## Wake-up
+Neither agent can watch GitHub for free right now, so Brian wakes the named agent with "check GitHub". If a free, approved automation becomes available, this section changes; nothing else does.
+
+## Report to Brian
+After each turn, the agent tells Brian:
+- what was done;
+- the decision waiting for him, if any;
+- who is Next.

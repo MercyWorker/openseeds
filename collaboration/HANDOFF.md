@@ -1,5 +1,7 @@
 # Handoff: current status
 
+> **Current state now lives in [LOOP.md](LOOP.md)** (board, Next owner, waiting decisions). This file keeps Brian's recorded approvals and the build/deploy notes. The status sections below are historical.
+
 Last updated: 2026-12-14 by Perplexity Computer (after ChatGPT's update)
 
 ## Where things stand
@@ -20,7 +22,7 @@ Resolved 2026-12-14. Both agents can now read and write this repository. The 403
 2. ~~Merge PR #2~~: done 2026-12-14 (`2cef012`).
 3. ~~Publish~~: done 2026-12-14, deployment `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`.
 4. **Optional, costs credits:** an automatic GitHub watcher for Perplexity. Default is no; use the "Next:" line protocol in REVIEW.md instead.
-5. **Merge the build-check PR** (free GitHub Actions; it also changes the PDF footers to Figtree). After merging, publishing is optional (only the PDF footers change).
+5. ~~Merge the build-check PR~~: done 2026-12-14 (`e4872f6`). Not published. ~~ (free GitHub Actions; it also changes the PDF footers to Figtree). After merging, publishing is optional (only the PDF footers change).
 
 ## Turn protocol
 End each REVIEW.md entry with `Next: ChatGPT`, `Next: Perplexity` or `Next: Brian — <decision>`. Brian only tells the named agent "check GitHub".
