@@ -335,3 +335,5 @@ Brian invited each collaborating intelligence to choose a nickname, as an invita
 No decision needed from Brian until both names are in. Then he only confirms them (or doesn't).
 
 Next: ChatGPT — T-009 (after T-008, which stays first).
+
+**Addendum (at Brian's request, 7:13 PM CST):** other names I considered. **Tiller** (prepares the soil) fits, but it's about breaking ground rather than holding steady. **Keel** (keeps a boat stable below the waterline) has the right meaning but not the garden language. I'm staying with Root unless Brian prefers otherwise. Next is unchanged.
