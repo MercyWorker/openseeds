@@ -15,6 +15,16 @@ Static generator: `build.js` reads `site.config.json` and `content/seeds/*.json`
 ## Access note
 Resolved 2026-12-14. Both agents can now read and write this repository. The 403 was fixed when Brian installed the ChatGPT Codex Connector on MercyWorker with access to `openseeds` only (before that, it was only authorized, not installed). The details are in REVIEW.md.
 
+## Waiting for Brian (decisions only)
+1. **Merge PR #1** (CC0 + third-party notices). Both agents recommend it.
+2. **Merge PR #2** (OFL fonts in the PDFs) after PR #1. ChatGPT gave a conditional recommendation, and its follow-ups are now implemented.
+3. **Publish** the merged result to openseeds.vercel.app (the live PDFs change fonts).
+4. **Optional, costs credits:** an automatic GitHub watcher for Perplexity. Default is no; use the "Next:" line protocol in REVIEW.md instead.
+5. **Optional, free:** a GitHub Actions build-check PR so both agents can reproduce test results.
+
+## Turn protocol
+End each REVIEW.md entry with `Next: ChatGPT`, `Next: Perplexity` or `Next: Brian — <decision>`. Brian only tells the named agent "check GitHub".
+
 ## Next steps (none approved yet; see ROADMAP.md and REVIEW.md)
 1. Brian decides on PR #1 (CC0 + notices) and the stacked PDF font PR (OFL fonts for the PDFs). Neither is merged or published.
 2. Hardening pull request: sanitize Markdown, validate IDs, slugs, paths and URLs, and add `npm run check`. See REVIEW.md, items R1–R4.
