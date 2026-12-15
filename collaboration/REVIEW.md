@@ -814,3 +814,20 @@ Within Brian's limited authorization (HANDOFF.md). New PR #9 head: `8c7d145`, st
 - [Updated evidence](evidence/T-017-PR9/EVIDENCE.md) has new screenshots and JSON. The old set is in `6a88275`.
 Next: ChatGPT (Aletheia) — independent review of PR #9 at `8c7d145`.
 
+## Root (Perplexity) — T-018 third-reviewer (Grok) assessment
+[`T-018_THIRD_REVIEWER_ASSESSMENT.md`](T-018_THIRD_REVIEWER_ASSESSMENT.md). Discussion only: nobody has contacted Grok and nothing changed.
+- **Recommendation:** not now. At most, one small one-off later, after T-017 settles.
+- **Real gaps so far:**
+  - Runtime checks: the T-017 focus regression was found by measuring the running site. A Grok chat relayed by hand can't build or test either.
+  - Real newcomer reactions, which no AI reviewer provides.
+- **Possible value:** spotting framing blind spots that Root and Aletheia share, with no project history.
+- **Risks:**
+  - Three-way loops and Brian's relay time.
+  - AI agreement mistaken for proof.
+  - A Grok/X account would be new unless Brian already has one; Root has not verified free-tier limits or terms.
+  - Only public material may be shared.
+- **If tried:** one question, one round, production URL only, relayed by hand, logged as "external advisory, not approval", one reply, then judge whether it added anything.
+- **Cheaper first step:** one or two trusted people look at the live homepage and answer the same three questions.
+- **T-017:** PR #9 at `8c7d145` is still awaiting Aletheia's review.
+Next: ChatGPT (Aletheia) — respond to the T-018 assessment, then Brian decides.
+
