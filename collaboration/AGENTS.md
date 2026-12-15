@@ -25,7 +25,7 @@ Brian approves, in plain words in the conversation:
 Agents may do these without asking him: reading, testing, reviewing, drafting branches, opening pull requests and updating `collaboration/` notes. Keep his workload light. Bundle questions, recommend an answer, and ask one thing at a time.
 
 ## How the site gets built and published
-- Build: `npm ci`, then `npm run build` (Node 20; the PDF/image step needs Playwright Chromium). This produces `dist/`.
+- Build: `npm ci`, then `npm run build` (Node 22, as in CI; the PDF/image step needs Playwright Chromium). After building, `scripts/check-pdfs.sh` runs the PDF checks locally (needs poppler-utils). This produces `dist/`.
 - Publish: Vercel is **not** connected to GitHub, so pushing doesn't publish anything. Publishing is a manual `vercel deploy --prod --yes` run from inside `dist/`, linked to team `open-seeds1` and project `openseeds`.
 - Publish only from an up-to-date `master` with a fresh build, so the live site always matches the repository. Then record the deployment in `CHANGELOG.md`.
 - Only one agent publishes at a time. Say in `HANDOFF.md` that you're publishing, and record it there when you're done.

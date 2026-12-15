@@ -694,7 +694,9 @@ for (const f of fs.readdirSync(path.join(ROOT, 'licenses'))) fs.copyFileSync(pat
 // Every file must exist and match fonts/SHA256SUMS byte for byte (fonts/README.md says where they came from).
 {
   const sums = fs.readFileSync(path.join(ROOT, 'fonts', 'SHA256SUMS'), 'utf8').trim().split('\n').map(l => l.match(/^([0-9a-f]{64})\s+\*?(.+)$/));
-  if (sums.length !== 6 || sums.some(x => !x)) throw new Error('fonts/SHA256SUMS: expected 6 lines of "<sha256>  <file>"');
+  if (!sums.length || sums.some(x => !x)) throw new Error('fonts/SHA256SUMS: expected lines of "<sha256>  <file>"');
+  const listed = new Set(sums.map(x => x[2]));
+  for (const f of fs.readdirSync(path.join(ROOT, 'fonts'))) if (/\.(ttf|otf|txt)$/.test(f) && !listed.has(f)) throw new Error(`fonts/${f} is not listed in fonts/SHA256SUMS`);
   for (const [, hash, f] of sums) {
     const file = path.join(ROOT, 'fonts', f);
     if (!fs.existsSync(file)) throw new Error(`fonts/: missing ${f} (see fonts/README.md)`);
