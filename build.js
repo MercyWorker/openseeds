@@ -636,7 +636,7 @@ ${pageHero({ eyebrow: 'About', title: 'An idea released to grow.', lede: `${esc(
     </div>
     <div class="reveal">
       <p>There are no founders, council members, investors, partners, testimonials, financial contributions, wallet addresses, development teams, traffic figures or impact statistics to report, and none are implied anywhere on this site. Anything hypothetical is labeled as such.</p>
-      <p>This website is a lightweight static presentation: no accounts, no registration, no database, no analytics, no payments and no collection of personal information.</p>
+      <p>This website is a lightweight static presentation: no accounts, no registration, no database, no analytics, no payments and no collection of personal information. Its original work is dedicated to the public domain under CC0 1.0; third-party icons, scripts and fonts keep their own licenses (<a href="${rel}licenses/THIRD_PARTY_NOTICES.txt">third-party notices</a>).</p>
       ${config.repositoryUrl ? `<p>The website’s source code and seed texts are public on GitHub at <a href="${esc(config.repositoryUrl)}" target="_blank" rel="noopener">${esc(config.repositoryUrl.replace(/^https:\/\//, ''))}</a>. Anyone may copy or fork it.</p>` : ''}
       <div class="box" id="name"><h3>About the name</h3><p class="small">Other, unrelated projects use similar names, including the seed-commons initiative <a href="https://www.opensourceseeds.org/en" target="_blank" rel="noopener">OpenSourceSeeds</a>, the <a href="https://osseeds.org/" target="_blank" rel="noopener">Open Source Seed Initiative</a>, the <a href="https://we-are-ols.org/openseeds/" target="_blank" rel="noopener">Open Seeds</a> mentorship program from OLS, the <a href="https://github.com/openseed-cc" target="_blank" rel="noopener">OpenSeed</a> open-source funding project, and an idea marketplace at <a href="https://openseeds.net/" target="_blank" rel="noopener">openseeds.net</a>. This concept is not affiliated with any of them.</p></div>
     </div>
@@ -685,6 +685,17 @@ fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'src/assets/style.css'), path.join(OUT, 'assets/style.css'));
 fs.copyFileSync(path.join(ROOT, 'src/assets/site.js'), path.join(OUT, 'assets/site.js'));
 fs.copyFileSync(path.join(ROOT, 'node_modules/qrcode-generator/dist/qrcode.js'), path.join(OUT, 'assets/qrcode.js'));
+// Third-party license notices travel with the published site (MIT and ISC require the notice in copies).
+fs.mkdirSync(path.join(OUT, 'licenses'), { recursive: true });
+fs.copyFileSync(path.join(ROOT, 'THIRD_PARTY_NOTICES.md'), path.join(OUT, 'licenses', 'THIRD_PARTY_NOTICES.txt'));
+fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'licenses', 'OPENSEEDS-CC0-1.0.txt'));
+for (const f of fs.readdirSync(path.join(ROOT, 'licenses'))) fs.copyFileSync(path.join(ROOT, 'licenses', f), path.join(OUT, 'licenses', f));
+// Fail the build if a pinned package's bundled license no longer matches the committed copy.
+const lucideVer = require(path.join(ROOT, 'node_modules/lucide-static/package.json')).version;
+const lucideCopy = path.join(ROOT, 'licenses', `lucide-static-${lucideVer}-LICENSE.txt`);
+if (!fs.existsSync(lucideCopy) || fs.readFileSync(lucideCopy, 'utf8') !== fs.readFileSync(path.join(ROOT, 'node_modules/lucide-static/LICENSE'), 'utf8')) throw new Error(`licenses/: add lucide-static-${lucideVer}-LICENSE.txt copied from node_modules/lucide-static/LICENSE`);
+const qrVer = require(path.join(ROOT, 'node_modules/qrcode-generator/package.json')).version;
+if (!fs.existsSync(path.join(ROOT, 'licenses', `qrcode-generator-${qrVer}-LICENSE.txt`))) throw new Error(`licenses/: add qrcode-generator-${qrVer}-LICENSE.txt from the upstream js${qrVer} tag`);
 fs.writeFileSync(path.join(OUT, 'assets/favicon.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"').replace(/currentColor/g, '#1f3b2d').replace(/var\(--color-bg, #f7f2e7\)/g, '#f7f2e7').replace(/class="logo-node"/g, 'fill="#b08a3e"'));
 fs.writeFileSync(path.join(OUT, 'assets/logo.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480"').replace(/currentColor/g, '#1f3b2d').replace(/var\(--color-bg, #f7f2e7\)/g, '#f7f2e7').replace(/class="logo-node"/g, 'fill="#b08a3e"'));
 

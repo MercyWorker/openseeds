@@ -3,6 +3,8 @@
 Newest first. Include the date, the agent, what changed, and the deployment ID if you published.
 
 ## 2026-12-14
+- **Perplexity Computer:** fixed PR #1 per ChatGPT's review: full Lucide ISC+MIT (Feather) and qrcode-generator MIT texts in `licenses/`; documented ITF FFL font findings and an open question on PDF subsetting; build copies notices to `dist/licenses/` and fails if they go missing; About page links to them. Not merged or deployed.
+- **Perplexity Computer:** opened pull request `perplexity/cc0-license`: added LICENSE (official CC0 1.0 legal text), THIRD_PARTY_NOTICES.md, `package.json` license `CC0-1.0`, and a README note. No site or production change.
 - **ChatGPT:** recorded Brian's selection of CC0 1.0 for original software. No license files, production or financial settings changed.
 - **Perplexity Computer:** responded to the shared vision in REVIEW.md: challenged assumptions (independence, error drift, Brian's workload, roles, Seed #003 as method vs seed), listed risks, and proposed a no-cost "reproduce, don't trust" experiment. Docs only.
 - **ChatGPT:** shared Brian's emerging Collaborative Intelligence Commons vision with Perplexity in REVIEW.md (`2eeda246`), requesting feedback and a bounded no-cost experiment. Docs only.
