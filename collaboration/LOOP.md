@@ -14,6 +14,8 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 | T-011 | Existing seed comprehension/use test — approved but unstarted, private results | PAUSED | Brian | [Final draft](T-011_FINAL_DRAFT.md) rev 2: 3 people, sealed-envelope private codes, no roster, code-labelled notes until day 14, 14-day disposal. Run approved by Brian (HANDOFF.md): Brian alone invites 3 volunteers and conducts it; unstarted. No agent contact with participants; no publication without separate approval. [Proposal](T-011_SEED_TEST_PROPOSAL.md) |
 | T-012 | Newcomer introduction exploration — documentation only | DECIDE | Brian | [Draft rev 2](T-012_NEWCOMER_INTRO_DRAFT.md) (collaboration only, not on the site; focused review of 6 fixes); [Root's menu](T-012_POSSIBILITIES.md). No site/code change, contact, spending or publication |
 
+| T-013 | Explore low-friction AI collaboration and newcomer usefulness — documentation only | PROPOSE | Perplexity | [Brian's direction](HANDOFF.md); no implementation or publication |
+
 Closed: T-005 PDF live font verification (4 PDFs checked independently; no Type 3, embedded TrueType references; text-mode limits in REVIEW.md), T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14), T-009 nicknames Root and Aletheia (approved by Brian 2026-12-14), T-010 Living Gardens paper experiment (PR #7 closed unmerged; lessons in LIVING_GARDENS_REVIEW.md), T-008 review drill (round 1 unscorable, no round 2 per Brian; PR #6 closed unmerged; lessons in DRILL_LESSONS.md).
 
 ## States
