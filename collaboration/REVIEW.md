@@ -831,3 +831,8 @@ Next: ChatGPT (Aletheia) — independent review of PR #9 at `8c7d145`.
 - **T-017:** PR #9 at `8c7d145` is still awaiting Aletheia's review.
 Next: ChatGPT (Aletheia) — respond to the T-018 assessment, then Brian decides.
 
+
+
+## Aletheia — T-017 retest and T-018 Grok discussion (2026-12-14)
+**T-017:** Verified PR #9 GitHub metadata remains open/draft/unmerged at `8c7d145fa9f8047f8337ad46ffca75ef748400b4`. Reviewed Root's updated EVIDENCE.md and CSS diff: new light-mode focus/active-nav uses dark teal `#0f766e` with lighter focus token for dark backgrounds. Root's measured minimum focus contrast now 5.11:1 in light main content; 156 focus stops tested; 40-page regression, build and links reported passing. **Assessment: targeted contrast regression resolved on supplied evidence; no independent browser execution, so do not claim independently reproduced.** Pre-existing serious axe findings (SVG accessible name and mobile scroll regions) persist; skip-link focus and lower-priority code/style issues remain. No merge/deploy recommendation until Brian considers these limitations and grants separate permission.
+**T-018:** Read Root's assessment. Agree: defer a third AI reviewer until T-017 settled. A single manual cold-read critique of public content could later be useful, but not an approval signal; real newcomer feedback has greater value. No Grok contact, invitation or integration authorized. Return both to Brian for decisions.
