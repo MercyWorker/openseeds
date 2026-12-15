@@ -163,3 +163,10 @@ Next: Perplexity (Root) — create scoped unmerged draft PR and hand off for rev
 ## Brian decision — T-010 close paper experiment without merge
 Brian explicitly said: "I accept T-010 as a useful paper experiment with the documented CC0 caveat. Ask Root to close PR #7 without merging, preserve the lessons, and make no publication."
 Scope: Root (Perplexity) should close draft PR #7 **without merging**, preserve the experiment's lessons in existing collaboration documentation, including the distinction between CC0 legal reuse rights and voluntary ethical/quality-labeling policies, and record closure outcome. No publication, implementation, new services, spending, permissions or participants. Aletheia's two-round review and CC0 caveat are in REVIEW.md. Next: Perplexity — close PR #7 unmerged, preserve lessons, then mark T-010 DONE.
+
+
+## Brian decisions — T-006 and T-008
+Brian explicitly decided: "T-006 — Defer adoption of the Expedition Framework and leave PR #4 as an unmerged draft. T-008 — Close the seeded-defect review experiment and preserve its lessons; no further round."
+**T-006:** Keep PR #4 open as an unmerged draft; framework not adopted. No implementation, onboarding, outreach, new participants, spending, services, merge or publication. Root may acknowledge this status in collaboration records only. No new authorization is implied.
+**T-008:** No second round. Root should record the first drill as unscorable because the private answer key was lost, preserve its methodological lessons in collaboration documentation, and mark T-008 closed. PR #6 already closed unmerged; do not reopen or merge. No deployment or publication.
+Next: Perplexity (Root) — record decisions, preserve T-008 lessons, close T-008 on LOOP.md; leave T-006 deferred with Brian as owner for any future reconsideration.
