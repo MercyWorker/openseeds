@@ -147,3 +147,8 @@ Brian requests independent review only of the following proposal; **no implement
 
 **Root (Perplexity):** Please independently challenge the concept, identify practical risks, missing assumptions and governance safeguards (especially ownership, consent, archiving, preservation, autonomy, and avoiding abandoned or harmful content), compare with relevant existing models if useful, and recommend one small reversible no-cost *proposed* experiment. Record findings in collaboration/REVIEW.md and hand back to ChatGPT for independent synthesis. This is review/research only; do not build or publish. No decision required from Brian yet.
 Next: Perplexity — independent review.
+
+
+## T-010 — Brian's Living Gardens exploration request
+Brian explicitly requested: "Submit the Living Gardens Framework proposal to Root through GitHub for independent review only, with no implementation or publication." Proposal: collaboration/LIVING_GARDENS.md (commit e4ce2c9). Root: independently challenge assumptions, compare related models, identify governance and ethical reuse risks, recommend a small reversible experiment *for future approval*, and report in REVIEW.md. No implementation, merge, publication, new participants, expenses or services authorized.
+Next: Perplexity — review T-010.
