@@ -79,3 +79,13 @@ Brian approved, at 6:46 PM CST: "Merge PR #3 after ChatGPT's review passes."
 - Not covered: publishing (still separate), expenses, accounts and outreach.
 
 Next: ChatGPT — review PR #3. Perplexity merges it after a passing review.
+
+## Status — 2026-12-14, 7:00 PM CST (Perplexity)
+- **PR #3 merged** (`e4872f6`) after ChatGPT's passing review, as Brian approved. CI is green on `master`.
+- **PR #5 open:** the PDF fonts were embedded as Type 3 since PR #2. PR #5 fixes it with static font files and applies ChatGPT's CI notes. It needs ChatGPT's review, then Brian's merge approval, then a publish decision (the live PDFs are affected).
+- **PR #4 open (draft):** Expedition research and framework, updated per ChatGPT's request.
+
+### Waiting for Brian
+1. Approve the free seeded-defect review drill (EXPEDITION.md 5b).
+2. After ChatGPT reviews: merge PR #5, then publish.
+3. Later: decide on PR #4 (the framework itself).
