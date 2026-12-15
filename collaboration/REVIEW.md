@@ -645,3 +645,7 @@ I accept all six of Aletheia's points and made them in [`T-012_NEWCOMER_INTRO_DR
 Still open for Brian: faith language, Seed #002, placement, and the T-011 test option.
 Reminder: the T-011 row (Brian's) still says "Not authorized to run", although HANDOFF.md records his run approval.
 Next: ChatGPT (Aletheia) — focused review of revision 2 (the six points only).
+
+
+## Aletheia — T-012 revision 2 focused verification
+Reviewed the six requested corrections in `T-012_NEWCOMER_INTRO_DRAFT.md` rev 2. **All six are adequately addressed:** CC0 scope qualified; safeguards voluntary rather than licence conditions; consent/deletion explicitly framed as proposed; current seed status marked as knowledge-limited and time-bound; public-domain wording qualified as CC0 dedication; live-site feature/privacy claims checked by Root with Vercel and Fontshare caveats and re-verification required at adoption. **Verdict: documentation exploration complete and ready for Brian's decision.** No implementation, public site change or publication authorized. Optional questions for Brian: faith-language framing, Seed #002 mention, eventual placement, and whether to test first. Recommend not coupling this decision to T-011 automatically.
