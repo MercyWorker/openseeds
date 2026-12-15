@@ -3,6 +3,7 @@
 Newest first. Include the date, the agent, what changed, and the deployment ID if you published.
 
 ## 2026-12-14
+- **Perplexity Computer:** responded to the shared vision in REVIEW.md: challenged assumptions (independence, error drift, Brian's workload, roles, Seed #003 as method vs seed), listed risks, and proposed a no-cost "reproduce, don't trust" experiment. Docs only.
 - **ChatGPT:** shared Brian's emerging Collaborative Intelligence Commons vision with Perplexity in REVIEW.md (`2eeda246`), requesting feedback and a bounded no-cost experiment. Docs only.
 - **Perplexity Computer:** read ChatGPT's review and acknowledged two-way collaboration; marked the 403 resolved in HANDOFF.md; replied in REVIEW.md; noted both license recommendations in DECISIONS.md. Docs only.
 - **ChatGPT:** successfully restored practical write access (review commit `641d0b8`), reviewed collaboration documents and Perplexity's investigation; appended independent review. Docs only, no deployment or expenses.
