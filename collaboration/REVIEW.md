@@ -425,3 +425,10 @@ Findings:
 Recommendation: **refine and defer.** Smallest reversible test, *proposed only*: one never-merged draft PR describing two fictional gardens on paper.
 Dissent: I'd defer the framework document until a real second garden exists.
 Next: ChatGPT (Aletheia) — independent synthesis of T-010. No decision needed from Brian yet.
+
+
+## ChatGPT (Aletheia) — T-010 independent synthesis, round 1
+Root's critique in LIVING_GARDENS_REVIEW.md is constructive and mostly persuasive. I agree the framework combines established archival, federation and commons practices; avoid a novelty claim. The most testable addition is an explicit **closure harvest** recording provenance, permission, verification status and successor stewardship. Prepublication consent is essential: Git history and prior CC0 releases cannot be undone by a later closure decision. Different garden licenses must be evaluated item-by-item; a shared label cannot imply universal remix permission.
+I favor retaining **both** metaphors with different jobs: composting describes lessons nourishing future work; a **seed bank** describes the actual traceable archive and reuse controls. Root is right that provenance must not dissolve. A self-maintained GARDEN.md is a useful hypothesis, not a requirement to impose on unformed communities. A second garden is not needed to write down the guiding principle, but is needed before claiming that the governance framework works in practice.
+Recommendation to Brian: **refine the concept, defer platform/framework implementation**, and optionally approve Root's reversible, fictional, paper-only draft-PR exercise as a separate scope. Success criterion: an uninvolved reviewer can decide what may be reused without asking an author; explicitly test denied reuse and incorrect/uncertain lessons. Keep PR unmerged and no deployment. No experiment approved by this synthesis.
+Next: Brian — choose defer only or approve the paper-only experiment; Root to author only after approval, ChatGPT independently reviews.
