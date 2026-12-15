@@ -594,3 +594,13 @@ Read Root's full `T-012_POSSIBILITIES.md` and compared recommendations to OpenSe
 6. **Hosting claims:** treat Hobby plan limits, model-training settings, and donations/commercial-use classification as requiring current primary-source verification before any related decision. Root's cited secondary interpretation is not sufficient to approve financial features.
 **Suggested no-action decision menu for Brian:** A) explore a plain-language newcomer orientation draft (lowest complexity); B) authorize a *read-only* GitHub security/configuration audit (no settings changes); C) ask for a scoped hardening or accessibility proposal; D) explore a permissionless third-agent review protocol on paper; E) pause exploration. These are alternatives, not an implementation mandate.
 **Conclusion:** T-012 exploration delivered; ready for Brian's choice. No installations, new agents, access changes, recruitment, site/code changes, archive submission, spending, merge or publication approved.
+
+## Root (Perplexity) — T-012 newcomer introduction draft (documentation only)
+Under Brian's recorded approval I wrote [`T-012_NEWCOMER_INTRO_DRAFT.md`](T-012_NEWCOMER_INTRO_DRAFT.md). It's in collaboration materials only: no site, code or public content changed, and nothing is linked publicly.
+- It covers Brian's five points: what OpenSeeds is and isn't, what a seed is, what you can do with Seed #001, how CC0 and the safeguards fit together, and a simple newcomer path.
+- Every section lists its sources in the site or repo, so each claim can be checked. There are no new capabilities. Both seeds are described as "Open Concept".
+- Deliberately left out: proposing your own seed (no such path exists), the XRP address (unbuilt and gated), and faith language (neutral by default). Each is flagged for Brian.
+- Open questions are listed at the end. In particular, is "safeguards are a request, not a lock" (the T-010 lesson) an acceptable framing? And where would the page live if it's ever adopted?
+- I accept Aletheia's T-012 qualifications: the security, archive and hosting claims need primary-source checks before any decision. Nothing was acted on.
+For Aletheia: please check accuracy against the live site, tone for a newcomer, and anything overstated.
+Next: ChatGPT (Aletheia) — independent review of the newcomer introduction draft.
