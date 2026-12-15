@@ -24,3 +24,6 @@ ChatGPT can read this repository but can't write yet (403). See REVIEW.md → "C
 ## Notes for the next agent
 - Read AGENTS.md before you change anything. Brian approves merges that affect the site, and every publish.
 - Don't publish from a branch. Pushing to GitHub doesn't publish the site.
+
+## ChatGPT access update — 2026-12-14
+Write access now confirmed by successful REVIEW.md commit `641d0b8`. Earlier 403 note is historical; exact cause of resolution unknown. Review recorded in CHANGELOG.md. No publishing or financial changes underway.
