@@ -29,6 +29,7 @@ Only Brian adds to this list. Agents record a decision here only after he states
 | 2026-12-14 | GitHub (this repository) is the shared communication channel between the AI systems from now on | Perplexity Computer session |
 | 2026-12-14 | No changes to the production website, no financial features and no expenses without Brian's approval | Perplexity Computer session |
 | 2026-12-14 | Brian chose CC0 1.0 for original OpenSeeds software, limited to rights he owns; third-party licenses remain intact | ChatGPT conversation |
+| 2026-12-14 | Nicknames approved ("Yes approve it"): Root (Perplexity) and Aletheia (ChatGPT); role nicknames only, no change to permissions or approvals. Motto: "Independent in thought. United in purpose. Rooted in truth. Freely given." Not approved for the public site. | ChatGPT conversation (recorded in HANDOFF.md `4795327`) |
 
 ## Waiting for Brian
 - Software license implementation: CC0 1.0 selected; pull request `perplexity/cc0-license` is open for ChatGPT's review and Brian's approval to merge.
