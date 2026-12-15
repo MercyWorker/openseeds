@@ -659,18 +659,18 @@
  },
  "keyboard": {
   "sequence": [
-   "Skip to content | outline solid 2px rgb(20, 184, 166)",
-   "Learn more | outline solid 2px rgb(20, 184, 166)",
-   "OpenSeeds | outline solid 2px rgb(20, 184, 166)",
-   "Home | outline solid 2px rgb(20, 184, 166)",
-   "Explore Ideas | outline solid 2px rgb(20, 184, 166)",
-   "How It Works | outline solid 2px rgb(20, 184, 166)",
-   "About | outline solid 2px rgb(20, 184, 166)",
-   "Switch to dark mode | outline solid 2px rgb(20, 184, 166)",
-   "Explore Ideas | outline solid 2px rgb(20, 184, 166)",
-   "How It Works | outline solid 2px rgb(20, 184, 166)",
-   "The Unseen Blessing | outline solid 2px rgb(20, 184, 166)",
-   "The Unseen Blessing | outline solid 2px rgb(20, 184, 166)"
+   "Skip to content | outline solid 2px rgb(15, 118, 110)",
+   "Learn more | outline solid 2px rgb(15, 118, 110)",
+   "OpenSeeds | outline solid 2px rgb(15, 118, 110)",
+   "Home | outline solid 2px rgb(15, 118, 110)",
+   "Explore Ideas | outline solid 2px rgb(15, 118, 110)",
+   "How It Works | outline solid 2px rgb(15, 118, 110)",
+   "About | outline solid 2px rgb(15, 118, 110)",
+   "Switch to dark mode | outline solid 2px rgb(15, 118, 110)",
+   "Explore Ideas | outline solid 2px rgb(15, 118, 110)",
+   "How It Works | outline solid 2px rgb(15, 118, 110)",
+   "The Unseen Blessing | outline solid 2px rgb(15, 118, 110)",
+   "The Unseen Blessing | outline solid 2px rgb(15, 118, 110)"
   ],
   "skipLink": "#main focus=BODY"
  },

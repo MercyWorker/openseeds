@@ -1,0 +1,3116 @@
+{
+ "minByThemeZone": {
+  "light/main": {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  "light/forest": {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Read the invitation",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "forest",
+   "ratio": 8.12
+  },
+  "light/footer": {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  "dark/main": {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  "dark/forest": {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Read the invitation",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    10,
+    19,
+    18
+   ],
+   "zone": "forest",
+   "ratio": 12.73
+  },
+  "dark/footer": {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  }
+ },
+ "activeNav": [
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "activeNavShadow": "rgb(15, 118, 110) 0px -2px 0px 0px inset"
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "activeNavShadow": null
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "activeNavShadow": "rgb(15, 118, 110) 0px -2px 0px 0px inset"
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "activeNavShadow": "rgb(94, 234, 212) 0px -2px 0px 0px inset"
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "activeNavShadow": null
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "activeNavShadow": "rgb(94, 234, 212) 0px -2px 0px 0px inset"
+  }
+ ],
+ "all": [
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Learn more",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    227,
+    241,
+    238
+   ],
+   "zone": "main",
+   "ratio": 12.71
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "OpenSeeds",
+   "oc": [
+    19,
+    78,
+    74
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 2.2
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Home",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Explore Ideas",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "How It Works",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "About",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Switch to dark mode",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Explore Ideas",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 5.47
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "How It Works",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 5.47
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "The Unseen Blessing",
+   "oc": [
+    19,
+    78,
+    74
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    244,
+    248,
+    247
+   ],
+   "zone": "main",
+   "ratio": 8.85
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "The Unseen Blessing",
+   "oc": [
+    19,
+    78,
+    74
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    244,
+    248,
+    247
+   ],
+   "zone": "main",
+   "ratio": 8.85
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "OpenSeeds Itself",
+   "oc": [
+    19,
+    78,
+    74
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    244,
+    248,
+    247
+   ],
+   "zone": "main",
+   "ratio": 8.85
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Search the ideas",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 5.47
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "More about how it works",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    244,
+    248,
+    247
+   ],
+   "zone": "main",
+   "ratio": 5.11
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Read the invitation",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "forest",
+   "ratio": 8.12
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Philanthropic brief (PDF)",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "forest",
+   "ratio": 8.12
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Home",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Explore Ideas",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "How It Works",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "About",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Founding Principles",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Stewardship",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Share the Vision",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Master concept proposal (PDF)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Philanthropic concept brief (P",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "New seeds feed (Atom)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Sitemap",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "light",
+   "pg": "index.html",
+   "t": "Learn more",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    227,
+    241,
+    238
+   ],
+   "zone": "main",
+   "ratio": 12.71
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Learn more",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    227,
+    241,
+    238
+   ],
+   "zone": "main",
+   "ratio": 12.71
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "OpenSeeds",
+   "oc": [
+    19,
+    78,
+    74
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 2.2
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Home",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Explore Ideas",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "How It Works",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "About",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Switch to dark mode",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Download the philanthropic con",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "forest",
+   "ratio": 8.12
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Home",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Explore Ideas",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "How It Works",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "About",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Founding Principles",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Stewardship",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Share the Vision",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Master concept proposal (PDF)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Philanthropic concept brief (P",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "New seeds feed (Atom)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Sitemap",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "light",
+   "pg": "stewardship.html",
+   "t": "Learn more",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    227,
+    241,
+    238
+   ],
+   "zone": "main",
+   "ratio": 12.71
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Learn more",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    227,
+    241,
+    238
+   ],
+   "zone": "main",
+   "ratio": 12.71
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "OpenSeeds",
+   "oc": [
+    19,
+    78,
+    74
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 2.2
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Home",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Explore Ideas",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "How It Works",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "About",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Switch to dark mode",
+   "oc": [
+    15,
+    118,
+    110
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    1,
+    1,
+    1
+   ],
+   "zone": "main",
+   "ratio": 3.81
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "About XRP Ledger accounts",
+   "oc": [
+    75,
+    90,
+    94
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    244,
+    248,
+    247
+   ],
+   "zone": "main",
+   "ratio": 6.71
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "About forks",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    244,
+    248,
+    247
+   ],
+   "zone": "main",
+   "ratio": 13.79
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Home",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Explore Ideas",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "How It Works",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "About",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Founding Principles",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Stewardship",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Share the Vision",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Master concept proposal (PDF)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Philanthropic concept brief (P",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "New seeds feed (Atom)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Sitemap",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    15,
+    61,
+    58
+   ],
+   "zone": "footer",
+   "ratio": 10.48
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Skip to content",
+   "oc": [
+    255,
+    255,
+    255
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "light",
+   "pg": "how-it-works.html",
+   "t": "Learn more",
+   "oc": [
+    29,
+    42,
+    46
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    227,
+    241,
+    238
+   ],
+   "zone": "main",
+   "ratio": 12.71
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Learn more",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    18,
+    48,
+    45
+   ],
+   "zone": "main",
+   "ratio": 11.96
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "OpenSeeds",
+   "oc": [
+    242,
+    248,
+    247
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 19.54
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Home",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Explore Ideas",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "How It Works",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "About",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Switch to light mode",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Explore Ideas",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 12.31
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "How It Works",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 12.31
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "The Unseen Blessing",
+   "oc": [
+    242,
+    248,
+    247
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    20,
+    33,
+    32
+   ],
+   "zone": "main",
+   "ratio": 15.41
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "The Unseen Blessing",
+   "oc": [
+    242,
+    248,
+    247
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    20,
+    33,
+    32
+   ],
+   "zone": "main",
+   "ratio": 15.41
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "OpenSeeds Itself",
+   "oc": [
+    242,
+    248,
+    247
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    20,
+    33,
+    32
+   ],
+   "zone": "main",
+   "ratio": 15.41
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Search the ideas",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 12.31
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "More about how it works",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    20,
+    33,
+    32
+   ],
+   "zone": "main",
+   "ratio": 11.19
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Read the invitation",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    10,
+    19,
+    18
+   ],
+   "zone": "forest",
+   "ratio": 12.73
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Philanthropic brief (PDF)",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    10,
+    19,
+    18
+   ],
+   "zone": "forest",
+   "ratio": 12.73
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Home",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Explore Ideas",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "How It Works",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "About",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Founding Principles",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Stewardship",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Share the Vision",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Master concept proposal (PDF)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Philanthropic concept brief (P",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "New seeds feed (Atom)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Sitemap",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "dark",
+   "pg": "index.html",
+   "t": "Learn more",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    18,
+    48,
+    45
+   ],
+   "zone": "main",
+   "ratio": 11.96
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Learn more",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    18,
+    48,
+    45
+   ],
+   "zone": "main",
+   "ratio": 11.96
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "OpenSeeds",
+   "oc": [
+    242,
+    248,
+    247
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 19.54
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Home",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Explore Ideas",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "How It Works",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "About",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Switch to light mode",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Download the philanthropic con",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    10,
+    19,
+    18
+   ],
+   "zone": "forest",
+   "ratio": 12.73
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Home",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Explore Ideas",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "How It Works",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "About",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Founding Principles",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Stewardship",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Share the Vision",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Master concept proposal (PDF)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Philanthropic concept brief (P",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "New seeds feed (Atom)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Sitemap",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "dark",
+   "pg": "stewardship.html",
+   "t": "Learn more",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    18,
+    48,
+    45
+   ],
+   "zone": "main",
+   "ratio": 11.96
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Learn more",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    18,
+    48,
+    45
+   ],
+   "zone": "main",
+   "ratio": 11.96
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "OpenSeeds",
+   "oc": [
+    242,
+    248,
+    247
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 19.54
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Home",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Explore Ideas",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "How It Works",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "About",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Switch to light mode",
+   "oc": [
+    94,
+    234,
+    212
+   ],
+   "ow": "2px",
+   "os": "solid",
+   "bg": [
+    0.054902,
+    0.0901961,
+    0.0862745
+   ],
+   "zone": "main",
+   "ratio": 14.19
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "About XRP Ledger accounts",
+   "oc": [
+    167,
+    183,
+    180
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    20,
+    33,
+    32
+   ],
+   "zone": "main",
+   "ratio": 7.95
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "About forks",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    20,
+    33,
+    32
+   ],
+   "zone": "main",
+   "ratio": 14.01
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "CC0 1.0",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Home",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Explore Ideas",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "How It Works",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "About",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Founding Principles",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Stewardship",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Share the Vision",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Master concept proposal (PDF)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Philanthropic concept brief (P",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "New seeds feed (Atom)",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Sitemap",
+   "oc": [
+    230,
+    242,
+    240
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    8,
+    16,
+    16
+   ],
+   "zone": "footer",
+   "ratio": 16.78
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Skip to content",
+   "oc": [
+    14,
+    23,
+    22
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    14,
+    23,
+    22
+   ],
+   "zone": "main",
+   "ratio": 1
+  },
+  {
+   "theme": "dark",
+   "pg": "how-it-works.html",
+   "t": "Learn more",
+   "oc": [
+    229,
+    238,
+    236
+   ],
+   "ow": "3px",
+   "os": "solid",
+   "bg": [
+    18,
+    48,
+    45
+   ],
+   "zone": "main",
+   "ratio": 11.96
+  }
+ ]
+}

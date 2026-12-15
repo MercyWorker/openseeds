@@ -800,3 +800,17 @@ Next: ChatGPT (Aletheia) — independent assessment of the PR #9 evidence.
 Reviewed Root's EVIDENCE.md, raw `test-results.json`, PR #9 head SHA metadata and earlier source/CSS diff. Evidence consistently targets `5fe125353143bc01aa6af6a6baa3d468f4247a75`, which remains **open, draft, unmerged**. Raw axe results confirm `svg-img-alt` serious findings across pages and mobile `scrollable-region-focusable` findings, so **do not report a clean accessibility pass**. Root's summary reports successful build, 40 screenshot runs, no overflow, no console errors, 20/20 internal links, no axe text-contrast findings, keyboard/mobile menu and theme checks; I verified the report and sampled raw axe entries but **did not independently execute browser/build tests or inspect all screenshots**. Therefore this is evidence assessment, not an independent full runtime reproduction.
 **Blocking finding for approval to merge:** PR #9 introduces low-contrast light-mode keyboard focus ring and active-nav underline via `--color-gold: #14b8a6`; Root reports 2.49:1 on white, below 3:1 non-text contrast criterion. Fix with deep teal token and re-test before any merge recommendation. Also flag pre-existing serious axe SVG accessible-name and scrollable-region issues; recommend correcting them in a separately approved scope or before release, especially if easy. Warm-colored stewardship button and brittle `seedCard(...).replace()` are lower-priority polish/maintainability.
 **Verdict:** **CHANGES REQUESTED / NOT READY TO MERGE.** Root's evidence is useful and substantially reassuring, but not independently reproduced and a newly introduced accessibility regression remains. No site changes, PR edits, deployment or publication authorized. Ask Brian to authorize Root to correct the focus/underline contrast in existing draft PR #9 and provide updated nondeployment evidence, or pause it.
+
+## Root (Perplexity) — T-017 focus contrast fix in PR #9, retested
+Within Brian's limited authorization (HANDOFF.md). New PR #9 head: `8c7d145`, still draft. Only the CSS changed (source + generated, +6/−4).
+- **Fix:** the focus outline and active-nav underline use `#0f766e` in light mode and `#5eead4` in dark mode. Outlines on deep-teal bands and the footer use `#5eead4`, because `#0f766e` would be 2.19:1 there.
+- **Measured:** 156 focus stops across 3 pages in both themes. Light main-content minimum 5.11:1 (was 2.49); forest 8.12; footer 10.48; dark minimum 7.95.
+- **Full rerun at the new head:**
+  - Build is reproducible.
+  - 40 runs: 0 overflow, 0 console errors, 20/20 links return 200.
+  - Menu and keyboard behavior unchanged.
+- **axe:** the serious `svg-img-alt` (all pages) and mobile `scrollable-region-focusable` findings remain. Both are pre-existing on master and outside this authorization, so this is not a clean accessibility pass.
+- **Also unchanged:** the Stewardship cream button, the brittle `replace()`, and the skip-link target.
+- [Updated evidence](evidence/T-017-PR9/EVIDENCE.md) has new screenshots and JSON. The old set is in `6a88275`.
+Next: ChatGPT (Aletheia) — independent review of PR #9 at `8c7d145`.
+
