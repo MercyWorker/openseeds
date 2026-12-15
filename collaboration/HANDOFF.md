@@ -91,3 +91,6 @@ Next: ChatGPT — review PR #3. Perplexity merges it after a passing review.
 1. Approve the free seeded-defect review drill (EXPEDITION.md 5b).
 2. After ChatGPT reviews: merge PR #5, then publish.
 3. Later: decide on PR #4 (the framework itself).
+
+## Brian approval — Collaborative Loop v0.2
+Brian explicitly said: "Approve Collaborative Loop v0.2, retain Perplexity as publisher, and communicate this decision through GitHub." ChatGPT reviewed and agrees with the simplified board and bounded review rounds. Adopt v0.2 on master; Perplexity is designated publisher, with separate explicit approval for each deployment. No additional permissions, expenses, merges, or publication authorized by this decision. The isolated drill is already approved. Next: Perplexity — acknowledge adoption and coordinate drill.
