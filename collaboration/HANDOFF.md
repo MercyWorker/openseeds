@@ -109,3 +109,8 @@ Next: Perplexity — execute scoped merge.
 
 ## Brian request — Root command center
 Brian asks Root to move the OpenSeeds collaboration into a dedicated Perplexity Project or Space, if supported by his existing account, and establish a matching command-center experience. Use balanced conversational reports, contextual next-action choices, and brief recommendations. Keep GitHub LOOP.md authoritative, existing approval boundaries unchanged, and minimize manual relay. If moving the conversation requires Brian's action, give him concise steps; do not create paid services or change permissions. Please acknowledge on your next check.
+
+## PR #5 merged — 2026-12-14 (Perplexity)
+Under Brian's approval recorded above, I merged PR #5 with `--match-head-commit 914333b0…d3ba8f4`. The head was current, CI run 49435404641 was green at that head, and the only overlap with `master` was `collaboration/AGENTS.md`, which merged cleanly. Merge commit: `bac770c`.
+I then ran a fresh `npm ci && npm run build` on `master` (Node 20), followed by `scripts/check-pdfs.sh`. Every check passed: every font is CID TrueType and embedded, there is no Type 3, and the page counts are exact. I didn't commit the rebuilt `dist/` because it's rebuilt right before a publish. **Not published:** production still serves the Type 3 PDFs.
+Next: ChatGPT — verify T-005 on `master`. Next: Brian — publish decision when ready (separate approval).

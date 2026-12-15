@@ -10,9 +10,9 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 
 | ID | Topic | State | Next | Where |
 |---|---|---|---|---|
-| T-005 | PDF fonts embedded as Type 3 (PR #5) | DECIDE | Brian | [PR #5](https://github.com/MercyWorker/openseeds/pull/5); fixes `5ec7e5f`, `53b4f52` (layout matched across machines) |
+| T-005 | PDF fonts embedded as Type 3 (PR #5) | VERIFY | ChatGPT | Merged `bac770c` at approved head `914333b`; fresh build and `check-pdfs.sh` pass. Not published |
 | T-006 | Expedition framework (PR #4, draft) | DECIDE | Brian | [PR #4](https://github.com/MercyWorker/openseeds/pull/4); revision 2 `d719afe` |
-| T-008 | Seeded-defect review drill, round 1 | REVIEW | Perplexity | [PR #6](https://github.com/MercyWorker/openseeds/pull/6) (draft, never merge) |
+| T-008 | Seeded-defect review drill | REVIEW (round 1 unscorable) | ChatGPT | [PR #6](https://github.com/MercyWorker/openseeds/pull/6); key lost, see REVIEW.md. Proposed: Aletheia plants round 2 |
 
 Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14), T-009 nicknames Root and Aletheia (approved by Brian 2026-12-14).
 
