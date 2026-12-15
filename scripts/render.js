@@ -17,12 +17,14 @@ const m = JSON.parse(fs.readFileSync(path.join(PRINT, 'manifest.json'), 'utf8'))
     // Fail rather than silently falling back to system fonts.
     const loaded = await page.evaluate(async () => { await document.fonts.ready; return [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family.replace(/["']/g, '')); });
     for (const fam of ['Source Serif 4', 'Figtree']) if (!loaded.includes(fam)) throw new Error(`${src}: font "${fam}" did not load (loaded: ${loaded.join(', ') || 'none'})`);
-    await page.pdf({ path: path.join(OUT, dest), format: 'Letter', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true,
-      displayHeaderFooter: true, headerTemplate: '<span></span>',
-      footerTemplate: `<div style="width:100%;font-size:7.5pt;color:#7a7668;padding:0 0.9in;display:flex;justify-content:space-between;font-family:sans-serif"><span>${title}</span><span>Open concept proposal · <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>` });
-    // Inventory the embedded fonts: only the OFL PDF fonts plus the footer's system sans-serif are allowed.
+    // Page footers are CSS @page margin boxes, so they use the page's embedded Figtree instead of the machine's sans-serif font.
+    const q = (t) => JSON.stringify(String(t));
+    const box = "font-family: 'Figtree', sans-serif; font-size: 7.5pt; color: #7a7668;";
+    await page.addStyleTag({ content: `@page { @bottom-left { content: ${q(title)}; ${box} } @bottom-right { content: "Open concept proposal · " counter(page) "/" counter(pages); ${box} } }` });
+    await page.pdf({ path: path.join(OUT, dest), format: 'Letter', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true });
+    // Inventory the embedded fonts: only the OFL PDF fonts are allowed.
     const names = [...new Set([...fs.readFileSync(path.join(OUT, dest)).toString('latin1').matchAll(/\/FontName\s*\/(?:[A-Z]{6}\+)?([A-Za-z0-9-]+)/g)].map(x => x[1]))];
-    const bad = names.filter(n => !/^(SourceSerif4|Figtree|NotoSans)/.test(n));
+    const bad = names.filter(n => !/^(SourceSerif4|Figtree)/.test(n));
     if (bad.length || !names.some(n => n.startsWith('SourceSerif4')) || !names.some(n => n.startsWith('Figtree'))) throw new Error(`${dest}: unexpected embedded fonts: ${names.join(', ')}`);
     console.log('pdf', dest, '·', names.join(', '));
   };

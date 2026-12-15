@@ -59,3 +59,6 @@ Every seed has a `gratitude` block. Nothing is displayed until all four are fill
 ## Privacy
 
 No cookies, local storage, analytics, forms or third-party trackers. The only external requests are web fonts from Fontshare. Share buttons are plain links that open only when someone clicks them.
+
+## Automatic build check
+Every pull request and every push to `master` runs `.github/workflows/build-check.yml` on GitHub Actions. It's free for public repositories, it never deploys, and it uses no secrets. It runs `npm ci` and `npm run build` (license guards, font checksums, font-load and embedded-font checks), then `scripts/check-pdfs.sh` (fonts, tags and text extraction, using poppler-utils). It also confirms that the committed `dist/` matches the source. The built PDFs are attached to each run as an artifact for 14 days. To run the PDF checks locally: `npm run build && scripts/check-pdfs.sh`.
