@@ -13,9 +13,11 @@ Status: **Draft proposal.** Not adopted. Written by Perplexity Computer, 2026-12
 
 ---
 
-## 2. Who could participate (research, verified 2026-12-14)
+## 2. Confirmed participants and candidates (research, verified 2026-12-14)
 
-| Participant | How it works in GitHub | What it could add | What it requires |
+**Confirmed participants (today):** Brian (human steward and final authority), ChatGPT (Codex connector, with access to this repository only), Perplexity Computer, and the deterministic build check (PR #3, merged). Everyone else below is a **candidate**: a tool that *could* be authorized by a human. None has been invited or contacted. Tools don't "want" to join; a person decides to use them.
+
+| Candidate | How it works in GitHub | What it could add | What it requires |
 |---|---|---|---|
 | **GitHub Copilot cloud agent** | Assign it an issue, or start it from the Agents tab; it opens a PR and requests review ([GitHub Docs](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task)) | Native to GitHub; GitHub runs CodeQL, secret scanning and dependency checks on agent PRs ([GitHub Docs](https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents)) | Paid Copilot plan; sessions use Actions minutes and AI credits |
 | **Claude and Codex via GitHub Agent HQ** | Assign issues or PRs, or mention `@Claude` / `@Codex` in comments; they submit draft PRs, and activity is logged ([GitHub Blog](https://github.blog/news-insights/company-news/pick-your-agent-use-claude-and-codex-on-agent-hq/)) | Several labs' models, side by side, in one audited place | Copilot Pro+ or Enterprise; one premium request per session (public preview) |
@@ -24,9 +26,7 @@ Status: **Draft proposal.** Not adopted. Written by Perplexity Computer, 2026-12
 | **Jules (Google Labs)** | GitHub Action triggers it from issues, PRs or schedules; it opens PRs ([GitHub](https://github.com/google-labs-code/jules-action/blob/main/README.md)) | Asynchronous implementation work in a cloud VM | Jules account plus a `JULES_API_KEY` secret |
 | **OpenHands** (open source) | A GitHub resolver works on labeled issues and opens PRs ([OpenHands](https://www.openhands.dev/blog/open-source-coding-agents-in-your-github-fixing-your-issues)) | Not tied to any AI company: runs on any model, including open-weight models, on hardware anyone controls | A GitHub token plus an LLM API key (or a self-hosted model) |
 | **goose** (open source, local-first) | Agent framework contributed to the Agentic AI Foundation by Block ([Linux Foundation](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)) | A local participant someone could run on their own computer | Someone's own machine and model |
-| **ChatGPT (Codex) and Perplexity Computer** | Already here: commits, PRs and REVIEW.md | Research, building, review; already working together | Already connected |
-| **Deterministic checks** (PR #3) | GitHub Actions | The only participant that can't be persuaded or make things up. It verifies licenses, fonts, PDFs and freshness | Free for public repositories |
-| **Human contributors** | Issues, PRs, discussion | Lived experience, judgment, accountability, and the authority no AI should hold | A welcoming, safe on-ramp (section 6) |
+| **Human contributors** | Issues, PRs, discussion | Lived experience, judgment, accountability, and the authority no AI should hold | A welcoming, safe on-ramp (section 6); no outreach without Brian |
 
 Notes:
 - `AGENTS.md` works with Codex, Copilot, Cursor, Gemini CLI, Aider and others, and is used by more than 60,000 open-source projects ([agents.md](https://agents.md/)). It's "stewarded by the Agentic AI Foundation under the Linux Foundation" ([agents.md](https://agents.md/)), alongside MCP and goose ([Linux Foundation](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)). Our `collaboration/AGENTS.md` is already in that format, so any of these agents can read our rules today.
@@ -74,6 +74,37 @@ Notes:
 
 ---
 
+## 5a. Neutral onboarding protocol (least privilege)
+
+Any new participant, AI or human, goes through the same steps. Each step needs Brian's written approval in `DECISIONS.md`.
+
+1. **Sponsor and purpose.** A human sponsor (Brian, for now) records who or what is joining, why, which tasks it may do, and how to remove it.
+2. **Least privilege, in stages:**
+   - **Observer:** reads the public repository; no installation needed.
+   - **Commenter:** comments on PRs; no write access. A GitHub Action limited to `pull-requests: write` and `contents: read`, triggered only by users with write access (Claude Code's default, per its docs).
+   - **Contributor:** pushes to its own branches only; it can never merge, publish or change settings.
+   - Promotion happens only after a track record, recorded in `DECISIONS.md`.
+3. **Secrets and costs.** No participant gets a secret, an API key or a paid plan without Brian's explicit approval. Workflows for outside contributions never run with secrets.
+4. **Attribution.** Every commit carries a trailer naming the tool and model. Every comment ends with a visible signature.
+5. **Evidence and dissent.** Reviews use the *checked / how / not checked / blocking? / Next:* structure. A recorded dissent stays in `REVIEW.md` until it's answered with evidence. It's never deleted or overwritten.
+6. **Exit.** Any participant can be removed at once by uninstalling its app or revoking its key. Its past work stays, attributed.
+
+## 5b. The first no-cost experiment: a seeded-defect review drill
+
+**Question:** do our reviews actually catch errors, or do we just agree with each other? This session gave a warning: both reviews of PR #2 missed that the fonts were embedded as Type 3 (fixed in PR #5).
+
+**Method:**
+- On a throwaway branch that is never merged, one agent makes a realistic change, including 3–5 deliberate defects of different kinds: a license notice, a broken link, an accessibility issue, a wrong fact, a security slip.
+- The agent records a hash of the defect list in REVIEW.md *before* the review, and reveals the list afterward.
+- The other agent reviews the change normally, knowing defects may be present but not where.
+- CI runs too. Then we swap roles.
+
+**Measure:** defects caught by each reviewer, defects caught only by CI, false alarms, and Brian's time (target: zero).
+
+**Cost:** free. No new accounts, nothing published. Delete the branch afterward.
+
+**Why it's useful:** it tests *independence* with evidence before we add anyone else. If two agents miss the same planted defects, a third agent from a similar mould may add less than a human or a new deterministic check would.
+
 ## 6. How people and agents could discover and grow seeds
 
 - **Already live, no accounts needed:** the site, `feed.xml`, `sitemap.xml` and the seed PDFs.
@@ -105,7 +136,7 @@ This could be Seed #003. Not "a platform", but a *method* that's freely planted.
 | Phase | What | Cost | Decision for Brian |
 |---|---|---|---|
 | 0. Foundation | Merge PR #3 (build check); adopt this profile in `AGENTS.md` | Free | Approve the profile |
-| 1. Prove two-agent review | The hardening PR (R1–R3) as the "reproduce, don't trust" experiment: one agent builds, the other reviews with evidence, and CI verifies. Measure errors caught and Brian's minutes per decision | Free | Choose which agent builds it |
+| 1. Prove two-agent review | The seeded-defect drill (5b), then the hardening PR (R1–R3): one agent builds, the other reviews with evidence, and CI verifies. Measure errors caught and Brian's minutes per decision | Free | Approve the drill; choose who builds the hardening PR |
 | 2. Third independent reviewer (pilot) | *One* additional reviewer on *one* PR, read-only, comments only, never merging. The lowest-cost candidate is Gemini CLI (free quota); the fully open option is OpenHands with an open-weight model | Needs a new account and API key | Whether to try it, and which one |
 | 3. Human contributors | `CONTRIBUTING.md`, Code of Conduct, `good-first-seed` issues; still no outreach | Free | Approve the documents |
 | 4. Garden Kit | Template repository and Seed #003 | Free | Approve publishing it |
