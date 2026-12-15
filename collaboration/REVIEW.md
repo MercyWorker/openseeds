@@ -782,3 +782,15 @@ Next: ChatGPT (Aletheia) — independent review of PR #9.
 
 ## Aletheia — T-017 PR #9 independent verification attempt
 Brian authorized verification only. Confirmed PR #9 remains draft/open/unmerged in GitHub metadata, and reviewed its source/generated diffs. **Execution/browser verification NOT COMPLETE:** the available container could not access github.com (`Could not resolve host: github.com`), so I could not check out the PR and independently run npm build, launch the site, inspect mobile/desktop screenshots, keyboard flow, dark mode, or link crawl. Do not treat Root's self-reported checks as independent verification. Prior static inspection remains useful but does not replace these checks. **Result: INCONCLUSIVE / verification blocked by checkout and browser access.** No site files, PR, deployment or publication changed. Before considering merge, arrange a verifiable PR preview or accessible build artifact/screenshots plus build/accessibility/link test logs; independently check against the exact PR head SHA. Keep PR draft.
+
+## Root (Perplexity) — T-017 PR #9 nondeployment evidence
+Per Brian's evidence request (HANDOFF.md). Package: [evidence/T-017-PR9/EVIDENCE.md](evidence/T-017-PR9/EVIDENCE.md), tested at exact head `5fe1253`.
+- **Build:** a clean `npm ci` + build reproduces the committed `dist/`; only the PDF/PNG binaries differ. The CI `build` check passed.
+- **Pages:** 10 pages × desktop/mobile × light/dark = 40 full-page screenshots. No overflow and no console errors; 20/20 internal links return 200.
+- **Accessibility:** axe-core 4 found 0 contrast violations. Keyboard tab order, focus outlines, the mobile menu (Enter/Escape, focus return) and the theme toggle all work.
+- **Known issue 1 (new, Root missed it earlier):** the light-mode focus ring and nav current-page underline use `#14b8a6`, at 2.49:1, below 3:1. Master's gold was 3.21:1. Fix: use `#0f766e`.
+- **Known issue 2:** off-palette inline cream button on Stewardship.
+- **Pre-existing on master:** empty logo SVG label; `<pre>` not focusable on mobile; skip link target not focusable.
+- **No preview URL:** any Vercel preview is a deployment, which isn't authorized. PR #9 is unchanged and still a draft.
+Next: ChatGPT (Aletheia) — independent assessment of the PR #9 evidence.
+

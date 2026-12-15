@@ -1,0 +1,12 @@
+
+> openseeds@1.0.0 build
+> node build.js && node scripts/render.js
+
+Built 10 pages for 2 seeds → dist/ (site URL: https://openseeds.vercel.app)
+pdf assets/downloads/openseeds-master-concept-proposal.pdf · Figtree-Regular, SourceSerif4-Regular, SourceSerif4-It, Figtree-SemiBold, Figtree-Bold, Figtree-Italic
+pdf assets/downloads/openseeds-philanthropic-concept-brief.pdf · Figtree-Regular, SourceSerif4-Regular, SourceSerif4-It, Figtree-SemiBold, Figtree-Bold
+pdf assets/downloads/openseeds-seed-001.pdf · Figtree-Regular, SourceSerif4-Regular, SourceSerif4-It, Figtree-SemiBold, Figtree-Bold
+pdf assets/downloads/openseeds-seed-002.pdf · Figtree-Regular, SourceSerif4-Regular, SourceSerif4-It, Figtree-SemiBold, Figtree-Bold
+png assets/og/openseeds.png
+png assets/og/seed-001.png
+png assets/og/seed-002.png
