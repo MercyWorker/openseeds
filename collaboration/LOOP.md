@@ -11,7 +11,7 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 | ID | Topic | State | Next | Where |
 |---|---|---|---|---|
 | T-006 | Expedition framework (PR #4, draft; adoption deferred) | PAUSED | Brian | [PR #4](https://github.com/MercyWorker/openseeds/pull/4); revision 2 `d719afe` |
-| T-011 | Existing seed comprehension/use test — proposal only | PROPOSE | Perplexity | Brian approved no-cost documentation-only proposal; no outreach, implementation or publication. See HANDOFF.md |
+| T-011 | Existing seed comprehension/use test — proposal only | REVIEW | ChatGPT | [Proposal](T-011_SEED_TEST_PROPOSAL.md): Seed #001, 3–5 people, self-administered, anonymised; gated. No outreach, implementation or publication |
 
 Closed: T-005 PDF live font verification (4 PDFs checked independently; no Type 3, embedded TrueType references; text-mode limits in REVIEW.md), T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14), T-009 nicknames Root and Aletheia (approved by Brian 2026-12-14), T-010 Living Gardens paper experiment (PR #7 closed unmerged; lessons in LIVING_GARDENS_REVIEW.md), T-008 review drill (round 1 unscorable, no round 2 per Brian; PR #6 closed unmerged; lessons in DRILL_LESSONS.md).
 
