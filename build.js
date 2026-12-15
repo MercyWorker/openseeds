@@ -138,7 +138,7 @@ function page({ file, title, description, body, current, ogImage = 'assets/og/op
   const html = `${head({ title, description, pagePath: file, rel, ogImage, jsonld, type })}
 <body>
 ${header(rel, current)}
-<main id="main">
+<main id="main" tabindex="-1">
 ${body(rel)}
 </main>
 ${footer(rel)}
@@ -473,7 +473,7 @@ ${pageHero({ eyebrow: 'How it works', title: 'Nobody has to own the entire proce
       <h2 id="obs-h">Watching what grows, without owning it.</h2>
       <p class="lede">The original contributor hopes to see what grows without becoming responsible for its development. Independent projects may optionally reference a seed’s permanent address or repository, which makes public growth discoverable in ordinary ways.</p>
     </div>
-    <div class="table-wrap reveal"><table class="compare">
+    <div class="table-wrap reveal" tabindex="0" role="region" aria-label="Comparison table (scrolls sideways)"><table class="compare">
       <thead><tr><th scope="col">Where growth may appear</th><th scope="col">How it can be noticed</th></tr></thead>
       <tbody>${C.discovery.map(d => `<tr><th scope="row">${esc(d.name)}</th><td>${esc(d.text)}${d.name === 'GitHub forks' ? ` <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks" target="_blank" rel="noopener">About forks</a>.` : ''}</td></tr>`).join('')}</tbody>
     </table></div>
@@ -560,7 +560,7 @@ ${pageHero({ eyebrow: 'Founding principles', title: 'Twelve commitments.', lede:
   <div class="wrap">
     <div class="section-head reveal"><span class="eyebrow">Intellectual property</span><h2 id="ip-h">Sharing an idea is not the same as licensing software.</h2>
     <p class="lede">CC0 is the preferred public-domain dedication for original concept materials whose contributors have explicitly authorized their release.</p></div>
-    <div class="table-wrap reveal"><table class="compare">
+    <div class="table-wrap reveal" tabindex="0" role="region" aria-label="Comparison table (scrolls sideways)"><table class="compare">
       <thead><tr><th scope="col"></th><th scope="col">An openly shared idea</th><th scope="col">A software implementation</th></tr></thead>
       <tbody>
         <tr><th scope="row">What it is</th><td>A written concept: the problem, the approach, the principles.</td><td>Actual code, designs, artwork and documentation someone creates.</td></tr>
