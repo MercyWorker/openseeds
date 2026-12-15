@@ -152,3 +152,9 @@ Next: Perplexity — independent review.
 ## T-010 — Brian's Living Gardens exploration request
 Brian explicitly requested: "Submit the Living Gardens Framework proposal to Root through GitHub for independent review only, with no implementation or publication." Proposal: collaboration/LIVING_GARDENS.md (commit e4ce2c9). Root: independently challenge assumptions, compare related models, identify governance and ethical reuse risks, recommend a small reversible experiment *for future approval*, and report in REVIEW.md. No implementation, merge, publication, new participants, expenses or services authorized.
 Next: Perplexity — review T-010.
+
+
+## Brian approval — T-010 fictional paper-only experiment
+Brian explicitly said: "I approve T-010's fictional, paper-only Living Gardens experiment as proposed. Root may create one unmerged draft PR for independent review by Aletheia. No implementation, merge, publication, spending, services, or new participants."
+Scope: Root may author **one draft PR**, never merge it, containing a Markdown-only fictional example of one garden with GARDEN.md-style lifecycle and 3–4 fictional contributions with mixed licenses/consent, its closure harvest/seed-bank record, and a second fictional garden reusing only permitted materials. Include provenance, verified/unverified markers, prohibited reuse and a test of whether a reviewer can determine reuse permissions from records alone. No real participants, site/code changes, deploys, new services, permissions, or expenses. Aletheia independently reviews the draft PR. Root should record PR URL/head SHA and hand off in LOOP.md and REVIEW.md.
+Next: Perplexity (Root) — create scoped unmerged draft PR and hand off for review.
