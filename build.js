@@ -37,10 +37,11 @@ const byId = Object.fromEntries(seeds.map(s => [s.id, s]));
 const categories = [...new Set(seeds.flatMap(s => s.categories))].sort();
 
 // ---------- Layout ----------
+// T-017 draft: plain primary navigation; the other pages stay one click away in the footer.
 const NAV = [
-  ['index.html', 'Home'], ['explore.html', 'Explore Seeds'], ['how-it-works.html', 'How It Works'],
-  ['stewardship.html', 'Stewardship'], ['principles.html', 'Founding Principles'], ['about.html', 'About'], ['share.html', 'Share the Vision']
+  ['index.html', 'Home'], ['explore.html', 'Explore Ideas'], ['how-it-works.html', 'How It Works'], ['about.html', 'About']
 ];
+const MORE = [['principles.html', 'Founding Principles'], ['stewardship.html', 'Stewardship'], ['share.html', 'Share the Vision']];
 const DOWNLOADS = {
   proposal: 'assets/downloads/openseeds-master-concept-proposal.pdf',
   brief: 'assets/downloads/openseeds-philanthropic-concept-brief.pdf'
@@ -57,7 +58,7 @@ function head({ title, description, pagePath, rel, ogImage, jsonld = [], type = 
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
-<meta name="theme-color" content="#1f3b2d">
+<meta name="theme-color" content="#0f3d3a">
 <meta property="og:site_name" content="OpenSeeds">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
@@ -74,7 +75,7 @@ ${canonical ? `<meta property="og:url" content="${esc(canonical)}">` : ''}
 <link rel="icon" href="${rel}assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="OpenSeeds — newly published seeds" href="${rel}feed.xml">
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=gambetta@400,401,500,501&display=swap"><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap">
 <link rel="stylesheet" href="${rel}assets/style.css">
 <script>(function(){try{if(window.matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
 <script src="${rel}assets/qrcode.js" defer></script>
@@ -115,7 +116,7 @@ function footer(rel) {
       </div>
       <div>
         <h2>Explore</h2>
-        <ul>${NAV.map(([h, l]) => `<li><a href="${rel}${h}">${l}</a></li>`).join('')}</ul>
+        <ul>${[...NAV, ...MORE].map(([h, l]) => `<li><a href="${rel}${h}">${l}</a></li>`).join('')}</ul>
       </div>
       <div>
         <h2>Downloads &amp; feeds</h2>
@@ -205,76 +206,65 @@ function gratitudeBlock(s) {
 // ---------- Pages ----------
 const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'OpenSeeds', description: C.overview, inLanguage: 'en', ...(SITE ? { url: SITE + '/' } : {}) };
 
-// Home
+// Home (T-017 draft: modern Open Commons homepage; see collaboration/T-017_HOMEPAGE_CONCEPT_CRITIQUE.md)
+const firstSeed = seeds[0];
+const plainSteps = [
+  ['Someone shares an idea', C.stages[0].text],
+  ['Others develop it', C.stages[1].text],
+  ['Supporters may help', C.stages[2].text],
+  ['People benefit', C.stages[3].text]
+];
+const pillars = [
+  ['gift', 'Free to use', 'The original seed texts are shared under CC0 1.0. Copy, adapt or translate them. Other people’s rights and separately licensed material still apply.'],
+  ['heart-handshake', 'People first', 'Human dignity comes before technological capability. Technology should strengthen human relationships.'],
+  ['door-open', 'Open to everyone', 'Anyone may build on a seed independently. No sign-up, no report back, and no religious agreement required.'],
+  ['badge-check', 'Honest by design', 'No fabricated endorsements, impact claims or financial commitments. Proposals are labelled as proposals.']
+];
 page({
   file: 'index.html', current: 'index.html',
-  title: 'OpenSeeds — Open-Source Ideas for Humanity | A Philanthropic Innovation Commons',
-  description: 'OpenSeeds is an open concept for a philanthropic innovation commons: ideas freely shared, independently developed and voluntarily supported for the benefit of humanity.',
+  title: 'OpenSeeds — Free Ideas for Helping People | An Open Concept',
+  description: 'OpenSeeds shares free, openly usable ideas for helping people. Explore published seeds you can read, adapt and build on independently.',
   jsonld: [site],
   body: (rel) => `
-<section class="hero">
-  <div class="wrap hero__grid">
+<section class="home-hero" aria-labelledby="home-h">
+  <div class="wrap home-hero__grid">
     <div>
-      <span class="eyebrow">An open concept proposal</span>
-      <h1>What if the world’s greatest ideas didn’t have to <em>belong</em> to the people who imagined them?</h1>
-      <p class="lede">${esc(C.heroText)}</p>
+      <span class="eyebrow">An open concept</span>
+      <h1 id="home-h">Free ideas for helping people.</h1>
+      <p class="lede">Discover ideas you can explore, adapt, and help bring to life.</p>
+      <p class="home-hero__facts">${seeds.length === 2 ? 'Two' : seeds.length} published ideas so far · Free to read and reuse · No sign-up</p>
       <div class="actions">
-        <a class="btn btn--primary" href="${rel}explore.html">${icon('sprout')}Explore the Seeds</a>
-        <a class="btn btn--ghost" href="${rel}about.html#vision">Read the Vision</a>
-        <a class="btn btn--ghost" href="${rel}share.html">${icon('share-2')}Share This Concept</a>
-        <a class="btn btn--quiet" href="${rel}${DOWNLOADS.proposal}" download>${icon('download')}Download the Proposal (PDF)</a>
-      </div>
-      <p class="hero__statement">${esc(config.foundingStatement)}</p>
-    </div>
-    <div class="hero__art">${treeArt({ seed: 11 })}</div>
-  </div>
-</section>
-
-<section class="section section--surface" aria-labelledby="problem-h">
-  <div class="wrap split split--wide-left">
-    <div class="reveal">
-      <span class="eyebrow">The problem</span>
-      <h2 id="problem-h" style="font-size:var(--text-2xl);margin-bottom:var(--space-6)">Good ideas often stay unplanted.</h2>
-      ${C.problem.map(p => `<p>${esc(p)}</p>`).join('')}
-    </div>
-    <div class="reveal">
-      <p class="pull pull--gold">${esc(C.philosophy)}</p>
-      <p class="muted" style="margin-top:var(--space-5)">${esc(C.problemAim)}</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="eco-h">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">The ecosystem</span>
-      <h2 id="eco-h">Five complementary gifts.</h2>
-      <p class="lede">${esc(C.overview)}</p>
-    </div>
-    <div class="eco">
-      <div class="reveal">${ecosystemDiagram()}</div>
-      <div class="reveal">
-        <ol class="roles">${C.roles.map((r, i) => `<li><span class="n">${i + 1}</span><div><h3>${r.name}</h3><p>${esc(r.text)}</p></div></li>`).join('')}</ol>
-        <p class="callout">${esc(C.rolesNote)}</p>
+        <a class="btn btn--primary" href="${rel}explore.html">${icon('search')}Explore Ideas</a>
+        <a class="btn btn--ghost" href="${rel}how-it-works.html">How It Works</a>
       </div>
     </div>
+    <figure class="home-hero__example">
+      <figcaption class="home-hero__example-label">A published idea</figcaption>
+      ${seedCard(firstSeed, rel).replace(' reveal"', '"')}
+    </figure>
   </div>
 </section>
 
-<section class="section section--surface" aria-labelledby="how-h">
+<section class="section section--surface section--tight" aria-labelledby="pillars-h">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">How it works</span><h2 id="how-h">Plant. Cultivate. Nourish. Harvest.</h2></div>
-    ${stagesList()}
-    <p class="statement reveal">${esc(C.stagesStatement)}</p>
-    <p style="text-align:center;margin-top:var(--space-6)"><a class="btn btn--quiet" href="${rel}how-it-works.html">See how each stage works ${icon('arrow-right')}</a></p>
+    <div class="section-head reveal"><span class="eyebrow">What OpenSeeds stands for</span><h2 id="pillars-h">Generous, careful and honest.</h2></div>
+    <ul class="pillars">${pillars.map(([ic, h, t]) => `<li class="pillar reveal"><span class="pillar__icon">${icon(ic)}</span><h3>${h}</h3><p>${t}</p></li>`).join('')}</ul>
   </div>
 </section>
 
 <section class="section" aria-labelledby="seeds-h">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">The Seed Library</span><h2 id="seeds-h">The first seeds.</h2><p class="lede">Each seed is a published idea with its own permanent page. Anyone may explore, adapt or build it. No permission required.</p></div>
+    <div class="section-head reveal"><span class="eyebrow">Published ideas</span><h2 id="seeds-h">Every published idea, so far.</h2><p class="lede">Each idea, or “seed”, has its own permanent page, a printable PDF and a share link. Anyone may explore, adapt or build on it.</p></div>
     <div class="seed-grid">${seeds.map(s => seedCard(s, rel)).join('')}</div>
-    <p style="margin-top:var(--space-8)"><a class="btn btn--ghost" href="${rel}explore.html">${icon('search')}Search the Seed Library</a></p>
+    <p style="margin-top:var(--space-8)"><a class="btn btn--ghost" href="${rel}explore.html">${icon('search')}Search the ideas</a></p>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">How it works</span><h2 id="how-h">Nobody has to own the whole process.</h2><p class="lede">${esc(C.problem[0])}</p></div>
+    <ol class="steps">${plainSteps.map(([h, t]) => `<li class="reveal"><h3>${h}</h3><p>${esc(t)}</p></li>`).join('')}</ol>
+    <p style="margin-top:var(--space-8)"><a class="btn btn--quiet" href="${rel}how-it-works.html">More about how it works ${icon('arrow-right')}</a></p>
   </div>
 </section>
 
@@ -285,11 +275,11 @@ page({
       <h2 id="inv-h" style="font-size:var(--text-2xl)">To those who have the resources to grow something meaningful.</h2>
     </div>
     <div class="reveal">
-      <p class="lede">OpenSeeds seeks to inspire a new relationship between ideas, human gifts and financial resources. ${esc(C.councilWealth)}</p>
+      <p class="lede">${esc(C.councilWealth)}</p>
       <p class="muted">No council, foundation or partner exists yet. This is an open invitation to explore establishing one, independently.</p>
       <div class="actions" style="margin-top:var(--space-6)">
-        <a class="btn btn--ghost" style="color:#f5ecd5;border-color:rgba(245,236,213,.45)" href="${rel}stewardship.html#invitation">Read the invitation</a>
-        <a class="btn btn--quiet" style="color:#f5ecd5" href="${rel}${DOWNLOADS.brief}" download>${icon('download')}Philanthropic brief (PDF)</a>
+        <a class="btn btn--ghost" style="color:#ffffff;border-color:rgba(255,255,255,.5)" href="${rel}stewardship.html#invitation">Read the invitation</a>
+        <a class="btn btn--quiet" style="color:#ffffff" href="${rel}${DOWNLOADS.brief}" download>${icon('download')}Philanthropic brief (PDF)</a>
       </div>
     </div>
   </div>
@@ -710,8 +700,8 @@ const lucideCopy = path.join(ROOT, 'licenses', `lucide-static-${lucideVer}-LICEN
 if (!fs.existsSync(lucideCopy) || fs.readFileSync(lucideCopy, 'utf8') !== fs.readFileSync(path.join(ROOT, 'node_modules/lucide-static/LICENSE'), 'utf8')) throw new Error(`licenses/: add lucide-static-${lucideVer}-LICENSE.txt copied from node_modules/lucide-static/LICENSE`);
 const qrVer = require(path.join(ROOT, 'node_modules/qrcode-generator/package.json')).version;
 if (!fs.existsSync(path.join(ROOT, 'licenses', `qrcode-generator-${qrVer}-LICENSE.txt`))) throw new Error(`licenses/: add qrcode-generator-${qrVer}-LICENSE.txt from the upstream js${qrVer} tag`);
-fs.writeFileSync(path.join(OUT, 'assets/favicon.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"').replace(/currentColor/g, '#1f3b2d').replace(/var\(--color-bg, #f7f2e7\)/g, '#f7f2e7').replace(/class="logo-node"/g, 'fill="#b08a3e"'));
-fs.writeFileSync(path.join(OUT, 'assets/logo.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480"').replace(/currentColor/g, '#1f3b2d').replace(/var\(--color-bg, #f7f2e7\)/g, '#f7f2e7').replace(/class="logo-node"/g, 'fill="#b08a3e"'));
+fs.writeFileSync(path.join(OUT, 'assets/favicon.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"').replace(/currentColor/g, '#0f3d3a').replace(/var\(--color-bg, #f7f2e7\)/g, '#ffffff').replace(/class="logo-node"/g, 'fill="#14b8a6"'));
+fs.writeFileSync(path.join(OUT, 'assets/logo.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480"').replace(/currentColor/g, '#0f3d3a').replace(/var\(--color-bg, #f7f2e7\)/g, '#ffffff').replace(/class="logo-node"/g, 'fill="#14b8a6"'));
 
 // ---------- SEO files ----------
 const pages = ['index.html', 'explore.html', 'how-it-works.html', 'stewardship.html', 'principles.html', 'about.html', 'share.html', ...seeds.map(s => s.url)];
