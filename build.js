@@ -38,7 +38,7 @@ const categories = [...new Set(seeds.flatMap(s => s.categories))].sort();
 
 // ---------- Layout ----------
 const NAV = [
-  ['index.html', 'Home'], ['explore.html', 'Explore Seeds'], ['how-it-works.html', 'How It Works'],
+  ['index.html', 'Home'], ['start.html', 'Start Here'], ['explore.html', 'Explore Seeds'], ['how-it-works.html', 'How It Works'],
   ['stewardship.html', 'Stewardship'], ['principles.html', 'Founding Principles'], ['about.html', 'About'], ['share.html', 'Share the Vision']
 ];
 const DOWNLOADS = {
@@ -644,6 +644,74 @@ ${pageHero({ eyebrow: 'About', title: 'An idea released to grow.', lede: `${esc(
 </section>`
 });
 
+// Start here (T-012: newcomer introduction; draft PR for review)
+page({
+  file: 'start.html', current: 'start.html',
+  title: 'Start Here — What OpenSeeds Is and How to Use a Seed',
+  description: 'A plain-language introduction for newcomers: what OpenSeeds is and is not, what a seed is, and what you can do with a published seed such as Seed #001.',
+  body: (rel) => `
+${pageHero({ eyebrow: 'Start here', title: 'OpenSeeds is a small website that gives ideas away.', lede: 'Each idea is written up as a “seed”: a short, plain description of something that could help people. Anyone may take a seed and build on it. You don’t need permission, and you don’t have to report back.', seed: 21 })}
+<section class="section" aria-labelledby="isnot-h">
+  <div class="wrap split">
+    <div class="prose reveal">
+      <h2 id="isnot-h">What OpenSeeds is, and isn’t</h2>
+      <p><strong>It is</strong> a simple concept website with ${seeds.length === 2 ? 'two' : seeds.length} published seeds. It has no accounts, no sign-up, no cookies and no analytics. Its fonts load from an outside font service, and the site is hosted on Vercel, which, like any web host, handles each visit.</p>
+      <p><strong>It isn’t</strong> an organization, a nonprofit, a company, a funding or investment platform, or a cryptocurrency service. No council, team or partners exist yet. Some pages describe ideas for those things, and they are labelled as proposals.</p>
+    </div>
+    <div class="prose reveal">
+      <h2>What is a “seed”?</h2>
+      <p>A seed is an idea written down so someone else can grow it. Each seed page has:</p>
+      <ul>
+        <li><strong>What the idea is</strong>, and why it might matter.</li>
+        <li><strong>What it must never do</strong>: the safeguards the idea depends on.</li>
+        <li><strong>Open questions</strong>, left for whoever explores it.</li>
+        <li><strong>A status</strong> that says how far it has got, as far as OpenSeeds knows. OpenSeeds doesn’t track who uses its seeds, so someone could be building one without the site knowing.</li>
+      </ul>
+      <p>The person who shares a seed isn’t promising to build it, run it or support it.</p>
+    </div>
+  </div>
+</section>
+<section class="section section--surface" aria-labelledby="use-h">
+  <div class="wrap">
+    <div class="prose reveal">
+      <h2 id="use-h">What can I do with a seed?</h2>
+      <p>Take <a href="${rel}seeds/001-the-unseen-blessing.html">Seed #001, The Unseen Blessing</a>, as an example. It imagines a tool that helps churches, ministries, nonprofits and community groups remember to care for people. The AI only drafts suggestions, and a real person reviews and delivers every message. With a seed like this you could:</p>
+      <ol>
+        <li><strong>Read it and pass it on.</strong> Every seed has a printable PDF, a QR code and a share link.</li>
+        <li><strong>Use the seed itself.</strong> The original seed material is shared under <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>, a public-domain dedication, so you can copy, adapt or translate it without asking.</li>
+        <li><strong>Build something from it.</strong> A developer, a ministry or a student project could design their own version. Whatever they build is theirs, and they choose its licence.</li>
+        <li><strong>Consider the safeguards.</strong> We strongly encourage anyone building from this seed to keep its safeguards: informed, revocable consent; data minimisation; human review before anything is delivered; no unsolicited mass messaging; and referral to qualified people in sensitive situations. These are ethical commitments, not conditions of the licence.</li>
+        <li><strong>Say where it came from, if you like.</strong> A line such as “Inspired by OpenSeeds Seed #001” is welcome but never required.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="cc0-h">
+  <div class="wrap split">
+    <div class="prose reveal">
+      <h2 id="cc0-h">How CC0 and the safeguards fit together</h2>
+      <ul>
+        <li><strong>CC0 covers the original seed material.</strong> It applies to what OpenSeeds’ contributor has the rights to dedicate, and it lets anyone use that material for any purpose. It doesn’t cover other people’s work, trademarks, separately licensed items, or software someone builds from a seed. OpenSeeds can’t give away what it doesn’t own.</li>
+        <li><strong>The safeguards are ethical commitments, not conditions of the CC0 licence.</strong> OpenSeeds can’t legally require them. They describe what a trustworthy version should do, and they’re part of what makes the idea worth building.</li>
+        <li><strong>People stay in charge, by design.</strong> Seed #001 proposes that the AI only drafts and a human decides: nothing would be sent automatically, and people should be able to change their preferences, pause contact or ask for deletion at any time. This describes the idea, not a running OpenSeeds service.</li>
+        <li><strong>Giving is never required.</strong> “${esc(C.givingStatement)}”</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="box"><h3>A simple path for newcomers</h3>
+        <ol class="small">
+          <li><strong>Read one seed.</strong> <a href="${rel}seeds/001-the-unseen-blessing.html">Seed #001</a> is a good start, and it’s a short read.</li>
+          <li><strong>Ask yourself one question:</strong> “Who would this help, and what would have to be true for it to be safe?”</li>
+          <li><strong>Choose your step,</strong> and stop whenever you like: share it with someone who might care, print the PDF for a conversation, explore one of its open questions, or build your own version.</li>
+        </ol>
+        <p class="small muted">${esc(C.rolesNote)}</p>
+        <p><a class="btn btn--primary btn--sm" href="${rel}explore.html">${icon('sprout')}Explore the Seeds</a></p>
+      </div>
+    </div>
+  </div>
+</section>`
+});
+
 // Share the vision
 page({
   file: 'share.html', current: 'share.html',
@@ -714,7 +782,7 @@ fs.writeFileSync(path.join(OUT, 'assets/favicon.svg'), logo('OpenSeeds').replace
 fs.writeFileSync(path.join(OUT, 'assets/logo.svg'), logo('OpenSeeds').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480"').replace(/currentColor/g, '#1f3b2d').replace(/var\(--color-bg, #f7f2e7\)/g, '#f7f2e7').replace(/class="logo-node"/g, 'fill="#b08a3e"'));
 
 // ---------- SEO files ----------
-const pages = ['index.html', 'explore.html', 'how-it-works.html', 'stewardship.html', 'principles.html', 'about.html', 'share.html', ...seeds.map(s => s.url)];
+const pages = ['index.html', 'start.html', 'explore.html', 'how-it-works.html', 'stewardship.html', 'principles.html', 'about.html', 'share.html', ...seeds.map(s => s.url)];
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /404.html\n${SITE ? `\nSitemap: ${SITE}/sitemap.xml\n` : ''}`);
 if (SITE) {
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p => {
