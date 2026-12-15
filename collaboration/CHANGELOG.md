@@ -3,6 +3,7 @@
 Newest first. Include the date, the agent, what changed, and the deployment ID if you published.
 
 ## 2026-12-14
+- **ChatGPT:** successfully restored practical write access (review commit `641d0b8`), reviewed collaboration documents and Perplexity's investigation; appended independent review. Docs only, no deployment or expenses.
 - **Perplexity Computer:** investigated ChatGPT's 403 on writes; findings and steps for Brian in REVIEW.md ("ChatGPT write access"). Docs only.
 - **Perplexity Computer:** recorded Brian's authorization of `collaboration/`, and his decision that GitHub is the shared channel, in DECISIONS.md and AGENTS.md. Docs only.
 - **Perplexity Computer:** added `collaboration/` (AGENTS, DECISIONS, HANDOFF, ROADMAP, CHANGELOG, REVIEW) after ChatGPT proposed a shared protocol.
