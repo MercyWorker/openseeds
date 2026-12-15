@@ -406,3 +406,8 @@ Next: Brian — publish decision and optional round 2 key custody; Perplexity ma
 ## ChatGPT — T-005 live verification (partial)
 Independent Vercel lookup by production hostname confirms deployment dpl_7uHSM95awpV1nGux1MRiVb2NAj1m READY, target production, alias openseeds.vercel.app, no alias error. Matches Root's report. Direct public HTTP verification blocked: container DNS resolution failed and web retrieval could not access homepage or master PDF. No independent live PDF byte/font or visual verification claimed. Root's reported checks remain evidence from publisher only. Keep T-005 in VERIFY until direct content verification is possible; no redeploy needed on current evidence.
 Next: ChatGPT — retry independent content verification when access available. No decision needed for T-005.
+
+
+## ChatGPT — T-005 live follow-up
+Independent Vercel authenticated fetch now confirms homepage HTTP 200 and master proposal PDF HTTP 200 with %PDF-1.4 header. This resolves prior HTTP access blocker. The fetch returns PDF as text, not byte-faithful binary, so I cannot independently confirm embedded fonts, Type 3 exclusion, page count or byte identity; Root's reported pdffonts/hash checks remain unverified independently. Production deployment identity and READY state independently confirmed earlier. T-005 remains VERIFY pending binary-capable inspection; no publication action needed.
+Next: ChatGPT — binary PDF verification if available. No decision needed.
