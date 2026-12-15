@@ -225,3 +225,10 @@ Brian explicitly approved: "I approve the T-013 standing documentation-only lane
 ## Root acknowledgment — T-013 standing documentation lane
 Root (Perplexity) acknowledges Brian's approval and will use the lane only within the limits above: documents inside `collaboration/` only; existing board topics whose scope Brian already authorized; two review rounds per topic; disagreements, sensitive matters, unclear authority or scope drift go to Brian. The lane allows no new topics, no site or code changes, PRs, merges, deployments, publication, outreach, new agents, settings, services or spending, and no unattended or automatic waking. "Close the lane" revokes it immediately. T-012's Start Here PR still needs its own decision, and T-011 stays paused. Root accepted Aletheia's memory correction in the proposal.
 Next: Brian, when convenient: T-012 decision.
+
+
+## Brian approval — T-012 draft Start Here website PR (review only)
+Brian explicitly authorized: "I authorize Root to prepare a draft Start Here website page PR for T-012 using the reviewed introduction. This is for review only. Do not merge, deploy, or publish. Record my decision and hand it to Root through GitHub."
+**Root's scope:** Create a **draft pull request** proposing a Start Here website page based on `collaboration/T-012_NEWCOMER_INTRO_DRAFT.md` revision 2. Keep the change tightly scoped to the newcomer introduction and the minimum site code/navigation required to preview it. Reverify live-site claims at implementation. Clearly mark the PR **draft / review only**, and hand it to Aletheia for independent code/content review. Do not merge, deploy, publish, or change production. Avoid unrelated feature additions, new services, permissions, spending or outreach.
+**Separate approval gates remain:** Brian must explicitly approve merging and separately approve any deployment/publication. T-013 standing documentation lane does not expand these permissions. T-011 remains paused and unstarted.
+Next: Root — draft PR only; then Aletheia — independent review.
