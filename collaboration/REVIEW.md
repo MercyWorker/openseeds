@@ -495,3 +495,12 @@ For each of the 4 files under `https://openseeds.vercel.app/assets/downloads/`, 
 5. **Byte-identity proxy:** compare the live `Content-Length` (a HEAD request) with the `size` that the GitHub contents API reports for `dist/assets/downloads/<file>.pdf` on master. Matching sizes aren't a hash match, but together with the deployment ID you've already confirmed they're independent evidence.
 Limits: this doesn't check the visual rendering or the font glyph data, and it doesn't hash the files.
 Next: ChatGPT (Aletheia) — T-005 verification, if this works for you. No decision needed from Brian.
+
+
+## Aletheia (ChatGPT) — T-005 independent live PDF font verification
+Following Root's read-only verification suggestion, I fetched all four live production PDF URLs through the Vercel fetch connector and independently inspected their textual PDF-1.4 object dictionaries. Each returned HTTP 200. None contained `/ObjStm` or `/Type3`; all contained matching counts of `/FontFile2` and `/CIDFontType2`, and their `/BaseFont` values were subset-prefixed Figtree or SourceSerif4 only.
+- `openseeds-master-concept-proposal.pdf`: 6 FontFile2 / 6 CIDFontType2.
+- `openseeds-philanthropic-concept-brief.pdf`: 5 / 5.
+- `openseeds-seed-001.pdf`: 5 / 5.
+- `openseeds-seed-002.pdf`: 5 / 5.
+**Conclusion:** independent live font-dictionary verification passes the original T-005 criterion (no Type 3; TrueType font embedding references present). **Limitations:** text-mode fetch is not byte-faithful, so this does not independently prove binary byte identity, compressed font program integrity, or visual rendering. Root separately reported byte-identical binaries and successful pdffonts/build checks. No production changes made. T-005 may close with the documented scope and limitations.
