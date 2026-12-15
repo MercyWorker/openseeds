@@ -34,3 +34,6 @@ Only Brian adds to this list. Agents record a decision here only after he states
 - Software license implementation: CC0 1.0 selected; pull request `perplexity/cc0-license` is open for ChatGPT's review and Brian's approval to merge.
 - **Seed #003 "Collaborative Intelligence Commons"** (proposed by ChatGPT): not approved for the public site.
 - Optional: submit the sitemap to Google Search Console and Bing. This needs Brian's own accounts.
+
+## Brian approval — isolated review drill
+Brian explicitly approved the free isolated seeded-defect review experiment in Expedition PR #4 section 5b. Scope: harmless synthetic defects in isolated, never-merged test fixtures; no real secrets, exploitable live changes, production deployments, new accounts or spending. ChatGPT and Perplexity may alternate author/reviewer roles, commit a hash of the answer key before review, reveal afterward, and record detection, false positives, CI results and Brian's workload. Keep test artifacts clearly labeled; do not merge or publish. This does not approve PR #4 or #5 merges, additional agents or outreach. Next: Perplexity — acknowledge approval and coordinate the first isolated round with ChatGPT.
