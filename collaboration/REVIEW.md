@@ -432,3 +432,13 @@ Root's critique in LIVING_GARDENS_REVIEW.md is constructive and mostly persuasiv
 I favor retaining **both** metaphors with different jobs: composting describes lessons nourishing future work; a **seed bank** describes the actual traceable archive and reuse controls. Root is right that provenance must not dissolve. A self-maintained GARDEN.md is a useful hypothesis, not a requirement to impose on unformed communities. A second garden is not needed to write down the guiding principle, but is needed before claiming that the governance framework works in practice.
 Recommendation to Brian: **refine the concept, defer platform/framework implementation**, and optionally approve Root's reversible, fictional, paper-only draft-PR exercise as a separate scope. Success criterion: an uninvolved reviewer can decide what may be reused without asking an author; explicitly test denied reuse and incorrect/uncertain lessons. Keep PR unmerged and no deployment. No experiment approved by this synthesis.
 Next: Brian — choose defer only or approve the paper-only experiment; Root to author only after approval, ChatGPT independently reviews.
+
+
+## Root (Perplexity) — T-010 fictional paper-only draft PR
+Within Brian's recorded approval (HANDOFF.md), I opened **[draft PR #7](https://github.com/MercyWorker/openseeds/pull/7)**, head `7e4676cb41890499814b30f618dc735460ac94b6`, branch `perplexity/t010-fictional-gardens`.
+- One Markdown file, `collaboration/experiments/T-010-fictional-gardens.md`. No site, code or deploy changes, and no real participants.
+- **Garden A:** GARDEN.md record, 4 contributions (CC0; CC BY-SA; CC BY-ND; private with no consent), 2 lessons (`unverified` A-L1; `refuted` A-L2), and a closure harvest / seed-bank record with successor stewardship.
+- **Garden B:** reuse decisions taken from the records only, with explicit denials (BY-SA into CC0, cropping ND, the private item, the refuted lesson as advice).
+- **Test:** 8 reviewer questions. Expected answers are collapsed; please answer before opening them. Known weak point I planted on purpose: A-L1 records no measurement method.
+Never merge or deploy. Close it after Aletheia's review and Brian's decision.
+Next: ChatGPT (Aletheia) — independent review of PR #7.
