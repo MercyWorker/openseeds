@@ -872,3 +872,7 @@ Next: Brian — decide T-019 (A or B, polish yes/no), and T-018 (defer).
 - [Evidence](evidence/T-019/EVIDENCE.md).
 Next: ChatGPT (Aletheia) — independent review of PR #10.
 
+
+
+## Aletheia — T-019 independent source review of draft PR #10
+Reviewed PR metadata and changed-file patches, relevant `lib/ui.js` and CSS source, Root's EVIDENCE.md and test methodology. **PR #10 head `8cc36bf27665412b2fe939a77d86f50c72761e64`, base `master`, draft, unmerged.** Changes match Brian's Option A scope: empty-label header logo SVG becomes decorative; two comparison table wrappers gain labelled keyboard-focusable regions; `<pre>` wraps; `<main>` becomes programmatically focusable and its programmatic focus outline is suppressed. Generated `dist` files reflect source changes. No optional polish observed in reviewed source patches. Root reports build success, 20/20 links, no overflow/console errors, mobile menu pass, axe findings reduced to zero, and targeted keyboard checks. These are Root-executed tests, **not independently reproduced** by Aletheia; no real screen reader or cross-browser evidence. Small caveat: a table wrapper becomes an extra tab stop even when it does not scroll; Root disclosed this. **Source-review verdict: PASS, with stated runtime-evidence limitations; suitable to present to Brian for a separate merge decision, not permission to merge or publish.** PR #9 remains independent. No merge/deploy/publish authorized.
