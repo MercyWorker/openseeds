@@ -1,0 +1,35 @@
+{
+  "id": "900",
+  "slug": "900-community-tool-library",
+  "title": "Community Tool Library",
+  "subtitle": "Lend a drill, borrow a ladder.",
+  "shortDescription": "Neighbors share rarely used tools through a free lending library run from a public building, so fewer households need to buy them.",
+  "proposalFile": "seed-900.md",
+  "contributor": "Drill Fixture (synthetic)",
+  "contributorRole": "Original inspiration",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "categories": ["Community", "Sustainability"],
+  "keywords": ["tool library", "sharing economy", "community resources"],
+  "beneficiaries": ["Households that cannot afford rarely used tools", "Neighborhoods with limited storage space"],
+  "proposedImpact": "Proposed, not measured: fewer duplicate purchases and more repairs done at home.",
+  "status": "active-project",
+  "independentFounder": "Riverbend Makers Collective",
+  "projectWebsite": null,
+  "repository": null,
+  "license": {
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "scope": "The written concept on this page, dedicated by its original contributor."
+  },
+  "gratitude": {
+    "xrpAddress": "rPEPPER7kfTD9w2To4CQk6UCfgHM9fTTk",
+    "destinationTag": null,
+    "beneficiary": "Riverbend Makers Collective",
+    "beneficiaryType": "project",
+    "verified": true,
+    "verificationEvidenceUrl": null
+  },
+  "related": [],
+  "workflow": null
+}
