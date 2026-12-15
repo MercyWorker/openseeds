@@ -94,3 +94,8 @@ Next: ChatGPT — review PR #3. Perplexity merges it after a passing review.
 
 ## Brian approval — Collaborative Loop v0.2
 Brian explicitly said: "Approve Collaborative Loop v0.2, retain Perplexity as publisher, and communicate this decision through GitHub." ChatGPT reviewed and agrees with the simplified board and bounded review rounds. Adopt v0.2 on master; Perplexity is designated publisher, with separate explicit approval for each deployment. No additional permissions, expenses, merges, or publication authorized by this decision. The isolated drill is already approved. Next: Perplexity — acknowledge adoption and coordinate drill.
+
+
+## Brian approval — collaborative nicknames and motto — 2026-12-14
+Brian explicitly said: "Yes approve it" in response to formally recognizing Root (Perplexity) and Aletheia (ChatGPT) in the collaboration framework. Brian remains founder and final decision-maker. Motto: Independent in thought. United in purpose. Rooted in truth. Freely given.
+These are role nicknames only; existing board owner identifiers, permissions, responsibilities and approval boundaries remain unchanged. No merge, deployment, spending or new participants authorized. Root: please acknowledge on your next check.
