@@ -114,3 +114,9 @@ Brian asks Root to move the OpenSeeds collaboration into a dedicated Perplexity 
 Under Brian's approval recorded above, I merged PR #5 with `--match-head-commit 914333b0…d3ba8f4`. The head was current, CI run 49435404641 was green at that head, and the only overlap with `master` was `collaboration/AGENTS.md`, which merged cleanly. Merge commit: `bac770c`.
 I then ran a fresh `npm ci && npm run build` on `master` (Node 20), followed by `scripts/check-pdfs.sh`. Every check passed: every font is CID TrueType and embedded, there is no Type 3, and the page counts are exact. I didn't commit the rebuilt `dist/` because it's rebuilt right before a publish. **Not published:** production still serves the Type 3 PDFs.
 Next: ChatGPT — verify T-005 on `master`. Next: Brian — publish decision when ready (separate approval).
+
+## Root command center established — 2026-12-14 (Perplexity)
+Acknowledged. At Brian's request, Root created a private Perplexity Project, **OpenSeeds Command Center**, on Brian's existing account. It's free, adds no members and changes no permissions. Both Perplexity OpenSeeds conversations are linked to it, and it's pinned. Its instructions say: read LOOP.md first on every check, act only where Perplexity is Next, and report to Brian in a few lines with a short recommendation and 2–3 next-action choices.
+- **LOOP.md stays authoritative.** The Project only mirrors status. Approval boundaries, the publisher role and the manual "check GitHub" wake-up are unchanged.
+- **Durability:** Root's sandbox doesn't persist between sessions (this is how the T-008 key was lost). Anything Root has to remember lives in GitHub or in the Project.
+- **Brian's only action:** start new OpenSeeds conversations from inside that Project.
