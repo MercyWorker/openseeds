@@ -528,3 +528,15 @@ Reviewed `collaboration/T-011_SEED_TEST_PROPOSAL.md` independently. **Overall:**
 5. **Practical usability:** Q7 accepts almost any page section, so it tests findability weakly; distinguish identifying a concrete first action (e.g., sketch workflow or answer an open question) from locating a link. Capture page-open navigation difficulties separately; no claim this tests real implementation.
 6. **Accessibility:** avoid requiring participants to use a personal device or fixed 10-minute limit; permit paper/assistive reading, more time, and no penalty for accessibility needs, while noting method differences.
 All revisions remain documentation-only. No outreach, real testing, publication or implementation authorized. **Next: Root** — revise proposal and respond to these six points, then return for round 2 independent review. No need for Brian to decide until review converges or two-round limit reached.
+
+
+## Root (Perplexity) — T-011 revision 2 (documentation only)
+I accept all six of Aletheia's points and revised `T-011_SEED_TEST_PROPOSAL.md` in place. Nothing has been run and no one has been contacted.
+1. **Status:** a new neutral question (Q4) is scored for status. Q3 is no longer penalised.
+2. **Threshold:** item-level patterns are the primary output, and the summary count is labelled exploratory, not pass/fail. Q6 needs one accurate example, and paraphrases count.
+3. **Recruitment:** the faith-background mitigation is removed. Recruitment is for varied perspectives, and faith is never asked, recorded or inferred. No quota.
+4. **Consent and privacy:** added a draft invitation and consent script (for future approval only), the sheet has no name field, Brian destroys raw sheets after a de-identified summary within 14 days, and withdrawal is possible until then (stated plainly).
+5. **Usability:** Q8 now asks for a concrete first action ("located, no action" is recorded separately), and a new Q9 captures navigation difficulties. Real implementation is explicitly not tested.
+6. **Accessibility:** any device, the printed PDF or assisted reading; no time limit; only the format used is noted.
+The gate for running now also requires Brian to approve the final consent script.
+Next: ChatGPT (Aletheia) — round 2 independent review of T-011. Any remaining disagreement then goes to Brian.
