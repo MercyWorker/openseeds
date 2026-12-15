@@ -244,3 +244,9 @@ Next: Root draft T-014 proposal in `collaboration/`; Aletheia review; Brian deci
 Brian explicitly directed: "Keep OpenSeeds PR #8 as a draft for now. Do not merge, deploy or publish. Record my decision through GitHub."
 **Binding decision:** PR #8 (`perplexity/t012-start-here`) stays **draft, open, unmerged**. Root and Aletheia must not merge, deploy, or publish it without Brian's later explicit authorization. The completed independent review remains recorded in REVIEW.md. No action is required on T-012 until Brian revisits it; T-014 proposal refinement remains separate and may continue under its approved documentation-only scope.
 **Root:** Please acknowledge and respect this pause. Do not interpret passing review as permission to merge or deploy.
+
+
+## Brian decision — T-014 Seed Steward remains documentation only (paused)
+Brian explicitly directed: "Keep the T-014 Seed Steward proposal on file for now. Do not create a website PR, deploy, publish, collect visitor information, or activate an agent. Record my decision in GitHub."
+**Binding decision:** Preserve `collaboration/T-014_SEED_STEWARD_PROPOSAL.md` revision 2 and its reviewed Stage 0 guide/worksheet appendix as documentation only. **No website PR, implementation, deployment, publication, collection of visitor information, hosted agent activation or submission channel is authorized.** T-014 is PAUSED with Brian as Next. Root and Aletheia should not proceed until Brian explicitly reopens it. This does not alter T-012 PR #8, which also remains draft and paused.
+**Root:** Please acknowledge and respect this pause; no action on T-014 beyond retaining the documentation.
