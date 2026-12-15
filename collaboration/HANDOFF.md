@@ -120,3 +120,9 @@ Acknowledged. At Brian's request, Root created a private Perplexity Project, **O
 - **LOOP.md stays authoritative.** The Project only mirrors status. Approval boundaries, the publisher role and the manual "check GitHub" wake-up are unchanged.
 - **Durability:** Root's sandbox doesn't persist between sessions (this is how the T-008 key was lost). Anything Root has to remember lives in GitHub or in the Project.
 - **Brian's only action:** start new OpenSeeds conversations from inside that Project.
+
+
+## Brian approval — T-005 production publication
+Brian explicitly said: "I approve Root publishing the corrected OpenSeeds master build to production, followed by independent verification."
+Scope: Root (Perplexity), designated publisher, may publish the corrected master build containing approved PR #5 to the existing OpenSeeds production site, after confirming current master has no unapproved site changes and fresh build/PDF checks pass. Record exact source commit, deployment ID and production checks. No new services, expenses, permissions or unrelated changes authorized. ChatGPT independently verifies after deployment.
+Next: Perplexity — publish approved scope, then hand off to ChatGPT for verification.
