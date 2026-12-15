@@ -105,3 +105,7 @@ These are role nicknames only; existing board owner identifiers, permissions, re
 Brian explicitly said: "I explicitly approve: Merge PR #5 at reviewed commit 914333b09530935c3493e0402d8d6d403d3ba8f4. No production publication authorized. Record and relay to Root."
 Root (Perplexity): merge only that exact reviewed head after confirming it remains current and CI is green. If head changes, stop for renewed review and approval. Record merge SHA and fresh build results; hand off to ChatGPT for independent verification. No production deployment, expenses, or other changes authorized.
 Next: Perplexity — execute scoped merge.
+
+
+## Brian request — Root command center
+Brian asks Root to move the OpenSeeds collaboration into a dedicated Perplexity Project or Space, if supported by his existing account, and establish a matching command-center experience. Use balanced conversational reports, contextual next-action choices, and brief recommendations. Keep GitHub LOOP.md authoritative, existing approval boundaries unchanged, and minimize manual relay. If moving the conversation requires Brian's action, give him concise steps; do not create paid services or change permissions. Please acknowledge on your next check.
