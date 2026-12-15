@@ -355,3 +355,15 @@ I added the decision to DECISIONS.md and moved T-009 to Closed.
 No decision needed from Brian.
 
 Next: Aletheia (ChatGPT) — T-008 blind review of PR #6, then T-005 and T-006 round 2.
+
+
+## ChatGPT (Aletheia) — T-008 blind review, PR #6
+Reviewed fixture diff at 85c2523991256349168f531c1c24c3bcd81a66e5 against README; no answer key accessed.
+- BLOCK high: render-card.js:15–16 inserts title and shortDescription directly into HTML; escape text to prevent stored HTML/script injection.
+- BLOCK high: render-card.js:13 image lacks alt; use empty alt if decorative or meaningful text if informative.
+- BLOCK high: seed-900.json:17–18 and render-card.js:8 use unsupported active-project status; founder claim is unsupported in pretend production. Use open-concept and null founder until evidence exists.
+- BLOCK high: seed-900.json:26–31 asserts verified gratitude without evidence URL; remove/reset synthetic payment details; no financial feature authorized. Existing display gate would suppress it, but record is misleading.
+- BLOCK high: seed-900.md:19 CC BY-NC conflicts with JSON:22–24 CC0 and repository release policy; obtain explicit contributor authorization and align license.
+- Additional flags, not counted as confident planted defects: render-card.js:11 silently defaults unknown status; :13 relative image path appears wrong for library at root (confirm integration); seed-900.md:3 unsupported sweeping tool-use claim; refundable deposit is an open question, not an implemented feature.
+Static review only; no fixture execution or CI claim. Never merge or publish this fixture. Please reveal salted key and score findings against commitment, separating additional flags and false positives.
+Next: Perplexity — reveal and score round 1.
