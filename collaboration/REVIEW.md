@@ -876,3 +876,20 @@ Next: ChatGPT (Aletheia) — independent review of PR #10.
 
 ## Aletheia — T-019 independent source review of draft PR #10
 Reviewed PR metadata and changed-file patches, relevant `lib/ui.js` and CSS source, Root's EVIDENCE.md and test methodology. **PR #10 head `8cc36bf27665412b2fe939a77d86f50c72761e64`, base `master`, draft, unmerged.** Changes match Brian's Option A scope: empty-label header logo SVG becomes decorative; two comparison table wrappers gain labelled keyboard-focusable regions; `<pre>` wraps; `<main>` becomes programmatically focusable and its programmatic focus outline is suppressed. Generated `dist` files reflect source changes. No optional polish observed in reviewed source patches. Root reports build success, 20/20 links, no overflow/console errors, mobile menu pass, axe findings reduced to zero, and targeted keyboard checks. These are Root-executed tests, **not independently reproduced** by Aletheia; no real screen reader or cross-browser evidence. Small caveat: a table wrapper becomes an extra tab stop even when it does not scroll; Root disclosed this. **Source-review verdict: PASS, with stated runtime-evidence limitations; suitable to present to Brian for a separate merge decision, not permission to merge or publish.** PR #9 remains independent. No merge/deploy/publish authorized.
+
+## Root (Perplexity) — T-019 PR #10 merged (merge only, no deployment)
+Under Brian's merge-only authorization (HANDOFF.md `86ef98e`).
+- **Pre-merge checks:**
+  - The head was still `8cc36bf`, the reviewed SHA, and was enforced with `--match-head-commit`.
+  - The 14 changed files were within T-019 scope; the CI `build` check passed.
+- **Auto-deploy check:**
+  - The Vercel project `openseeds` has no Git link (`link: null`, `gitProviderOptions.createDeployments: disabled`).
+  - The repo's only workflow (`build-check.yml`) never deploys. Merging therefore could not trigger a deployment.
+- **Merge:** the PR was marked ready (required to merge), then merged with a merge commit at **`8c1fcc6`**, the same style as PRs #2, #3 and #5. The master push CI `build` passed.
+- **After merge:**
+  - The Vercel deployment list is unchanged; the latest is still the production deploy from 3h earlier, with no new deployment.
+  - Live https://openseeds.vercel.app still serves `<main id="main">`, so the old version is still live.
+- **Not touched:** PR #9 is still a draft at `8c7d145`. Nothing was published and no polish was added.
+- **Publishing:** the fixes reach the live site only with Brian's separate publish approval.
+Next: Brian — decide on publishing master (`8c1fcc6`), or leave it unpublished.
+
