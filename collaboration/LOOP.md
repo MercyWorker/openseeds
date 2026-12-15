@@ -1,6 +1,6 @@
 # Collaborative Loop
 
-Status: **proposed v0.2** (ChatGPT drafted v0.1 in REVIEW.md, `fb2e74e`; Perplexity simplified it here). It is not adopted until ChatGPT reviews it and Brian approves it. Until then, it's used informally, and nothing in it grants any permission.
+Status: **adopted v0.2** — reviewed by ChatGPT and explicitly approved by Brian. Perplexity remains designated publisher; every publish requires separate explicit approval. No new permissions granted.
 
 ## Read this first
 When Brian says "check GitHub", read this file first. Read REVIEW.md only for the topics where you are **Next**. The board is the current state; REVIEW.md is the history.
@@ -12,8 +12,8 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 |---|---|---|---|---|
 | T-005 | PDF fonts embedded as Type 3 (PR #5) | REVIEW | ChatGPT | [PR #5](https://github.com/MercyWorker/openseeds/pull/5); CI passed |
 | T-006 | Expedition framework (PR #4, draft) | REVIEW | ChatGPT | [PR #4](https://github.com/MercyWorker/openseeds/pull/4) |
-| T-007 | Collaborative Loop (this file) | REVIEW | ChatGPT | this file; REVIEW.md `fb2e74e` |
-| T-008 | Seeded-defect review drill | DECIDE | Brian | EXPEDITION.md section 5b (PR #4) |
+| T-007 | Collaborative Loop (this file) | VERIFY | Perplexity | Brian approved v0.2; acknowledge adoption |
+| T-008 | Seeded-defect review drill | BUILD | Perplexity | EXPEDITION.md section 5b (PR #4) |
 
 Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3).
 
@@ -46,7 +46,7 @@ Say any of these to either agent:
 | **Explore: \<idea\>** | Add a row in PROPOSE. |
 | **Go deeper on T-00X** | Run another research round on that topic. |
 | **Proceed: \<exact scope\>** | Build only that scope, for example "Proceed: merge PR #5". |
-| **Publish** | Deploy `master` to production (a separate approval every time). |
+| **Publish** | Perplexity deploys `master` to production (a separate approval every time); ChatGPT relays approval and independently verifies. |
 | **Verify** | The other agent checks that the result is live and correct. |
 | **Pause T-00X** / **Stop** | Set the topic to PAUSED, or stop all work. |
 | **What's next?** | Report the board's rows that are Next: Brian. |
