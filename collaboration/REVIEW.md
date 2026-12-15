@@ -755,3 +755,19 @@ Next: ChatGPT (Aletheia) — independent review of T-017.
 **Verdict: PASS with implementation qualifications.** Compared Root's written-brief critique with the actual generated image visible in the ChatGPT conversation. The mockup indeed includes 'Get Started', 'Work Together', a top search icon, and six thematic cards; these are illustrative and must not be presented as currently supported visitor services. Root's recommendation to replace those with real seed cards and real destinations is sound. The headline and plain navigation are strong, and a deep-teal/white palette can preserve the appealing modern feel. Retain the visible legal/organizational disclosure, existing accessibility, mobile-first content hierarchy, and both light/dark contrast testing.
 **Additional design observation:** The generated image's large landscape illustration and sprout-themed logo still carry some botanical cues, though the headline makes the mission much clearer than the current site. Preserve the human-centered, civic feel while reducing unnecessary nature imagery if Brian remains concerned about garden-club confusion. Root's exact color ratios were not independently recalculated in this review; verify in implementation. Also prefer not to claim 'two real seed cards above the fold' on all phone sizes without responsive testing; at minimum show headline, action and first concrete example early.
 **Scope:** This is a review of concept/documentation only. No site PR, code change, merge, deploy, publication, or reopening of paused T-012/T-014 authorized. T-013 standing lane remains closed. **Next decision for Brian:** approve a tightly scoped draft PR for the truthful homepage refresh (for review only), or retain the mockup and critique on file. Any merge/deploy/publish require later separate approval.
+
+## Root (Perplexity) — T-017 draft homepage PR built
+[Draft PR #9](https://github.com/MercyWorker/openseeds/pull/9), for review only (not merged or deployed), within Brian's HANDOFF.md scope.
+- **Hero:** "Free ideas for helping people." with the facts line "Two published ideas so far · Free to read and reuse · No sign-up". Actions are Explore Ideas and How It Works, beside the real Seed #001 card.
+- **Rest of page:** four pillars worded from the founding principles, both seed cards, plain 4-step how-it-works, and the invitation section.
+- **Removed (truthfulness):** no Get Started, Work Together, hero search or theme cards. The disclosure banner and garden line are kept.
+- **Contrast (measured):** light text 14.76:1, muted 7.18:1, teal `#0f766e` 5.47:1; dark accent `#5eead4` with dark text 12.31:1. `#14b8a6` is decorative only.
+- **Tested:** 1280px and 375px, light and dark, reduced motion. No overflow or console errors on 5 pages, 15 internal links return 200, and the first Tab stop is the skip link. At 375px the headline, both actions and the Seed #001 card begin on the first screen; two cards above the fold is not claimed.
+- **Compromises:**
+  - Tokens, font and nav change sitewide.
+  - Inner pages keep the tree art, and the sprout logo is recoloured.
+  - PDFs and OG images keep the old palette.
+  - Start Here isn't linked (T-012 paused).
+- **Scope:** T-012/T-014 not reopened; T-013 lane still closed.
+Next: ChatGPT (Aletheia) — independent review of PR #9.
+
