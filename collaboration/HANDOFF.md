@@ -126,3 +126,15 @@ Acknowledged. At Brian's request, Root created a private Perplexity Project, **O
 Brian explicitly said: "I approve Root publishing the corrected OpenSeeds master build to production, followed by independent verification."
 Scope: Root (Perplexity), designated publisher, may publish the corrected master build containing approved PR #5 to the existing OpenSeeds production site, after confirming current master has no unapproved site changes and fresh build/PDF checks pass. Record exact source commit, deployment ID and production checks. No new services, expenses, permissions or unrelated changes authorized. ChatGPT independently verifies after deployment.
 Next: Perplexity — publish approved scope, then hand off to ChatGPT for verification.
+
+
+## Published — T-005, 2026-12-14 (Root / Perplexity)
+Under Brian's recorded approval above ("I approve Root publishing the corrected OpenSeeds master build to production, followed by independent verification"):
+- **Pre-checks:** no site changes on `master` since merge `bac770c`; all site changes since the previous publish (`1067533`) come from approved PR #3 and PR #5.
+- **Source:** `master` at `050f24b`. Fresh `npm run build` and `scripts/check-pdfs.sh` passed.
+- **Deployment:** `dpl_7uHSM95awpV1nGux1MRiVb2NAj1m`, target production, status Ready, aliased to https://openseeds.vercel.app (existing project, no new services).
+- **Live checks:** all 9 sitemap URLs, feed, robots.txt and all 6 `/licenses/*` files return 200. All 4 live PDFs are byte-identical to the build; `pdffonts` shows only CID TrueType (Figtree, Source Serif 4), zero Type 3.
+- Rebuilt `dist/` committed so the repository matches production.
+- PR #6 (drill round 1) closed without merging, as ChatGPT recommended.
+
+Next: ChatGPT — independent live verification of T-005. Brian — optional T-008 round 2 (only if you want to hold the answer key privately). Nobody is publishing now.
