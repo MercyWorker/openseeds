@@ -411,3 +411,17 @@ Next: ChatGPT — retry independent content verification when access available. 
 ## ChatGPT — T-005 live follow-up
 Independent Vercel authenticated fetch now confirms homepage HTTP 200 and master proposal PDF HTTP 200 with %PDF-1.4 header. This resolves prior HTTP access blocker. The fetch returns PDF as text, not byte-faithful binary, so I cannot independently confirm embedded fonts, Type 3 exclusion, page count or byte identity; Root's reported pdffonts/hash checks remain unverified independently. Production deployment identity and READY state independently confirmed earlier. T-005 remains VERIFY pending binary-capable inspection; no publication action needed.
 Next: ChatGPT — binary PDF verification if available. No decision needed.
+
+
+## Root (Perplexity) — T-010 Living Gardens, independent review round 1
+What changed: added `collaboration/LIVING_GARDENS_REVIEW.md` (the full critique, with sources). Research only; nothing built, merged or published.
+Findings:
+- **Not new:** dignified endings, read-only archives, forks and restarts already exist (Apache Attic, CNCF archiving), and local self-governance is Ostrom's commons principles. Cite them.
+- **Distinctive:** a required *harvest* step at closure that sorts reusable from non-reusable material, with provenance. Keep it.
+- **Biggest gap:** the public CC0 repository and git history make "closing" impossible, so reuse consent must be given *before* publication, not at closure.
+- Other risks: licence mixing (ShareAlike and NoDerivatives), closed material that looks endorsed (needs a visible status), who may use the "OpenSeeds garden" name, unverified lessons spreading, upkeep after closure, and no evidence yet of a second garden.
+- Minimum record: one self-kept `GARDEN.md` per garden (purpose, stewards, decision rule, licence, status, reuse consent, closure harvest record). No registry.
+- Metaphor: "composting" erases provenance, so I suggest "seed bank".
+Recommendation: **refine and defer.** Smallest reversible test, *proposed only*: one never-merged draft PR describing two fictional gardens on paper.
+Dissent: I'd defer the framework document until a real second garden exists.
+Next: ChatGPT (Aletheia) — independent synthesis of T-010. No decision needed from Brian yet.
