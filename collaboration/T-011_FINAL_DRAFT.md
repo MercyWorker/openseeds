@@ -1,6 +1,6 @@
 # T-011 — Final draft: questionnaire and consent instructions (3-person test)
 
-**Status:** DRAFT, documentation only, prepared under Brian's approval recorded in HANDOFF.md ("Brian approval — T-011 final questionnaire and consent draft only"). **Nothing here authorizes running the test.** No one has been invited or contacted. Running it needs Aletheia's review of this draft, then Brian's separate explicit approval.
+**Status:** DRAFT (revision 2: Aletheia's two privacy wording fixes), documentation only, prepared under Brian's approval recorded in HANDOFF.md ("Brian approval — T-011 final questionnaire and consent draft only"). **Nothing here authorizes running the test.** No one has been invited or contacted. Running it needs Aletheia's review of this draft, then Brian's separate explicit approval.
 This draft supersedes the sheet and script in [T-011_SEED_TEST_PROPOSAL.md](T-011_SEED_TEST_PROPOSAL.md) (revision 2). The rest of that proposal still applies.
 
 **Setup:** 3 people, self-administered, reading Seed #001 *The Unseen Blessing*. Raw sheets are kept privately by Brian and destroyed within 14 days. Results stay private unless Brian separately approves a summary.
@@ -16,10 +16,10 @@ The aim is that a participant can withdraw their own sheet, while **nobody, incl
    - a **code slip** (§B) with the same code and the withdrawal deadline.
 3. **Shuffle the 3 envelopes.** Each participant **picks one at random**, so Brian doesn't know which code anyone has.
 4. The participant **keeps the code slip** and hands back the response sheet (folded, or in the envelope) when finished.
-5. **To withdraw** (until the deadline): the participant tells Brian their code, in person or by message. Brian finds that sheet and destroys it unread if it hasn't been read yet, and leaves it out of the summary in any case. No reason is needed.
+5. **To withdraw** (until the deadline): the participant tells Brian their code, in person or by message. Brian destroys that sheet (unread if it hasn't been read yet) **and deletes any notes already made under that code** (§E). No reason is needed.
 6. **If a code slip is lost:** the sheet can't be identified. By default, **Brian discards all 3 sheets** and the test ends without results, because honouring a withdrawal matters more than keeping data from an optional test. (Brian may choose a different rule when approving the run, but it must be stated in the invitation beforehand.)
-7. **After the deadline** the sheets are destroyed, codes mean nothing, and individual answers can't be withdrawn. They exist only as paraphrased patterns in a private summary.
-8. In any summary the codes are **replaced with P1–P3 in random order**. Codes never appear in a summary.
+7. **Until day 14, Brian's private notes stay labelled by code**, so a withdrawn code's notes can still be found and removed. This links a *code* to notes, never a *person* to a code.
+8. **On day 14,** after withdrawal closes, the notes are relabelled **P1–P3 in random order** and the codes are discarded. From then on individual answers can't be withdrawn. They exist only as paraphrased patterns in a private, de-identified summary. Codes never appear in any summary.
 
 **Honest limit:** with 3 people, the inviter knows who took part, and someone could sometimes be recognised from their handwriting, phrasing or circumstances. These steps **reduce** that risk; they **don't guarantee anonymity**. A typed answer (on any device, printed or saved without a name) is an equal option for anyone who'd prefer it.
 
@@ -37,8 +37,10 @@ has a record of which code is yours.
 To withdraw your answers, tell the person who invited you this code
 before: ____________ (date: 14 days after the test)
 
-After that date the answer sheets are destroyed. Your answers will
-then exist only as part of an anonymous summary and can't be removed.
+After that date the answer sheets are destroyed and the codes are
+discarded. Your answers will then exist only as part of a de-identified
+summary (in a group of three, someone might still guess) and can't be
+removed.
 
 If you lose this slip and want to withdraw, say so anyway: all
 answer sheets will then be discarded.
@@ -113,11 +115,12 @@ You can stop at any time. Until [date, 14 days later], you can withdraw
 your answers by telling me your code. If you've lost the slip, tell me
 anyway, and I'll discard all the answer sheets.
 
-On [date] the sheets are destroyed. After that your answers exist only
-in an anonymous summary that I keep privately, and they can't be
-removed or traced back. With only three people, I can't promise that
-nobody could ever guess an answer, but I'll do everything above to
-prevent it.
+On [date] the sheets are destroyed, including any typed files, and the
+codes are discarded. After that your answers exist only in a
+de-identified summary that I keep privately, and they can't be removed.
+With only three people there's still some risk that someone could guess
+which answers were whose. The steps above reduce that risk, but I can't
+remove it completely.
 
 Nothing will be published without a separate decision, and never with
 anything that identifies you.
@@ -129,7 +132,7 @@ Is that OK?
 ---
 
 ## E. Scoring and observations (Brian only, after collecting the sheets)
-Score each sheet against the rubric in the proposal (§4). Accurate paraphrases count. Keep the notes **in paraphrase, using codes only**:
+Score each sheet against the rubric in the proposal (§4). Accurate paraphrases count. Keep the notes **in paraphrase, labelled by code until day 14** (so a withdrawn code's notes can be deleted), then relabel as P1–P3 (§F):
 
 | Item | Q | Code 1 | Code 2 | Code 3 |
 |---|---|---|---|---|
@@ -152,9 +155,9 @@ Q2 and Q3 aren't scored; note anything striking. The primary output is **item-le
 | Day | Step |
 |---|---|
 | 0 | Test. Sheets collected into one envelope, kept privately by Brian |
-| 0–14 | Withdrawal by code honoured. Brian completes the §E notes |
-| **14** | **Destroy all response sheets** (shred paper, delete typed files and any copies). Envelopes and unused materials too |
-| After 14 | Only the private §E notes remain, with codes replaced by P1–P3 in random order |
+| 0–14 | Withdrawal by code honoured: the sheet **and** that code's notes are deleted. Brian completes the §E notes, labelled by code |
+| **14** | **Destroy all response sheets** (shred paper; securely delete typed files, including from downloads, trash, cloud sync and email). Envelopes and unused materials too. **Relabel the notes P1–P3 in random order and discard the codes** |
+| After 14 | Only the private, de-identified §E notes remain |
 | Later, only if separately approved | An anonymised pattern summary may go into REVIEW.md. Neither agent ever sees raw sheets or codes |
 
 ## G. What still needs Brian's separate approval before anything happens
