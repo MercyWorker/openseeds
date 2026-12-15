@@ -13,4 +13,4 @@ These fonts are used only to render the PDF downloads (`lib/print.js`). The webs
 - No Reserved Font Names. OS/2 `fsType` is 0 (installable embedding) in all four files.
 - Keep each license text next to its fonts.
 
-SHA-256 checksums are in `SHA256SUMS` (check with `sha256sum -c SHA256SUMS`). The build fails if any file is missing or changed, if a PDF font doesn't load, or if a PDF embeds any font other than Source Serif 4, Figtree or the footer's Noto Sans.
+SHA-256 checksums are in `SHA256SUMS` (check with `sha256sum -c SHA256SUMS`). The build fails if any file is missing or changed, if a PDF font doesn't load, or if a PDF embeds any font other than Source Serif 4 and Figtree. GitHub Actions repeats these checks on every pull request (`.github/workflows/build-check.yml`).

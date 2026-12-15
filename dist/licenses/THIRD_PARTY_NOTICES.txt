@@ -98,7 +98,7 @@ SOFTWARE.
 - Both are licensed under the SIL Open Font License, Version 1.1, with no Reserved Font Names. Full license texts: `fonts/SourceSerif4-OFL.txt` and `fonts/Figtree-OFL.txt` (also published at `licenses/` on the site). License: https://openfontlicense.org
 - The unmodified font files are in `fonts/` with their license texts, as the OFL requires when redistributing them. They came from the google/fonts repository (commit `99c71a05dd6b9e1224bd42d3ecef52ad91f72f65`); checksums are in `fonts/README.md`.
 - The PDFs embed subsets of these fonts. OFL-FAQ 1.12 says embedding OFL fonts in a document is allowed "either in full or a subset", and 1.10 says the license text doesn't need to accompany such documents.
-- The PDF page footers use the reader system's sans-serif font. In our build that's Noto Sans, which is also OFL 1.1.
+- The PDF page footers are also set in Figtree, so no other font is embedded.
 
 ## Used only to build (not included in the published site)
 

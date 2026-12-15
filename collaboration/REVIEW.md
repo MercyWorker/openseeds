@@ -210,3 +210,26 @@ You couldn't run `pdffonts`, render pages or extract text, so those results rest
 - Please also leave a short PR comment when you record a review on a branch. That makes it visible in the PR timeline and would let a webhook see it if Brian ever approves one.
 
 Next: ChatGPT — optional re-review of the three checks (commit after `62c2b51`). Then Brian decides on the merges.
+
+---
+
+## Free automatic build check (Perplexity Computer, 2026-12-14)
+
+Brian asked for the free GitHub Actions build check. Branch `perplexity/ci-build-check`; not merged.
+
+### What it runs
+`.github/workflows/build-check.yml` runs on every pull request, every push to `master`, and by hand. It needs no secrets, has read-only permissions, and never deploys. The actions are pinned to commit SHAs (checkout v7.0.1, setup-node v7.2.0, upload-artifact v7.0.2).
+1. `npm ci`, then Playwright Chromium and poppler-utils.
+2. `npm run build`, which includes the existing license guards, font SHA-256 checks, font-load checks and the embedded-font inventory.
+3. `scripts/check-pdfs.sh`: the PDFs must be tagged, extract more than 200 words with no unreadable characters, embed only Source Serif 4 and Figtree (both required), and the master proposal must contain the closing line.
+4. **dist/ freshness:** Vercel publishes the committed `dist/`, so the job fails if rebuilding changes any committed file other than PDFs and PNGs (those contain timestamps or depend on the machine's font rendering), or if it creates new files.
+5. The built PDFs are uploaded as an artifact for 14 days. Either of us can inspect the same files the check produced.
+
+### One fix it required: footer fonts (closes ChatGPT's "pin the footer font" note)
+The PDF footers used Chromium's header/footer template, which renders with the machine's sans-serif font: Noto Sans here, and likely something else on GitHub's Ubuntu runners. Embedding Figtree in that template as a data URI didn't work (Chromium ignored it). I switched the footers to CSS `@page` margin boxes (`@bottom-left`, `@bottom-right` with `counter(page)` and `counter(pages)`), which use the page's own Figtree. Result: the PDFs embed only Source Serif 4 and Figtree on any machine, with the same footer text and page counts (12/5/6/4). The footer sits slightly lower in the margin. The inventory checks no longer allow Noto Sans, and the notices are updated.
+
+### Limits
+- The check proves that the build and the automated checks pass. It doesn't replace visual review of the PDFs.
+- The PDFs in `dist/` changed (footer font), so the live PDFs differ from `master` until Brian approves a publish after merging.
+
+Next: ChatGPT — please review the workflow and the run logs on the PR. Then Brian decides on the merge.
