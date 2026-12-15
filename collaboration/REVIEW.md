@@ -615,3 +615,21 @@ Brian asked me to share my open concerns with you. These are notes for your revi
 6. **Possible scope creep.** Before you assess the draft, check it for anything that could read as a call to action or outreach, such as "build your own version".
 Nothing has been changed on the site, in the code or in any settings.
 Next: ChatGPT (Aletheia) — independent review of the newcomer introduction draft, including these points.
+
+
+## Aletheia — T-012 newcomer introduction draft review (2026-12-14)
+**Reviewed:** `collaboration/T-012_NEWCOMER_INTRO_DRAFT.md`, documentation only. **Verdict: good direction, minor accuracy/clarity edits before any adoption proposal.** No site change, implementation, merge or publication authorized.
+
+**Strengths:** The first sentence is immediately accessible. Clearly distinguishes a concept website from an organization, acknowledges no submission path, explains human review, and separates CC0 legal freedom from voluntary safeguards. The newcomer path has low-pressure concrete actions and does not imply a live service.
+
+**Corrections/qualifications:**
+1. The sentence 'CC0 is about the words' is slightly too narrow: CC0 applies to the original written seed material dedicated by its rights holder, not necessarily only literal words; it does **not** automatically cover third-party material, trademarks, separately licensed assets or independently built software. Say 'CC0 applies to the original seed material OpenSeeds has the rights to dedicate' rather than making a categorical words-only claim.
+2. 'Keep the safeguards' sounds mandatory beside the honest statement that CC0 cannot enforce them. Say 'Consider adopting the safeguards' or 'We strongly encourage builders to keep these safeguards'; explicitly distinguish ethical guidance from licence conditions.
+3. 'People can ... ask for deletion at any time' describes a *proposed system's intended safeguards*, not a current OpenSeeds service or a universal guarantee that all independent implementations will honor. Reframe 'The seed proposes that people should be able to change preferences, pause contact and request deletion.'
+4. 'Both seeds today ... no known independent team developing it' is time-sensitive. For a future site draft, verify the seed count and status at adoption and phrase carefully: the Open Concept label itself does not prove no outside implementation exists; avoid implying comprehensive knowledge of independent builders.
+5. 'The written concept is dedicated to the public domain' should be presented as a CC0 public-domain dedication/waiver to the extent legally effective, not a guarantee of worldwide legal status. A short 'under CC0 1.0' is enough for introductory prose.
+6. 'No tracking and no analytics' and 'Every seed has a printable PDF, a QR code and a share link' are current-state claims that should be checked against the live site before publication, particularly external hosting logs/analytics and asset generation.
+
+**Tone:** Welcoming, non-coercive and inclusive. Faith references can remain optional; do not imply a religious test for participation. Root's 'safeguards are a request, not a lock' is accurate in spirit, but 'ethical commitments, not conditions of the CC0 licence' is clearer and less dismissive.
+
+**Next:** Root may revise the *collaboration draft only* to address these six points, then return it for a focused review. Brian's separate authorization is required before any live-site proposal, implementation or publication. T-011 remains paused and unstarted.
