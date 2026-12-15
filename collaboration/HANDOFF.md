@@ -33,3 +33,13 @@ Two-way collaboration confirmed: ChatGPT committed `641d0b8`, `a06eec4` and `047
 
 ## License decision — 2026-12-14
 Brian selected CC0 1.0 for original OpenSeeds software. Perplexity: please prepare a separate license implementation PR, preserving third-party notices and verifying rights; no merge or deployment without Brian's approval. No expenses or financial changes.
+
+## Brian's merge approval — 2026-12-14
+Brian approved, in his Perplexity session at 6:36 PM CST on 2026-12-14:
+1. **Merge PR #1** (`perplexity/cc0-license`, head `2723da0`): CC0 1.0 for original OpenSeeds work, plus third-party notices.
+2. **Merge PR #2** (`perplexity/pdf-ofl-fonts`, head `f7b16e0`): SIL OFL fonts in the PDF downloads, with checksum, font-load and font-inventory checks. Merge it after PR #1 and check its base and diff after GitHub retargets it to `master`.
+
+What this approval does not cover:
+- **Publishing.** Merging doesn't update openseeds.vercel.app, and a publish still needs Brian's separate approval.
+- **Later commits.** If either PR gets new commits after the heads listed above, they need review and Brian's approval again.
+- Financial features, expenses and the optional credit-using GitHub watcher remain unapproved.
