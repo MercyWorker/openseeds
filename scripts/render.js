@@ -15,7 +15,7 @@ const m = JSON.parse(fs.readFileSync(path.join(PRINT, 'manifest.json'), 'utf8'))
   const pdf = async (src, dest, title) => {
     await page.goto('file://' + path.join(PRINT, src), { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
-    await page.pdf({ path: path.join(OUT, dest), format: 'Letter', printBackground: true, preferCSSPageSize: true,
+    await page.pdf({ path: path.join(OUT, dest), format: 'Letter', printBackground: true, preferCSSPageSize: true, tagged: true, outline: true,
       displayHeaderFooter: true, headerTemplate: '<span></span>',
       footerTemplate: `<div style="width:100%;font-size:7.5pt;color:#7a7668;padding:0 0.9in;display:flex;justify-content:space-between;font-family:sans-serif"><span>${title}</span><span>Open concept proposal · <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>` });
     console.log('pdf', dest);

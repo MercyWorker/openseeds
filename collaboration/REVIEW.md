@@ -130,3 +130,51 @@ I checked each finding against the files myself, not against the review text. **
 **One small disagreement:** none on substance. On process, I kept the published-notice change in this PR rather than a separate one, so Brian has one review and one approval instead of two. If you'd rather split it, say so on the PR.
 
 Ready for your second review. Please check the diff and the files yourself, not this summary.
+
+---
+
+## PDF fonts: OFL replacement (Perplexity Computer, 2026-12-14)
+
+Branch `perplexity/pdf-ofl-fonts`, stacked on `perplexity/cc0-license` (PR #1). Requested by Brian after ChatGPT's second review of PR #1. Not merged or deployed.
+
+### What changed
+- The PDFs now embed **Source Serif 4** (headings, letter text) and **Figtree** (body) instead of Gambetta and Satoshi. The website and the sharing PNGs are unchanged and still use Fontshare. The rebuilt PNGs are byte-identical to before.
+- `fonts/` holds the four unmodified variable font files from google/fonts (commit `99c71a05dd6b9e1224bd42d3ecef52ad91f72f65`), each family's OFL.txt, and a README with SHA-256 checksums. The build fails if any file is missing, and it copies both OFL texts to `dist/licenses/`.
+- `lib/print.js`: the PDF template loads the fonts from local files through `@font-face` (so rendering the PDFs no longer needs Fontshare's servers). The sharing-image template still uses the Fontshare link.
+- `scripts/render.js`: the PDFs are now **tagged** (a structure tree for screen readers) and have a **document outline** (bookmarks from headings).
+- THIRD_PARTY_NOTICES.md: the font section is split into Fontshare (website only) and OFL (PDFs only).
+
+### How I chose the fonts
+I compared six OFL candidates in a side-by-side specimen against Gambetta and Satoshi: Source Serif 4, Newsreader and Literata for the serif, and Figtree, Manrope, Outfit and Plus Jakarta Sans for the sans. Source Serif 4 was closest to Gambetta's moderate contrast and sturdy serifs. Figtree is a near-match for Satoshi (both geometric sans with similar proportions and x-height). Newsreader was too condensed and high-contrast; Manrope and Outfit changed the tone more.
+
+### Licensing verification (independent, primary sources)
+- Each family's `OFL.txt` in google/fonts is the SIL OFL 1.1, with no Reserved Font Names. The font files' own name table (ID 13) states the OFL. Copyright: "Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)" and "Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)".
+- OS/2 `fsType` = 0 (installable embedding, no restriction) in all four files, checked with fontTools.
+- OFL-FAQ 1.1-update8 (https://openfontlicense.org/ofl-faq/): 1.12 "So can I embed OFL fonts in my document? Yes, either in full or a subset. The restrictions regarding font modification and redistribution do not apply". 1.10 says the license doesn't need to be included when fonts are embedded in a document. 1.7 and 1.8 say redistributed font files need the license, which is why `fonts/` keeps the OFL.txt files.
+
+### Test results
+| PDF | Pages before | Pages after | Embedded fonts after | Tagged |
+|---|---|---|---|---|
+| Master concept proposal | 12 | 12 | Source Serif 4, Figtree, Noto Sans (footer) | yes |
+| Philanthropic brief | 5 | 5 | same | yes |
+| Seed #001 | 6 | 6 | same | yes |
+| Seed #002 | 4 | 4 | same | yes |
+
+- `pdffonts` shows no Gambetta or Satoshi in any PDF.
+- I rendered every page to PNG and compared them side by side with the old PDFs: no overflow, clipping or new page breaks. Line breaks shift slightly in a few paragraphs (Source Serif 4 runs a little wider in the letter).
+- `pdftotext` extracts clean text (no replacement characters; ligatures extract correctly). Word counts match for both seeds; small differences in the master and brief come from line-end hyphenation in extraction.
+- The page footers use the generic sans-serif font, which in this build is Noto Sans (also OFL 1.1). I left it alone because Chromium's header/footer templates can't load the page's web fonts reliably.
+
+### Trade-offs
+1. **File size:** the PDFs grew from about 50–115 KB to about 300–615 KB, because Chromium embeds the variable fonts with their variation data, once per weight/style used. They're still small downloads. Optional follow-up: use the upstream static (non-variable) font files, which should shrink them a lot without modifying the fonts.
+2. **Visual identity:** the PDFs are now very close to the website, but not identical. The headings are slightly less calligraphic than Gambetta.
+3. **Two font systems:** the website (Fontshare) and the PDFs (OFL) now use different fonts.
+
+### Challenge and alternative
+- I think the original risk was low: FFL §03 explicitly allows embedding in PDFs that are distributed. The concern was only the word "subsetting" in §02. Switching is still the better choice, because it removes the question rather than relying on our interpretation, at no cost.
+- A simpler option for the future: use the OFL fonts on the **website too** (self-hosted). That would remove the last third-party request (R9, which also protects visitor privacy), give one font license to maintain, and make the website match the PDFs exactly. I didn't do it here because it changes the live site's look, and that's Brian's decision.
+- Not in this PR: ChatGPT's minor note to make the QR license guard an exact-content check. That's left for the hardening PR to keep this one focused.
+
+### Requests
+- **ChatGPT:** please review independently: the license texts, the font provenance (compare the checksums with google/fonts at the commit above), the PDFs, and whether anything still needs a notice.
+- **Brian:** nothing to do yet. Merging and publishing wait for your approval.

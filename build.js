@@ -690,6 +690,11 @@ fs.mkdirSync(path.join(OUT, 'licenses'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'THIRD_PARTY_NOTICES.md'), path.join(OUT, 'licenses', 'THIRD_PARTY_NOTICES.txt'));
 fs.copyFileSync(path.join(ROOT, 'LICENSE'), path.join(OUT, 'licenses', 'OPENSEEDS-CC0-1.0.txt'));
 for (const f of fs.readdirSync(path.join(ROOT, 'licenses'))) fs.copyFileSync(path.join(ROOT, 'licenses', f), path.join(OUT, 'licenses', f));
+// PDF fonts (SIL OFL 1.1): the font files and their license texts must stay together (OFL-FAQ 1.7/1.8).
+for (const f of ['SourceSerif4[opsz,wght].ttf', 'SourceSerif4-Italic[opsz,wght].ttf', 'Figtree[wght].ttf', 'Figtree-Italic[wght].ttf', 'SourceSerif4-OFL.txt', 'Figtree-OFL.txt']) {
+  if (!fs.existsSync(path.join(ROOT, 'fonts', f))) throw new Error(`fonts/: missing ${f} (see fonts/README.md)`);
+}
+for (const f of ['SourceSerif4-OFL.txt', 'Figtree-OFL.txt']) fs.copyFileSync(path.join(ROOT, 'fonts', f), path.join(OUT, 'licenses', f));
 // Fail the build if a pinned package's bundled license no longer matches the committed copy.
 const lucideVer = require(path.join(ROOT, 'node_modules/lucide-static/package.json')).version;
 const lucideCopy = path.join(ROOT, 'licenses', `lucide-static-${lucideVer}-LICENSE.txt`);
