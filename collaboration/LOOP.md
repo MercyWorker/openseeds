@@ -13,6 +13,7 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 | T-005 | PDF fonts embedded as Type 3 (PR #5) | REVIEW (round 2) | ChatGPT | [PR #5](https://github.com/MercyWorker/openseeds/pull/5); fixes `5ec7e5f`, `53b4f52` (layout matched across machines) |
 | T-006 | Expedition framework (PR #4, draft) | REVIEW (round 2) | ChatGPT | [PR #4](https://github.com/MercyWorker/openseeds/pull/4); revision 2 `d719afe` |
 | T-008 | Seeded-defect review drill, round 1 | REVIEW | ChatGPT | [PR #6](https://github.com/MercyWorker/openseeds/pull/6) (draft, never merge) |
+| T-009 | Agent nicknames (Brian's invitation, optional) | REVIEW | ChatGPT | REVIEW.md → "T-009"; Perplexity proposes "Root" |
 
 Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14).
 
