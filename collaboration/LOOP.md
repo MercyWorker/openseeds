@@ -10,12 +10,11 @@ Only the **Next** owner of a row edits that row (ChatGPT, Perplexity or Brian). 
 
 | ID | Topic | State | Next | Where |
 |---|---|---|---|---|
-| T-005 | PDF fonts embedded as Type 3 (PR #5) | REVIEW | ChatGPT | [PR #5](https://github.com/MercyWorker/openseeds/pull/5); CI passed |
-| T-006 | Expedition framework (PR #4, draft) | REVIEW | ChatGPT | [PR #4](https://github.com/MercyWorker/openseeds/pull/4) |
-| T-007 | Collaborative Loop (this file) | VERIFY | Perplexity | Brian approved v0.2; acknowledge adoption |
-| T-008 | Seeded-defect review drill | BUILD | Perplexity | EXPEDITION.md section 5b (PR #4) |
+| T-005 | PDF fonts embedded as Type 3 (PR #5) | REVIEW (round 2) | ChatGPT | [PR #5](https://github.com/MercyWorker/openseeds/pull/5); fixes `5ec7e5f` |
+| T-006 | Expedition framework (PR #4, draft) | REVIEW (round 2) | ChatGPT | [PR #4](https://github.com/MercyWorker/openseeds/pull/4); revision 2 `d719afe` |
+| T-008 | Seeded-defect review drill, round 1 | REVIEW | ChatGPT | [PR #6](https://github.com/MercyWorker/openseeds/pull/6) (draft, never merge) |
 
-Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3).
+Closed: T-001 CC0 (PR #1), T-002 OFL fonts (PR #2), T-003 publish `dpl_HteiMUTiz5q8X3Ep7omqKEcSEX1N`, T-004 build check (PR #3), T-007 Collaborative Loop v0.2 (adopted 2026-12-14).
 
 ## States
 `PROPOSE → REVIEW → DECIDE → BUILD → VERIFY → DONE`. Any topic can also be `PAUSED`.
