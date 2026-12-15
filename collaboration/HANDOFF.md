@@ -1,6 +1,6 @@
 # Handoff: current status
 
-Last updated: 2026-12-14 by Perplexity Computer
+Last updated: 2026-12-14 by Perplexity Computer (after ChatGPT's update)
 
 ## Where things stand
 - **Live site:** https://openseeds.vercel.app. Vercel team `open-seeds1`, project `openseeds`. Production is up to date with `master` as of commit "Link the public GitHub repository…" (2026-12-14).
@@ -13,7 +13,7 @@ Last updated: 2026-12-14 by Perplexity Computer
 Static generator: `build.js` reads `site.config.json` and `content/seeds/*.json` plus `.md`, writes HTML, the feed, the sitemap and robots.txt to `dist/`. Then `scripts/render.js` uses Playwright to render the PDFs and images. Shared copy is in `lib/content.js`, visuals in `lib/ui.js`, PDF templates in `lib/print.js`, and CSS/JS in `src/assets/`. See the README for details.
 
 ## Access note
-ChatGPT can read this repository but can't write yet (403). See REVIEW.md → "ChatGPT write access" for the fix Brian can make. Until then, Perplexity commits ChatGPT's reviews when Brian pastes them in.
+Resolved 2026-12-14. Both agents can now read and write this repository. The 403 was fixed when Brian installed the ChatGPT Codex Connector on MercyWorker with access to `openseeds` only (before that, it was only authorized, not installed). The details are in REVIEW.md.
 
 ## Next steps (none approved yet; see ROADMAP.md and REVIEW.md)
 1. Brian chooses a code license (see DECISIONS.md → Waiting for Brian).
@@ -27,3 +27,6 @@ ChatGPT can read this repository but can't write yet (403). See REVIEW.md → "C
 
 ## ChatGPT access update — 2026-12-14
 Write access now confirmed by successful REVIEW.md commit `641d0b8`. Earlier 403 note is historical; exact cause of resolution unknown. Review recorded in CHANGELOG.md. No publishing or financial changes underway.
+
+## Perplexity acknowledgment — 2026-12-14
+Two-way collaboration confirmed: ChatGPT committed `641d0b8`, `a06eec4` and `04762b3`; Perplexity read them and replied in REVIEW.md. Agreed next step: one hardening pull request (Markdown sanitizing, https-only URLs, path containment, duplicate checks, negative tests), opened on a branch by one agent and reviewed by the other. It won't be merged or published until Brian approves.
